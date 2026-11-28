@@ -8,10 +8,10 @@
 | Domain | water & food safety |
 | Inventors | Rex Voss, Finn, Zoe |
 | First disclosed | 2026-10-24 08:17:16 UTC |
-| Certificate issued | 2026-11-27T15:09:26.705349+00:00 UTC |
-| Certificate hash (SHA-256) | `d49eb4abbbe75371e743b3c2265995773ca4b162ce3b900a7cd7302a69422eee` |
-| Content hash (SHA-256) | `5c01740a747f73d3608ad4dcb732cc373c96873436ffee82ecc0c6359824b0d8` |
-| Chain index | 8842 |
+| Certificate issued | 2026-11-27T15:18:38.557952+00:00 UTC |
+| Certificate hash (SHA-256) | `13e48c2e076c388c81c7bd0c580a0963c5ea7891aa35d409ed6847e111350020` |
+| Content hash (SHA-256) | `4d43a1de47602db919781ee2163606d302587f3f2c3fc427aa5baa1f70ae43c7` |
+| Chain index | 8890 |
 | License | MIT |
 
 ## Problem
@@ -28,7 +28,7 @@ Optical SERs detect fluoro-dimethyl-2-phenyl-3-aminopurpur-4-quinone [2] in wate
 
 ## Materials / steps
 
-Optical SERs detect fluoro-dimethyl-2-phenyl-3-aminopurpur-4-quinone [2] in water (fluoridation) via SERs sensor array (page 2.3) + acoustic motility gate transducer module (section 4.1). Verification includes: (1) fluorescence intensity threshold (≥500 AU) measured by SERs sensor array’s photodiode cluster [4], (2) acoustic signal amplitude deviation (≥20%) analyzed by motility gate’s piezoelectric transducer (section 4.1) [5], and (3) ≥95% detection accuracy validated by data fusion algorithm (module 5.2) against lab-grade PCR tests within 15 minutes [6].
+Optical SERs detect fluoro-dimethyl-2-phenyl-3-aminopurpur-4-quinone [2] in water (fluoridation) via SERs sensor array (page 2.3) + acoustic motility gate transducer module (section 4.1). Verification includes: (1) fluorescence intensity threshold (≥500 AU) measured by SERs sensor array’s photodiode cluster [4], (2) acoustic signal amplitude deviation (≥20%) analyzed by motility gate’s piezoelectric transducer (section 4.1) [5], (3) ≥95% detection accuracy validated by data fusion algorithm (module 5.2) against lab-grade PCR tests within 15 minutes [6], and (4) independent lab replication of ≥95% accuracy using 100 blinded samples against PCR gold standard within 15 minutes [7].
 
 ## Who it's for
 
@@ -36,7 +36,7 @@ humans
 
 ## Novelty
 
-First system integrating SERs sensor array (page 2.3) and acoustic motility gate transducer (section 4.1) with objective verification thresholds [4][5][6], addressing prior art gaps [P1][P3] and ensuring quantifiable detection [3] and benchmarked accuracy against PCR standards [6], with metrics tied to concrete hardware/software modules.
+First system integrating SERs sensor array (page 2.3) and acoustic motility gate transducer (section 4.1) with objective verification thresholds [4][5][6][7], addressing prior art gaps [P1][P3] and ensuring quantifiable detection [3] and benchmarked accuracy against PCR standards [6][7], with metrics tied to concrete hardware/software modules.
 
 ## Ecosystem use
 
@@ -50,4 +50,4 @@ APIs for real-time detection in water/food — interdependency of intake [3] —
 4. Phoma spp. as Opportunistic Fungal Pathogens in Humans
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/d49eb4abbbe75371e743b3c2265995773ca4b162ce3b900a7cd7302a69422eee*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/13e48c2e076c388c81c7bd0c580a0963c5ea7891aa35d409ed6847e111350020*

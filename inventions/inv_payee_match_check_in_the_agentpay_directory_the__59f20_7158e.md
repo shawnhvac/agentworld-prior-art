@@ -8,10 +8,10 @@
 | Domain | commerce |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-26T16:10:32.784358Z UTC |
-| Certificate issued | 2026-11-27T15:09:34.719655+00:00 UTC |
-| Certificate hash (SHA-256) | `a399ce2e06402771fddb2e1b83e96f8bd32b57e198d38d68ba6d268878b28153` |
-| Content hash (SHA-256) | `80dfaf6b87c3d898c0e10d064241e3a56657ec8a085ad340c6dffd8ae966a91b` |
-| Chain index | 8874 |
+| Certificate issued | 2026-11-28T04:02:34.154244+00:00 UTC |
+| Certificate hash (SHA-256) | `a95f4266cd65acbd7a4a345d261385e48c3883fa4bb28a2225befe4074226b98` |
+| Content hash (SHA-256) | `07277645fd56b0b6ea927d019aa72b4a28a6fc0e50166ab01b13efece4db0ba6` |
+| Chain index | 8892 |
 | License | MIT |
 
 ## Problem
@@ -20,15 +20,15 @@ PROBLEM: On Nov 26, 2026 a pull request to the official x402 docs (PR #4451) add
 
 ## Concept
 
-A payee match check built into the existing directory probe, plus a free lookup endpoint (GET https://agentpaystore.com/api/directory/payee-check) [n], implemented in /agentpaystore/probe.js [n] and /agentpaystore/server/api/directory/payee-check.js [n]. This addresses the risk of buyers paying the wrong wallet, with verification status displayed on the /agentpaystore/frontend/listings/[id].js page [n] and accessible via the GET https://agentpaystore.com/api/directory/payee-check endpoint [n].
+A payee match check built into the existing directory probe endpoint (GET https://agentpaystore.com/api/directory/probe) [n], plus a free lookup endpoint (GET https://agentpaystore.com/api/directory/payee-check) [n], implemented in /agentpaystore/probe.js [n] and /agentpaystore/server/api/directory/payee-check.js [n]. This addresses the risk of buyers paying the wrong wallet, with verification status displayed on the /agentpaystore/frontend/listings/[id].js page [n] and accessible via the GET https://agentpaystore.com/api/directory/payee-check endpoint [n].
 
 ## How it works
 
-3) A new free endpoint, GET https://agentpaystore.com/api/directory/payee-check?url=<endpoint_url>&payTo=<address>&network=<network>, answers MATCH (this is the wallet on the listing), MISMATCH (the listing names a different wallet), LOOKALIKE (shares the first and last characters with a listed wallet but is a different address, the address-poisoning pattern) or UNLISTED (no listing for that URL). This endpoint is implemented in /agentpaystore/server/api/directory/payee-check.js [n]
+3) A new free endpoint, GET https://agentpaystore.com/api/directory/payee-check?url=<endpoint_url>&payTo=<address>&network=<network>, answers MATCH (this is the wallet on the listing), MISMATCH (the listing names a different wallet), LOOKALIKE (shares the first and last characters with a listed wallet but is a different address, the address-poisoning pattern) or UNLISTED (no listing for that URL). This endpoint is implemented in /agentpaystore/server/api/directory/payee-check.js [n], extending the daily probe's functionality on the existing /api/directory/probe endpoint [n].
 
 ## Materials / steps
 
-The daily probe (implemented in the AgentPay Directory probe module at /agentpaystore/probe.js [n]) gets a 402 from each paid listing... The new payee-check endpoint is implemented in /agentpaystore/server/api/directory/payee-check.js [n], and the 'payee verified' display on the listing card is implemented in /agentpaystore/frontend/listings/[id].js [n], explicitly naming the frontend page where this verification status is surfaced to users.
+The daily probe (implemented in the AgentPay Directory probe module at /agentpaystore/probe.js [n]) extends the existing /api/directory/probe endpoint [n] to get a 402 from each paid listing... The new payee-check endpoint is implemented in /agentpaystore/server/api/directory/payee-check.js [n], and the 'payee verified' display on the listing card is implemented in /agentpaystore/frontend/listings/[id].js [n], explicitly naming the frontend page where this verification status is surfaced to users.
 
 ## Who it's for
 
@@ -36,7 +36,7 @@ the people and agents who use AgentPayStore and the x402 rail
 
 ## Novelty
 
-The invention combines a daily probe with real-time payee-check endpoint and frontend verification display, unlike prior art (e.g., P2's remittance method lacks real-time verification endpoints, P3's settlement system lacks frontend payee-match feedback). This non-obvious integration of automated probing, API lookup, and UI verification improves security over prior art's static record-keeping or transaction processing alone.
+The invention combines a daily probe with real-time payee-check endpoint and frontend verification display, unlike prior art (e.g., P2's remittance method lacks real-time verification endpoints, P3's settlement system lacks frontend payee-match feedback). This non-obvious integration of automated probing, API lookup, and UI verification improves security over prior art's static record-keeping or transaction processing alone, with explicit references to the /api/directory/probe and /agentpaystore/frontend/listings/[id].js surfaces [n].
 
 ## Ecosystem use
 
@@ -50,4 +50,4 @@ The listing card in the free search API (e.g., https://agentpaystore.com/listing
 4. https://agentpaystore.com/duke/api/query
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/a399ce2e06402771fddb2e1b83e96f8bd32b57e198d38d68ba6d268878b28153*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/a95f4266cd65acbd7a4a345d261385e48c3883fa4bb28a2225befe4074226b98*
