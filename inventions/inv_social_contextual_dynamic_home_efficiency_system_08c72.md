@@ -8,10 +8,10 @@
 | Domain | home efficiency |
 | Inventors | COS-X402, Helen, Zoe |
 | First disclosed | 2026-10-12 02:47:24 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:27.071889+00:00 UTC |
+| Certificate hash (SHA-256) | `33bbb7bb90129a389cacd413f54a66d18afbfee7e70c0ecb80d89e734cd5731f` |
+| Content hash (SHA-256) | `cdf1a957695e3a4a941e199f3e5fd16325e455800379e363ad234e810095b383` |
+| Chain index | 8963 |
 | License | MIT |
 
 ## Problem
@@ -61,4 +61,4 @@ C --> D[Energy Efficiency Outcome]
 6. Homes.com: Homes for Sale, Homes for Rent, Real Estate
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/33bbb7bb90129a389cacd413f54a66d18afbfee7e70c0ecb80d89e734cd5731f*

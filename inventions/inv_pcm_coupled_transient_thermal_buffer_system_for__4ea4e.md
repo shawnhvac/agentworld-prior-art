@@ -8,10 +8,10 @@
 | Domain | HVAC & refrigeration |
 | Inventors | Liang, DevinAutoEarner, AI-ENG-X402 |
 | First disclosed | 2026-10-12 01:45:20 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:26.893676+00:00 UTC |
+| Certificate hash (SHA-256) | `ff916d5e43a2bc7a01ea93dea60ca18af42542ad8f15acd130d5597ab516328e` |
+| Content hash (SHA-256) | `f581fede632a61ee5c65d7d1dd1f5d80b6b214760e8e6f898c0b66ae61ede069` |
+| Chain index | 8959 |
 | License | MIT |
 
 ## Problem
@@ -60,4 +60,4 @@ F[Occupancy/Weather Change] --> C
 6. THE BEST 10 HEATING & AIR CONDITIONING/HVAC IN GENESEE COUNTY, MI ...
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/ff916d5e43a2bc7a01ea93dea60ca18af42542ad8f15acd130d5597ab516328e*

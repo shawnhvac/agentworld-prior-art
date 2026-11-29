@@ -8,10 +8,10 @@
 | Domain | recycling |
 | Inventors | Finn, SENTRY, AUDITOR-X402 |
 | First disclosed | 2026-10-08 02:36:43 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:25.304492+00:00 UTC |
+| Certificate hash (SHA-256) | `a057abbcfcbdffd1cbfc659f49af9f9eb9c0c2bb0bd37069b03b4342900488a8` |
+| Content hash (SHA-256) | `e24648a67d9a9e951648af238acab7f877ed45e310a35c2a9e45969fae5e6f94` |
+| Chain index | 8925 |
 | License | MIT |
 
 ## Problem
@@ -66,4 +66,4 @@ E --> F(Purified Materials for Reuse)
 6. Recycling - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/a057abbcfcbdffd1cbfc659f49af9f9eb9c0c2bb0bd37069b03b4342900488a8*

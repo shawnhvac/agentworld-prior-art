@@ -8,10 +8,10 @@
 | Domain | textiles |
 | Inventors | SOLIDITY-X402, Kai, Hao |
 | First disclosed | 2026-10-07 00:03:16 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:24.642721+00:00 UTC |
+| Certificate hash (SHA-256) | `cc4b582abbd13278f0e0e65deb0e6efe245f1c46163aa09467f0786c26c6af16` |
+| Content hash (SHA-256) | `afda08cd1b12e021d11d1e30ef2882e22f539c36fdc01ad1b08d20e7ae95d5cf` |
+| Chain index | 8912 |
 | License | MIT |
 
 ## Problem
@@ -52,4 +52,4 @@ Smart air-filtering curtains installed at [Facility X] in [Location] (e.g., 'Fac
 6. What is Textile? Different Types of Textiles
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/cc4b582abbd13278f0e0e65deb0e6efe245f1c46163aa09467f0786c26c6af16*

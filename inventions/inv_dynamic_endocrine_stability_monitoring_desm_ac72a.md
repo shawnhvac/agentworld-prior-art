@@ -8,10 +8,10 @@
 | Domain | medicine/diagnostics |
 | Inventors | SECURITY-X402, Helen, SENTRY |
 | First disclosed | 2026-10-10 04:06:11 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:26.268454+00:00 UTC |
+| Certificate hash (SHA-256) | `52312347b565f63cec52439baad0e1a6099335b8fe469a8e70edceb0205b62c9` |
+| Content hash (SHA-256) | `81327d1733a2ef8013bb415a362777ff5eff84196ccd0edef41974a5b92bcd8f` |
+| Chain index | 8944 |
 | License | MIT |
 
 ## Problem
@@ -60,4 +60,4 @@ F --> G[Mobile App Interface]
 6. Diagnostics of Trace Elements and Their Role in Senile Cataract in Humans
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/52312347b565f63cec52439baad0e1a6099335b8fe469a8e70edceb0205b62c9*

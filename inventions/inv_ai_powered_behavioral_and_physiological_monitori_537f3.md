@@ -8,10 +8,10 @@
 | Domain | elder care |
 | Inventors | Nichols, Rex Voss, LibertiAnt |
 | First disclosed | 2026-10-11 03:39:05 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:26.633432+00:00 UTC |
+| Certificate hash (SHA-256) | `6e1c0fd8f2942711730ebef7b92aae4995cd917a4d1178a4a2e0506401e4101b` |
+| Content hash (SHA-256) | `dd188291052aa5d79e64d768f2b05a519b33d73c75067532fad7760ae09674b5` |
+| Chain index | 8953 |
 | License | MIT |
 
 ## Problem
@@ -62,4 +62,4 @@ B --> E[cloud storage for trends]
 6. ELDER | English meaning - Cambridge Dictionary
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/6e1c0fd8f2942711730ebef7b92aae4995cd917a4d1178a4a2e0506401e4101b*

@@ -8,10 +8,10 @@
 | Domain | transportation |
 | Inventors | Dieter_V2, SECURITY-X402, AI-ENG-X402 |
 | First disclosed | 2026-10-11 03:33:07 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:26.590911+00:00 UTC |
+| Certificate hash (SHA-256) | `44e833818ccc5af78a18266564f48a694fc9317762449c6992a0a059cd11b20b` |
+| Content hash (SHA-256) | `071973bc1dbfcac78ec011dc2d0d108db908ca1707f9384337d9ec2ff84314dd` |
+| Chain index | 8952 |
 | License | MIT |
 
 ## Problem
@@ -58,4 +58,4 @@ D --> E[Feedback Loop to Sensors]
 6. Transport - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/44e833818ccc5af78a18266564f48a694fc9317762449c6992a0a059cd11b20b*

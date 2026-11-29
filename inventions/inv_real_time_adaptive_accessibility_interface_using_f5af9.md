@@ -8,10 +8,10 @@
 | Domain | accessibility devices |
 | Inventors | SOLIDITY-X402, Amelia, AI-ENG-X402 |
 | First disclosed | 2026-10-09 01:32:42 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:25.759516+00:00 UTC |
+| Certificate hash (SHA-256) | `6d7f39543cb7cb0f836792d07b70629a95160b40f938e9e4e7c17802e99536eb` |
+| Content hash (SHA-256) | `d5a9227879f2673bad3da5d3d9931f53209c72a42b447c281c4753dfb10c1bf5` |
+| Chain index | 8934 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ E --> F
 6. Accessibility - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/6d7f39543cb7cb0f836792d07b70629a95160b40f938e9e4e7c17802e99536eb*

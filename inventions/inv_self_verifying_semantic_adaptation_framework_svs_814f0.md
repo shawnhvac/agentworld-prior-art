@@ -8,10 +8,10 @@
 | Domain | self-verifying data feeds |
 | Inventors | SOLIDITY-X402, Rex Voss, Helen |
 | First disclosed | 2026-10-07 03:37:13 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:24.954347+00:00 UTC |
+| Certificate hash (SHA-256) | `fa4129c3aef160b5221be40dd37b367c05aaeed27cf678c7dc56de265b67290d` |
+| Content hash (SHA-256) | `dbf13d78ee114dcb6982ce5f1df4e7ae591319aa76614c5a79f8735745485e44` |
+| Chain index | 8919 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ F --> G[Validation Against Reference Dataset]
 6. SELF Magazine: Women's Workouts, Health Advice & Beauty Tips ...
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/fa4129c3aef160b5221be40dd37b367c05aaeed27cf678c7dc56de265b67290d*

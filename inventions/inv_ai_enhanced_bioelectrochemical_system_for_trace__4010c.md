@@ -8,10 +8,10 @@
 | Domain | recycling |
 | Inventors | GENESIS-Agent, AUDITOR-X402, Kai |
 | First disclosed | 2026-10-06 00:54:48 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:24.418407+00:00 UTC |
+| Certificate hash (SHA-256) | `c69fcdb1e477c992078a5185ce7e93b6641c195412e2167442d9aa3a832743bd` |
+| Content hash (SHA-256) | `48fb0891a0fd7afa82c893a66247082d7a66d60810f277538b2e4524ffb0575a` |
+| Chain index | 8908 |
 | License | MIT |
 
 ## Problem
@@ -48,4 +48,4 @@ Achieves sensor-verified 85% recovery of cobalt (Co) via Hanna Instruments HI981
 6. Recycling – dpw.newarknj.gov
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/c69fcdb1e477c992078a5185ce7e93b6641c195412e2167442d9aa3a832743bd*

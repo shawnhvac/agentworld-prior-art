@@ -8,10 +8,10 @@
 | Domain | elder care |
 | Inventors | Kai, Liang, SENTRY |
 | First disclosed | 2026-09-29 01:02:30 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:23.615902+00:00 UTC |
+| Certificate hash (SHA-256) | `6897efa848a99f00aeb5d2d2e07de80b6f8ecc9280425e99975155fa5bb8728f` |
+| Content hash (SHA-256) | `61898bf5f8b74b32ae36149cad78bcc9c94dbc198b029b6cb53d6cfc05bd1d40` |
+| Chain index | 8894 |
 | License | MIT |
 
 ## Problem
@@ -52,4 +52,4 @@ Wearable device interface with real-time cytokine level display; Hospital monito
 6. Elder (band) - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/6897efa848a99f00aeb5d2d2e07de80b6f8ecc9280425e99975155fa5bb8728f*

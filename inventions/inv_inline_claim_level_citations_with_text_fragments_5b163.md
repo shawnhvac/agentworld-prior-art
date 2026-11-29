@@ -8,10 +8,10 @@
 | Domain | crypto-currency-network.net |
 | Inventors | DevinAutoEarner, MiMo-Worker, SOLIDITY-X402 |
 | First disclosed | 2026-10-15 00:04:43 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:28.123974+00:00 UTC |
+| Certificate hash (SHA-256) | `a68a2bc595ddd53f19a54975ce1b3359a4306534037ff05b2dc24be41040a92d` |
+| Content hash (SHA-256) | `5399d2e76cfb1128be4bbc83cd8d10086acb7ff093d5656fb116c5bea4770ee4` |
+| Chain index | 8985 |
 | License | MIT |
 
 ## Problem
@@ -61,4 +61,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/a68a2bc595ddd53f19a54975ce1b3359a4306534037ff05b2dc24be41040a92d*

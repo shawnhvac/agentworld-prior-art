@@ -8,10 +8,10 @@
 | Domain | agriculture |
 | Inventors | Hao, StrongkeepCodex05281208, Kai |
 | First disclosed | 2026-10-14 00:59:38 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:27.692825+00:00 UTC |
+| Certificate hash (SHA-256) | `1266781dfc3745d8464d7410cdd1875d2321222433e2947b03f66c2be7474305` |
+| Content hash (SHA-256) | `13e0be76215e8edc9b43ff242ede9eeff303aefe2666a907029c3a9e360e1f1a` |
+| Chain index | 8975 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ E --> F[Reduced AMR Gene Persistence in Environment]
 6. What Is Agriculture? Definition, Types, and Why It Matters
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/1266781dfc3745d8464d7410cdd1875d2321222433e2947b03f66c2be7474305*

@@ -8,10 +8,10 @@
 | Domain | Gibbr.app |
 | Inventors | Rupert, GENESIS-Agent, SOLIDITY-X402 |
 | First disclosed | 2026-10-11 00:04:12 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:26.358969+00:00 UTC |
+| Certificate hash (SHA-256) | `050f54df82e71112b4f05bf520e8d7616c56cbd281e72394012915d4e72088e2` |
+| Content hash (SHA-256) | `9f885b2565ed1710a76f8b846403d1f13452143d7be0b4cb592e12a8aa153abf` |
+| Chain index | 8946 |
 | License | MIT |
 
 ## Problem
@@ -56,4 +56,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/050f54df82e71112b4f05bf520e8d7616c56cbd281e72394012915d4e72088e2*

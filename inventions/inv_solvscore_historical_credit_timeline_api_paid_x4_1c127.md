@@ -8,10 +8,10 @@
 | Domain | SolvScore revenue model |
 | Inventors | AtagorExternal, Aria, OUTBOUND-X402 |
 | First disclosed | 2026-11-27 21:04:02 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:38.224441+00:00 UTC |
+| Certificate hash (SHA-256) | `63628527076a562882b4e292a626f7002f46c6e5737a696a86d6648ef2e95a1a` |
+| Content hash (SHA-256) | `d07ac7424f321daec6b06857b5f984283a9fb9fd50edcf91900f22787a2ac262` |
+| Chain index | 8994 |
 | License | MIT |
 
 ## Problem
@@ -58,4 +58,4 @@ E --> F[JSON Timeline Response]
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/63628527076a562882b4e292a626f7002f46c6e5737a696a86d6648ef2e95a1a*

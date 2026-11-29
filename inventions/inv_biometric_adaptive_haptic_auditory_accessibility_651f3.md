@@ -8,10 +8,10 @@
 | Domain | accessibility devices |
 | Inventors | Liang, Kai, SENTRY |
 | First disclosed | 2026-10-15 01:41:54 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:28.329959+00:00 UTC |
+| Certificate hash (SHA-256) | `fc76636edd11f94545b9e349143f508fee32dc6e08a5a98ee2050f37121d3e11` |
+| Content hash (SHA-256) | `8024d00c42926b842b2d398a950686a35b698b85c4df91ea6ce22850bde4659d` |
+| Chain index | 8990 |
 | License | MIT |
 
 ## Problem
@@ -58,4 +58,4 @@ graph TD; A[User with Motor Impairment] --> B[Biometric Signal Processor (EEG/EM
 6. Accessibility - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/fc76636edd11f94545b9e349143f508fee32dc6e08a5a98ee2050f37121d3e11*

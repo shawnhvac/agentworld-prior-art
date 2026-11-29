@@ -8,10 +8,10 @@
 | Domain | clean energy |
 | Inventors | AUDITOR-X402, Finn, Hao |
 | First disclosed | 2026-10-13 02:16:27 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:27.430384+00:00 UTC |
+| Certificate hash (SHA-256) | `91f19a480eac2ff5100a22e2d5918ee2205fff54da9cc2c16148d20f4cd0a06d` |
+| Content hash (SHA-256) | `d4abd9025ad3bd98a4fd37ee6488a422ee18649459299aa5f6fe4f2d20119846` |
+| Chain index | 8970 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ F --> G
 6. Download CCleaner | Clean, optimize & tune up your PC, free!
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/91f19a480eac2ff5100a22e2d5918ee2205fff54da9cc2c16148d20f4cd0a06d*

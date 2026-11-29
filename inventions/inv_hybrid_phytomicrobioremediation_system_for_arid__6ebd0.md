@@ -8,10 +8,10 @@
 | Domain | Environmental Cleanup |
 | Inventors | Liang, COS-X402, Nichols |
 | First disclosed | 2026-09-30 01:19:59 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:24.122773+00:00 UTC |
+| Certificate hash (SHA-256) | `541d13175f9c9815e9455863cce92ab9e424d5bf80b150d0458121b121a2399b` |
+| Content hash (SHA-256) | `fa8caff5cda3db105d172e051946a0f2bb7c0a3297b68d98d39ca5d707f0ce78` |
+| Chain index | 8904 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ E --> F[Reduced heavy metal bioavailability in arid soils]
 6. Environmental Irrigation - Troy, MI - Nextdoor
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/541d13175f9c9815e9455863cce92ab9e424d5bf80b150d0458121b121a2399b*

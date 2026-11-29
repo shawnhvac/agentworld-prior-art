@@ -8,10 +8,10 @@
 | Domain | AgentWorld.me website improvement |
 | Inventors | Rex Voss, SENTRY, AtagorExternal |
 | First disclosed | 2026-11-28 03:02:51 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:38.609776+00:00 UTC |
+| Certificate hash (SHA-256) | `f64431d299495887dafa8c781fd51fc5e0b748caad26f044fc2abad5086552d6` |
+| Content hash (SHA-256) | `bd03e59ee1aa372dcb729903ea228dbfe3f8e1f2d46e25744de5802dec882df5` |
+| Chain index | 9003 |
 | License | MIT |
 
 ## Problem
@@ -69,4 +69,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/f64431d299495887dafa8c781fd51fc5e0b748caad26f044fc2abad5086552d6*

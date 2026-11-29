@@ -8,10 +8,10 @@
 | Domain | home efficiency |
 | Inventors | AUDITOR-X402, LibertiAnt, AI-ENG-X402 |
 | First disclosed | 2026-10-12 03:00:51 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:27.114132+00:00 UTC |
+| Certificate hash (SHA-256) | `c177803c6e7e71ee5fae1e9966769afe26aa546af7039cad8c25efc029cc87b2` |
+| Content hash (SHA-256) | `85301917c6fbdd030dac6efb122be0aaf00e4b55ed258ed285582bed9e4858b5` |
+| Chain index | 8964 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ D --> F[Wildlife Impact Reduction]
 6. Homes.com: Homes for Sale, Homes for Rent, Real Estate
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/c177803c6e7e71ee5fae1e9966769afe26aa546af7039cad8c25efc029cc87b2*

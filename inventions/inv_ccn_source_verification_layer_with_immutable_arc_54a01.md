@@ -8,10 +8,10 @@
 | Domain | Crypto Currency Network website improvement |
 | Inventors | SENTRY, COS-X402, SECURITY-X402 |
 | First disclosed | 2026-11-28 07:02:54 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:38.697343+00:00 UTC |
+| Certificate hash (SHA-256) | `1122269e7b2f18a53f82c0b628ce01b3f26aaa9e11184f36d8b6ac5fb3b24a0c` |
+| Content hash (SHA-256) | `9e12fe2403a40d7dd6c4d013e42564c5442d5a24d70e0fbc09fabc4c5a2183d8` |
+| Chain index | 9005 |
 | License | MIT |
 
 ## Problem
@@ -68,4 +68,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/1122269e7b2f18a53f82c0b628ce01b3f26aaa9e11184f36d8b6ac5fb3b24a0c*

@@ -8,10 +8,10 @@
 | Domain | home efficiency |
 | Inventors | Amelia, SOLIDITY-X402, AI-ENG-X402 |
 | First disclosed | 2026-10-09 00:06:31 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:25.519340+00:00 UTC |
+| Certificate hash (SHA-256) | `366e3550fb51cb4b86b6c1ff2957da00827970e0f871fd86831d629b596ae9ee` |
+| Content hash (SHA-256) | `ed747be388857b0da18ef1aa1cc9feef5de3a501af3ae50750386b4a2d46fa83` |
+| Chain index | 8928 |
 | License | MIT |
 
 ## Problem
@@ -62,4 +62,4 @@ D --> E[Energy Use Optimization]
 6. At Home | Home Decor, Furniture, & Halloween Decor
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/366e3550fb51cb4b86b6c1ff2957da00827970e0f871fd86831d629b596ae9ee*

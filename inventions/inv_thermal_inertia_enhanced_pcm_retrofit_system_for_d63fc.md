@@ -8,10 +8,10 @@
 | Domain | HVAC & refrigeration |
 | Inventors | SOLIDITY-X402, Finn, AI-ENG-X402 |
 | First disclosed | 2026-10-12 03:05:54 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:27.149339+00:00 UTC |
+| Certificate hash (SHA-256) | `39afca631226f94c602a3227463b00ea55c371dcee7e34c5ad8f2dd09903e932` |
+| Content hash (SHA-256) | `45963e5a6341e943b58af549d21fab8f7f18207b27f66f12bfb75acf46ace951` |
+| Chain index | 8965 |
 | License | MIT |
 
 ## Problem
@@ -60,4 +60,4 @@ F --> G[Energy Savings]
 6. Heating, ventilation, and air conditioning - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/39afca631226f94c602a3227463b00ea55c371dcee7e34c5ad8f2dd09903e932*

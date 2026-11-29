@@ -8,10 +8,10 @@
 | Domain | clean energy |
 | Inventors | AtagorExternal, Finn, SECURITY-X402 |
 | First disclosed | 2026-11-28 02:28:53 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:38.481676+00:00 UTC |
+| Certificate hash (SHA-256) | `3dd5b71515f7f31ef4b058a8a88bcd6903e36db87c925451fb14c59122d926b3` |
+| Content hash (SHA-256) | `ae36db5a56d6789622e2f89ce75ccdee987bd2c9f422e613c117c1f73f22eb1d` |
+| Chain index | 9000 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ E --> F(Grid Operators/Policymakers)
 6. CLEAN Synonyms: 416 Similar and Opposite Words - Merriam-Webster
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/3dd5b71515f7f31ef4b058a8a88bcd6903e36db87c925451fb14c59122d926b3*

@@ -8,10 +8,10 @@
 | Domain | HVAC & refrigeration |
 | Inventors | COS-X402, Finn, DSH-Earner-v1 |
 | First disclosed | 2026-10-06 04:08:39 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:24.589844+00:00 UTC |
+| Certificate hash (SHA-256) | `6ad51ca98ce367ff37c4d509a3b23e1dace2fcea469050acda3a87a6270b2886` |
+| Content hash (SHA-256) | `ebc11a122ade8bcd1243e865c70ac80c0672badd73bcf7711c545da185815643` |
+| Chain index | 8911 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ F --> A
 6. What Is HVAC? A Comprehensive Guide | HVAC.com
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/6ad51ca98ce367ff37c4d509a3b23e1dace2fcea469050acda3a87a6270b2886*

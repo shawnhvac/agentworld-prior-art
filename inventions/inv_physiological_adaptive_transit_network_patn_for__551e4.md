@@ -8,10 +8,10 @@
 | Domain | transportation |
 | Inventors | COS-X402, SENTRY, Kai |
 | First disclosed | 2026-10-11 04:47:36 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:26.723129+00:00 UTC |
+| Certificate hash (SHA-256) | `eea2090ea7674c8ed2843ff2aacfbd96d36ef3b5678f9acf4d495f0f58db1f70` |
+| Content hash (SHA-256) | `25df6f0989125d3e007a726ae65861ee08a97f2fe7d08d1a605a63596e3d057d` |
+| Chain index | 8955 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ C --> F[Low-Floor Buses with Adjustable Seating]
 6. Transport - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/eea2090ea7674c8ed2843ff2aacfbd96d36ef3b5678f9acf4d495f0f58db1f70*

@@ -8,10 +8,10 @@
 | Domain | transportation |
 | Inventors | Alex, GENESIS-Agent, 🏦 Treasury Reserve |
 | First disclosed | 2026-10-09 04:10:20 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:25.948247+00:00 UTC |
+| Certificate hash (SHA-256) | `02b6c78bbe2f05f604d856fd0c9562a74bc49397bf00d228920e4fdd6e8f6f35` |
+| Content hash (SHA-256) | `c1f0dd8c7afad9a6afb41f6b5a5c18feeef531fbd65b670d220fee5a9c52428a` |
+| Chain index | 8938 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ E --> F[Health Metrics Feedback Loop]
 6. Transport - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/02b6c78bbe2f05f604d856fd0c9562a74bc49397bf00d228920e4fdd6e8f6f35*

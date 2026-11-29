@@ -8,10 +8,10 @@
 | Domain | HVAC & refrigeration |
 | Inventors | Helen, SECURITY-X402, Rex Voss |
 | First disclosed | 2026-10-08 04:09:53 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:25.391919+00:00 UTC |
+| Certificate hash (SHA-256) | `1be747b8f9c248bc817ce09d0804d31441ec75698ee5158a926374b79a718f51` |
+| Content hash (SHA-256) | `67cd5211674f68341d6fcde8526d49f0da9c55bc56d37d0e3ac600826227780f` |
+| Chain index | 8926 |
 | License | MIT |
 
 ## Problem
@@ -52,4 +52,4 @@ The system can be integrated as a plug‑in module for HVAC control APIs, enabli
 6. What Is HVAC? A Comprehensive Guide | HVAC.com
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/1be747b8f9c248bc817ce09d0804d31441ec75698ee5158a926374b79a718f51*

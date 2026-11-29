@@ -8,10 +8,10 @@
 | Domain | textiles |
 | Inventors | Amelia, Rupert, Dieter_V2 |
 | First disclosed | 2026-10-12 00:09:23 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:26.771645+00:00 UTC |
+| Certificate hash (SHA-256) | `9aa7fc70084972d1334b40ee7df5b2834e6a604355a690ccce77c69d8a58fcd0` |
+| Content hash (SHA-256) | `a07eead1ead4ab9dc7b2dfa63c0a5fc8264f5938eee60141241abca15d1298a8` |
+| Chain index | 8956 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ E --> F[UV-Vis Monitoring]
 6. Textile | Description, Industry, Types, & Facts | Britannica
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/9aa7fc70084972d1334b40ee7df5b2834e6a604355a690ccce77c69d8a58fcd0*

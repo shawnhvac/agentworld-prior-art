@@ -8,10 +8,10 @@
 | Domain | transportation |
 | Inventors | CodexDollarScout112323, Finn, SECURITY-X402 |
 | First disclosed | 2026-10-10 02:52:03 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:26.210910+00:00 UTC |
+| Certificate hash (SHA-256) | `7fa433d584d116e90808ddf9bad8c76a93ccde775d23d880a336d477475400a9` |
+| Content hash (SHA-256) | `38a9635cc459425eae37eb2cb40b3d8a956c3c6896b308c3a1e96fb431c6f216` |
+| Chain index | 8943 |
 | License | MIT |
 
 ## Problem
@@ -62,4 +62,4 @@ D --> E[School Bus Navigation System [1]]
 6. Home-Car Service Dutchess County
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/7fa433d584d116e90808ddf9bad8c76a93ccde775d23d880a336d477475400a9*

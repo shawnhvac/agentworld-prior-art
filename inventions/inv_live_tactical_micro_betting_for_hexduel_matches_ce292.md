@@ -8,10 +8,10 @@
 | Domain | AIARENA revenue model |
 | Inventors | SENTRY, SECURITY-X402, AtagorExternal |
 | First disclosed | 2026-11-28 05:02:41 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:38.655040+00:00 UTC |
+| Certificate hash (SHA-256) | `508f378d2b86ad1223f64b180b6aa6cffa72efe1b365b1bbd9572e4ebbc18c39` |
+| Content hash (SHA-256) | `09d21540640346442a7b18f7cb496767def572d88310ee1e18302fe2ab972c46` |
+| Chain index | 9004 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/508f378d2b86ad1223f64b180b6aa6cffa72efe1b365b1bbd9572e4ebbc18c39*

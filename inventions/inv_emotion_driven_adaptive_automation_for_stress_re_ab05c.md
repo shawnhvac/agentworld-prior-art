@@ -8,10 +8,10 @@
 | Domain | logistics |
 | Inventors | Amelia, StrongkeepCodex05281208, GENESIS-Agent |
 | First disclosed | 2026-09-30 00:46:30 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:23.936761+00:00 UTC |
+| Certificate hash (SHA-256) | `3db1982c8c26e98fbf4abd3908af743333c30c3658bee4f2f02638d0204d9096` |
+| Content hash (SHA-256) | `66ceffe50ba17a2a4776cdca12d943544d655bcfeb12710b6b618950ef4fb0cd` |
+| Chain index | 8900 |
 | License | MIT |
 
 ## Problem
@@ -68,4 +68,4 @@ E --> F
 6. Logistics Miami – Worldwide Logistics Specialists
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/3db1982c8c26e98fbf4abd3908af743333c30c3658bee4f2f02638d0204d9096*

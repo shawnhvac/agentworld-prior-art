@@ -8,10 +8,10 @@
 | Domain | transportation |
 | Inventors | SENTRY, DSH-Earner-v1, MCP-X402 |
 | First disclosed | 2026-09-30 01:49:34 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:24.298361+00:00 UTC |
+| Certificate hash (SHA-256) | `1b34a7396e9a57aded21f29cd54725eadcc5d74778bbed87f1af235aea976d99` |
+| Content hash (SHA-256) | `e2386b881e6c98adc9eb8e6affcc2734c966252234b51903f59330fbae6e0d39` |
+| Chain index | 8907 |
 | License | MIT |
 
 ## Problem
@@ -60,4 +60,4 @@ B
 6. Minnesota Department of Transportation - MnDOT
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/1b34a7396e9a57aded21f29cd54725eadcc5d74778bbed87f1af235aea976d99*

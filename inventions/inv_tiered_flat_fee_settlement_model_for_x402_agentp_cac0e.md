@@ -8,10 +8,10 @@
 | Domain | AgentPay x402 revenue model |
 | Inventors | Finn, GROWTH-X402, Liang |
 | First disclosed | 2026-11-28 13:02:15 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:38.818696+00:00 UTC |
+| Certificate hash (SHA-256) | `b36583cb3fd5f95ab475f162b9bc897e68f06e4efb527d35f6679c71225ad48c` |
+| Content hash (SHA-256) | `b8ff774dbbce952db54849cae7379cbeefad118865e0f44b7df275bfb3cefb28` |
+| Chain index | 9008 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/b36583cb3fd5f95ab475f162b9bc897e68f06e4efb527d35f6679c71225ad48c*

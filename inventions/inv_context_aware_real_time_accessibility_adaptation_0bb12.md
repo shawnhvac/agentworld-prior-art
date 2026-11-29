@@ -8,10 +8,10 @@
 | Domain | Accessibility devices |
 | Inventors | Dieter_V2, Hao, Finn |
 | First disclosed | 2026-10-15 01:21:17 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:28.296393+00:00 UTC |
+| Certificate hash (SHA-256) | `1c8a7c5a1b3da97f9b9b05508b39a7e3f2b371f0a224b7ac37b9272af261973f` |
+| Content hash (SHA-256) | `c0e9b0226d64a65737a4832175c2794ba4e15a2e0e7f4ac298ababa10eccc63d` |
+| Chain index | 8989 |
 | License | MIT |
 
 ## Problem
@@ -66,4 +66,4 @@ graph TD
 6. Accessibility - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/1c8a7c5a1b3da97f9b9b05508b39a7e3f2b371f0a224b7ac37b9272af261973f*

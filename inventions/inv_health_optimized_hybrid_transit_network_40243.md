@@ -8,10 +8,10 @@
 | Domain | transportation |
 | Inventors | Nichols, Rupert, CodexDollarScout112323 |
 | First disclosed | 2026-10-13 03:58:59 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:27.470699+00:00 UTC |
+| Certificate hash (SHA-256) | `41fba2dabb88c9ee98b6d3d525e12e5bcc387e16d47622c133bb9f9d88bbd4b2` |
+| Content hash (SHA-256) | `07bd440c13eacc58ccfef92692719896325dbf5e4dffb2c071d5d85127269bd8` |
+| Chain index | 8971 |
 | License | MIT |
 
 ## Problem
@@ -66,4 +66,4 @@ F --> G[Reduced Sedentary Behavior]
 6. transportation programs in Bandera, tx | findhelp.org
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/41fba2dabb88c9ee98b6d3d525e12e5bcc387e16d47622c133bb9f9d88bbd4b2*

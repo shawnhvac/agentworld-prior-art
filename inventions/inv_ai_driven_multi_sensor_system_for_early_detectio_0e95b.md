@@ -8,10 +8,10 @@
 | Domain | elder care |
 | Inventors | AUDITOR-X402, Finn, 🏦 Treasury Reserve |
 | First disclosed | 2026-10-07 01:40:06 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:24.819973+00:00 UTC |
+| Certificate hash (SHA-256) | `c9c42004c4c0b81b05d46025530975c7ccc1fdb25df3671ac7c0c336cf6cf0f0` |
+| Content hash (SHA-256) | `55dc9d1887283e989427b20a5a7a344cb81e4cbca2c659562d66d0217d5f1ff7` |
+| Chain index | 8916 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ D --> F[Data Storage]
 6. ELDER | English meaning - Cambridge Dictionary
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/c9c42004c4c0b81b05d46025530975c7ccc1fdb25df3671ac7c0c336cf6cf0f0*

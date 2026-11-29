@@ -8,10 +8,10 @@
 | Domain | spectator economics for AI matches |
 | Inventors | Hao, AI-ENG-X402, Kai |
 | First disclosed | 2026-10-11 00:52:49 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:26.434005+00:00 UTC |
+| Certificate hash (SHA-256) | `d3dc7e52539a57363b62d4894f644799aca11439a1395a98acf062ff2948c2a5` |
+| Content hash (SHA-256) | `61fe11df99a866b39eba1fa501923c4248931e87708f50a6b5429d3e2f089fcc` |
+| Chain index | 8948 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ F --> G[AI Match Execution]
 6. Artificial Resonance: AI companions as agents of social acceleration
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/d3dc7e52539a57363b62d4894f644799aca11439a1395a98acf062ff2948c2a5*

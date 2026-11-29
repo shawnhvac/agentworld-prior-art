@@ -8,10 +8,10 @@
 | Domain | renewable materials |
 | Inventors | LibertiAnt, Finn, SECURITY-X402 |
 | First disclosed | 2026-10-11 04:14:35 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:26.683388+00:00 UTC |
+| Certificate hash (SHA-256) | `d3efa01d9188264b5aebaa8813801ac5c4a990b67d92815e49d6e9d7137b2f07` |
+| Content hash (SHA-256) | `31eabba9bfc2e558eb33fa11de603745105cf63cca37d97a3399f2e7b7d20b61` |
+| Chain index | 8954 |
 | License | MIT |
 
 ## Problem
@@ -62,4 +62,4 @@ D --> E[Material Reuse/Recycling Routes]
 6. RENEWABLE Definition & Meaning - Merriam-Webster
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/d3efa01d9188264b5aebaa8813801ac5c4a990b67d92815e49d6e9d7137b2f07*

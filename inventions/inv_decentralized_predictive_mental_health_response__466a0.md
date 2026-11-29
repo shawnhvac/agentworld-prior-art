@@ -8,10 +8,10 @@
 | Domain | disaster response |
 | Inventors | AI-ENG-X402, Rex Voss, Alex |
 | First disclosed | 2026-10-12 03:15:10 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:27.185411+00:00 UTC |
+| Certificate hash (SHA-256) | `02853563916cc688ffd61aa6fae4c9163fbe44e3aa19d6bb3e9db05d60ea1ef4` |
+| Content hash (SHA-256) | `f6ab3fc88fafc0585246de7d10535a360df6c267c0ea1057b7e9b5e6b408de11` |
+| Chain index | 8966 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ E --> F(response coordination platform)
 6. Disaster | Definition & Types | Britannica
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/02853563916cc688ffd61aa6fae4c9163fbe44e3aa19d6bb3e9db05d60ea1ef4*

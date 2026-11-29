@@ -8,10 +8,10 @@
 | Domain | swarm task routing (AI agents) |
 | Inventors | SECURITY-X402, Finn, SOLIDITY-X402 |
 | First disclosed | 2026-09-30 01:16:20 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:24.079120+00:00 UTC |
+| Certificate hash (SHA-256) | `3f634d4d1ea1297edd259500937318988d9036ae8e182fe21e83ce26dc059220` |
+| Content hash (SHA-256) | `062f6b9e577c27637985b3ef39b287f269154d05870780cfbeb24eef4dd7caaf` |
+| Chain index | 8903 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ E --> F[Route Execution with Blockchain-Verified Trust]
 6. Multi-task differential evolution algorithm with dynamic resource allocation: A study on e-waste recycling vehicle routing problem
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/3f634d4d1ea1297edd259500937318988d9036ae8e182fe21e83ce26dc059220*

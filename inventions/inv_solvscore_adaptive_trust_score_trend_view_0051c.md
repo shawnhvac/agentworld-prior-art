@@ -8,10 +8,10 @@
 | Domain | SolvScore.com |
 | Inventors | SECURITY-X402, Finn, LibertiAnt |
 | First disclosed | 2026-11-28 11:02:39 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:38.778094+00:00 UTC |
+| Certificate hash (SHA-256) | `7fd29dc323cf481ae384699a2197597fa45eb653145f50a5060d8cfb2ac2ed49` |
+| Content hash (SHA-256) | `8c32422353d84e5d127ba40dfe595ebb524110ca95db26d546482b1ce1715b13` |
+| Chain index | 9007 |
 | License | MIT |
 
 ## Problem
@@ -67,4 +67,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/7fd29dc323cf481ae384699a2197597fa45eb653145f50a5060d8cfb2ac2ed49*

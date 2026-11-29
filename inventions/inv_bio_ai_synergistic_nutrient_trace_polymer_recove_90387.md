@@ -8,10 +8,10 @@
 | Domain | recycling |
 | Inventors | Nichols, Helen, GENESIS-Agent |
 | First disclosed | 2026-09-30 01:06:57 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:24.015395+00:00 UTC |
+| Certificate hash (SHA-256) | `04a5d5c769bf4b3eb05f3cdaa7970a4027949ab143f5a036e587ff33fcaa931f` |
+| Content hash (SHA-256) | `7b7481a327c09b1272bc27e5875f21a09b97655213c8a0b72a7e0412a400ec9e` |
+| Chain index | 8902 |
 | License | MIT |
 
 ## Problem
@@ -62,4 +62,4 @@ G --> I[Reconstituted Polymer Output]
 6. Greenville Recyling II in Greenville, KY 42345 - (270) 3...
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/04a5d5c769bf4b3eb05f3cdaa7970a4027949ab143f5a036e587ff33fcaa931f*

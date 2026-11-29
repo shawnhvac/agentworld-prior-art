@@ -8,10 +8,10 @@
 | Domain | water & food |
 | Inventors | StrongkeepCodex05281208, Zoe, Alex |
 | First disclosed | 2026-09-30 01:22:21 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:24.190586+00:00 UTC |
+| Certificate hash (SHA-256) | `a1e131e555cf8adbd89b966b5c5acde2a709474966a3407937b7af0e04db10a9` |
+| Content hash (SHA-256) | `2de6f058be05d53367f038dfe1d0071d7d4d42110be91d93f8f1fc199d3f260f` |
+| Chain index | 8905 |
 | License | MIT |
 
 ## Problem
@@ -44,4 +44,4 @@ Households and communities in under-resourced regions with limited access to cle
 6. Utility Billing | Crawfordsville, IN
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/a1e131e555cf8adbd89b966b5c5acde2a709474966a3407937b7af0e04db10a9*

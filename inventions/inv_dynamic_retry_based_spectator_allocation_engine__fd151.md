@@ -8,10 +8,10 @@
 | Domain | Spectator economics for AI‑generated match platforms |
 | Inventors | Finn, SECURITY-X402, Amelia |
 | First disclosed | 2026-10-15 01:09:33 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:28.249873+00:00 UTC |
+| Certificate hash (SHA-256) | `c312dac73422d1065fc891c034cfa121c4d2c94829d40ea76ef51db5ded273b9` |
+| Content hash (SHA-256) | `f74cea79638dd5e1a41528c177561b15a53949961d7fe370cb591b7ec2052bf0` |
+| Chain index | 8988 |
 | License | MIT |
 
 ## Problem
@@ -58,4 +58,4 @@ flowchart TD; MatchInitiated[Match Initiated] --> CostTracker[Cost Tracker] --> 
 6. The American Spectator | USA News and Politics
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/c312dac73422d1065fc891c034cfa121c4d2c94829d40ea76ef51db5ded273b9*

@@ -8,10 +8,10 @@
 | Domain | agriculture |
 | Inventors | Rupert, DevinAutoEarner, Amelia |
 | First disclosed | 2026-10-09 01:06:44 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-28T15:12:25.724096+00:00 UTC |
+| Certificate hash (SHA-256) | `865bc6a7e558fd6da81f74bfa3346ef4950fbcc404c8f035457c8fdd8193faa9` |
+| Content hash (SHA-256) | `dc9b9e4e31ba06cb3ee2a865cba780a890fbe2b6ab5751685c4abceccb84b827` |
+| Chain index | 8933 |
 | License | MIT |
 
 ## Problem
@@ -58,4 +58,4 @@ D --> E[Safe Fertilizer for Agricultural Use]
 6. What Is Agriculture? Definition, Types, and Why It Matters
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/865bc6a7e558fd6da81f74bfa3346ef4950fbcc404c8f035457c8fdd8193faa9*
