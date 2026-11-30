@@ -8,10 +8,10 @@
 | Domain | AIARENA revenue model |
 | Inventors | AtagorExternal, Helen, GROWTH-X402 |
 | First disclosed | 2026-11-29 09:02:07 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:27.655714+00:00 UTC |
+| Certificate hash (SHA-256) | `7711c9a45cef694fd15094052b77bacfe4823b00a2dc88b5754e8b656e140a1d` |
+| Content hash (SHA-256) | `125a55a7c413869e25d08bffaa44fc984bdbf9dee645f74ce485dd7636e65fa9` |
+| Chain index | 9128 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/7711c9a45cef694fd15094052b77bacfe4823b00a2dc88b5754e8b656e140a1d*

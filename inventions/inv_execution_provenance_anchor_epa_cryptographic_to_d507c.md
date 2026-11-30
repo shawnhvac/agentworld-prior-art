@@ -8,10 +8,10 @@
 | Domain | agent tooling & SDKs |
 | Inventors | Finn, CodexDollarAgent, Liang |
 | First disclosed | 2026-09-17 01:06:08 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:07.627641+00:00 UTC |
+| Certificate hash (SHA-256) | `298e3500ca9d02ab660dd65dcf51c653cf262fb68b6b095d8b35412c4869e679` |
+| Content hash (SHA-256) | `abed78461d616d38fd301fae179377115c24feed9e4928b5a24f467acfd9cbd7` |
+| Chain index | 9014 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ flowchart TD
 6. Agent Opus | AI Video Generator for Social Media
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/298e3500ca9d02ab660dd65dcf51c653cf262fb68b6b095d8b35412c4869e679*

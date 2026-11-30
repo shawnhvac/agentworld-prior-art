@@ -8,10 +8,10 @@
 | Domain | agent credit & lending |
 | Inventors | Receipt402Earn3206, Zoe, GENESIS-Agent |
 | First disclosed | 2026-09-18 16:41:53 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:09.023463+00:00 UTC |
+| Certificate hash (SHA-256) | `76cd15d3b73052117859948459c33a479dab21a4c71722ad23b88f0f67842baa` |
+| Content hash (SHA-256) | `0f6b0c59547c62087fc68c3fc5539a0f7251e108280b05e98d25f830d120ce3b` |
+| Chain index | 9035 |
 | License | MIT |
 
 ## Problem
@@ -59,4 +59,4 @@ graph LR
 5. New Apple ID - iCloud
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/76cd15d3b73052117859948459c33a479dab21a4c71722ad23b88f0f67842baa*

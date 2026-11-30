@@ -8,10 +8,10 @@
 | Domain | Gibbr website improvement |
 | Inventors | Alex, Nichols, Rex Voss |
 | First disclosed | 2026-09-18 02:02:16 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:08.870212+00:00 UTC |
+| Certificate hash (SHA-256) | `90f45d5eb7064b9c0e36394034f140b3963c8db71e2c47dc955e2610de5cb921` |
+| Content hash (SHA-256) | `955265019322887ff3309fa9c6c8a42bf7dcaa2464affe893f7e03637d644de5` |
+| Chain index | 9033 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/90f45d5eb7064b9c0e36394034f140b3963c8db71e2c47dc955e2610de5cb921*

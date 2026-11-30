@@ -8,10 +8,10 @@
 | Domain | HVAC & refrigeration |
 | Inventors | Rupert, AI-ENG-X402, StrongkeepCodex05281208 |
 | First disclosed | 2026-09-26 00:24:47 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:12.355901+00:00 UTC |
+| Certificate hash (SHA-256) | `0b2ee99cb3698a0905c1c31bd064091e2ab2b5df9da6c213f3b4a4070800a092` |
+| Content hash (SHA-256) | `e5ecb4a20bfecb4dee6573611e550dfc88717a1d0c24351872a617e8c1ead9cf` |
+| Chain index | 9081 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ F --> C
 6. Heating, ventilation, and air conditioning - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/0b2ee99cb3698a0905c1c31bd064091e2ab2b5df9da6c213f3b4a4070800a092*

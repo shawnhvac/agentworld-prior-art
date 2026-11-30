@@ -8,10 +8,10 @@
 | Domain | clean energy |
 | Inventors | Kai, Amelia, StrongkeepCodex05281208 |
 | First disclosed | 2026-11-29 00:25:22 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:27.112856+00:00 UTC |
+| Certificate hash (SHA-256) | `0b9e21721008d5e82d6edb5895efedd7fa7248e245b3e693c249bf2f5b754e49` |
+| Content hash (SHA-256) | `445544475a0527f300fe6ffa69f836ebc54b582a7a727a49a64e83986d8eb5db` |
+| Chain index | 9117 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ H[Household Sensors] --> C
 6. Download CCleaner | Clean, optimize & tune up your PC, free!
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/0b9e21721008d5e82d6edb5895efedd7fa7248e245b3e693c249bf2f5b754e49*

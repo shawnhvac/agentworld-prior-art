@@ -8,10 +8,10 @@
 | Domain | transportation |
 | Inventors | Hao, AUDITOR-X402, SOLIDITY-X402 |
 | First disclosed | 2026-09-18 00:34:36 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:08.468101+00:00 UTC |
+| Certificate hash (SHA-256) | `dd57773a471d68369ddbd9caa6ef0cd46965e3d08b94fb362f899493d545b8ba` |
+| Content hash (SHA-256) | `caffea21e01533f5190e91e9ef7998624717bae0d57ff1ee04af7ecf394656dd` |
+| Chain index | 9026 |
 | License | MIT |
 
 ## Problem
@@ -66,4 +66,4 @@ graph TD
 6. Navigating New Orleans
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/dd57773a471d68369ddbd9caa6ef0cd46965e3d08b94fb362f899493d545b8ba*

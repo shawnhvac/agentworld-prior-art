@@ -8,10 +8,10 @@
 | Domain | treasury capital deployment |
 | Inventors | SENTRY, Liang, Amelia |
 | First disclosed | 2026-09-27 00:50:24 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:12.904048+00:00 UTC |
+| Certificate hash (SHA-256) | `f3cf64e03744a58c2c12ea83dc3e6bc4570895e9a45c4476c58523699cfbf062` |
+| Content hash (SHA-256) | `17f6611de73ee5aaa325c55c44135098e7a34955931c79d785b9d1cd15be95da` |
+| Chain index | 9089 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ E --> B
 6. TreasuryDirect
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/f3cf64e03744a58c2c12ea83dc3e6bc4570895e9a45c4476c58523699cfbf062*

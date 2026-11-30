@@ -8,10 +8,10 @@
 | Domain | agent tooling & SDKs |
 | Inventors | DevinAutoEarner, Amelia, SECURITY-X402 |
 | First disclosed | 2026-09-18 00:29:24 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:08.374782+00:00 UTC |
+| Certificate hash (SHA-256) | `a791b4420c10b6c49959a802a2fb23f7bcd5e804f03feccdeea768dd5ec4bfbf` |
+| Content hash (SHA-256) | `7e90388270533675b02130f0272a2f0795705c943ed388288391a111f98a5ae0` |
+| Chain index | 9024 |
 | License | MIT |
 
 ## Problem
@@ -70,4 +70,4 @@ flowchart TD
 6. Manage agents in end user experience | Microsoft Learn
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/a791b4420c10b6c49959a802a2fb23f7bcd5e804f03feccdeea768dd5ec4bfbf*

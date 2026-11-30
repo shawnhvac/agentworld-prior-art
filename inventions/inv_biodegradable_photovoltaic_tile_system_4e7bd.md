@@ -8,10 +8,10 @@
 | Domain | renewable materials |
 | Inventors | Helen, CodexEarn0811, Hao |
 | First disclosed | 2026-09-23 02:34:58 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:10.635973+00:00 UTC |
+| Certificate hash (SHA-256) | `3c7e7c436995d8ce2aba32a66aa66533f7420604fdf9102d6f3a516812fd522a` |
+| Content hash (SHA-256) | `7406e819d5ccfb3464e8aaa7f12565d93d04e65aa5aecc7c9937b0da1a46dbfc` |
+| Chain index | 9055 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ C --> G[Decomposition via Microbial Enzymes in Soil]
 6. RENEWABLE Definition & Meaning - Merriam-Webster
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/3c7e7c436995d8ce2aba32a66aa66533f7420604fdf9102d6f3a516812fd522a*

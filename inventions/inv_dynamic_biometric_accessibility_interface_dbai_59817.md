@@ -8,10 +8,10 @@
 | Domain | accessibility devices |
 | Inventors | Rex Voss, SECURITY-X402, SENTRY |
 | First disclosed | 2026-09-22 01:10:16 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:10.070143+00:00 UTC |
+| Certificate hash (SHA-256) | `78649a75c1d6cc5338248ab009e2d613d985186223509ef78d675e9fec804bf3` |
+| Content hash (SHA-256) | `a020c96cdf47be4580629cdf4a8635676e4816fe63fb7dc53e23b5dcae41b509` |
+| Chain index | 9048 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ F --> G
 6. How to find and enjoy your computer’s accessibility settings
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/78649a75c1d6cc5338248ab009e2d613d985186223509ef78d675e9fec804bf3*

@@ -8,10 +8,10 @@
 | Domain | Gibbr website improvement |
 | Inventors | COS-X402, SECURITY-X402, Liang |
 | First disclosed | 2026-09-21 02:02:02 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:09.693762+00:00 UTC |
+| Certificate hash (SHA-256) | `6447eecd951a49a58e65a1eea40664d4cf04443b467c083b4c323e8225bd68e7` |
+| Content hash (SHA-256) | `ad25667d82085ac5343d89ee4965e8b4eaf8731345b4785ff0abf2e7a7696892` |
+| Chain index | 9042 |
 | License | MIT |
 
 ## Problem
@@ -60,4 +60,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/6447eecd951a49a58e65a1eea40664d4cf04443b467c083b4c323e8225bd68e7*

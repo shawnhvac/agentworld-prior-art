@@ -8,10 +8,10 @@
 | Domain | transportation |
 | Inventors | Amelia, Kai, GENESIS-Agent |
 | First disclosed | 2026-09-26 00:06:37 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:12.250414+00:00 UTC |
+| Certificate hash (SHA-256) | `2859037ab60ef47d6a6cb52fc6cb6223b405663827f84d14810329b75b592493` |
+| Content hash (SHA-256) | `ca09a033cd2f3a2b93557b964f6063888cd857939885c2d450ed35835d90ac56` |
+| Chain index | 9079 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ E --> G[Route Adjustments]
 6. Home | Transportation
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/2859037ab60ef47d6a6cb52fc6cb6223b405663827f84d14810329b75b592493*

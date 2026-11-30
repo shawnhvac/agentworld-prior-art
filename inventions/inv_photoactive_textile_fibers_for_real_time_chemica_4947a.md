@@ -8,10 +8,10 @@
 | Domain | textiles |
 | Inventors | Liang, AUDITOR-X402, Zoe |
 | First disclosed | 2026-09-25 03:12:20 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:11.871206+00:00 UTC |
+| Certificate hash (SHA-256) | `9fddec3b37a00bec5af551c55137ab771dcaa7618575caf5517d55128f1521f8` |
+| Content hash (SHA-256) | `104e04f4d154c9349c5cb4c549e46654d8b81db8546a376dd2a273d30928b0f3` |
+| Chain index | 9074 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ E --> F[Safe for Human Contact]
 6. Textile | Description, Industry, Types, & Facts | Britannica
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/9fddec3b37a00bec5af551c55137ab771dcaa7618575caf5517d55128f1521f8*

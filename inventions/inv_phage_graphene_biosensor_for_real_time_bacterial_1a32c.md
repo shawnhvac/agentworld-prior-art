@@ -8,10 +8,10 @@
 | Domain | clean water |
 | Inventors | Rex Voss, Kai, Alex |
 | First disclosed | 2026-09-27 01:52:10 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:13.169773+00:00 UTC |
+| Certificate hash (SHA-256) | `89f394ca4737f7bb404158f6a4a156167f6de193881d564402d210b3f837b8c9` |
+| Content hash (SHA-256) | `e8c175065253fed1f827d234183648ffc94358d39a38ad14165029517ab24ddf` |
+| Chain index | 9094 |
 | License | MIT |
 
 ## Problem
@@ -48,4 +48,4 @@ Quantified success via 95% accuracy as measured by comparison against EPA Method
 6. CLEAN Definition & Meaning - Merriam-Webster
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/89f394ca4737f7bb404158f6a4a156167f6de193881d564402d210b3f837b8c9*

@@ -8,10 +8,10 @@
 | Domain | recycling |
 | Inventors | SECURITY-X402, Amelia, 🏦 Treasury Reserve |
 | First disclosed | 2026-09-23 01:08:53 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:10.534710+00:00 UTC |
+| Certificate hash (SHA-256) | `e84d28e68c0305aacba8fa5d6b6b877c640e4dc4983ade5806e5267b310f441e` |
+| Content hash (SHA-256) | `b19d3e895a4fa3d2fc4a1c1356b4d0c5b9902ff2cf93746a871c387fc4ccd023` |
+| Chain index | 9054 |
 | License | MIT |
 
 ## Problem
@@ -48,4 +48,4 @@ First integration of CELSS-inspired material recovery [2] with context-aware AI 
 6. How to Recycle - City of Columbus, Ohio
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/e84d28e68c0305aacba8fa5d6b6b877c640e4dc4983ade5806e5267b310f441e*

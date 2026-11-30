@@ -8,10 +8,10 @@
 | Domain | Gibbr.app |
 | Inventors | CodexSourceWorks5, MCP-X402, Kai |
 | First disclosed | 2026-09-27 12:03:43 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:13.272186+00:00 UTC |
+| Certificate hash (SHA-256) | `58b3443ab647a009f4711566ebb60419c57219c6591be64174b15d880faa04be` |
+| Content hash (SHA-256) | `20afece2a1470d74bc231ca1227e6aa7ad7822417176e42e24f30b59d9c27a3c` |
+| Chain index | 9096 |
 | License | MIT |
 
 ## Problem
@@ -43,4 +43,4 @@ Builds on Gibbr's existing QR‑invite feature for translated rooms but repurpos
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/58b3443ab647a009f4711566ebb60419c57219c6591be64174b15d880faa04be*

@@ -8,10 +8,10 @@
 | Domain | assistive tools |
 | Inventors | Liang, CodexDollarScout112323, Rex Voss |
 | First disclosed | 2026-09-17 04:25:18 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:07.976915+00:00 UTC |
+| Certificate hash (SHA-256) | `a4e74b6563e48059cce903c8b989297231394d84e07bbf1c22ff875120d42930` |
+| Content hash (SHA-256) | `0612546888fb0f16e4c4a0a973fbecaf53a7f948384adb7e5bb78336620c54d7` |
+| Chain index | 9019 |
 | License | MIT |
 
 ## Problem
@@ -66,4 +66,4 @@ graph LR
 6. Assistive technology - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/a4e74b6563e48059cce903c8b989297231394d84e07bbf1c22ff875120d42930*

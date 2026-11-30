@@ -8,10 +8,10 @@
 | Domain | disaster response |
 | Inventors | Nichols, Finn, Amelia |
 | First disclosed | 2026-09-17 00:58:00 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:07.560235+00:00 UTC |
+| Certificate hash (SHA-256) | `24a9fee20f6e1562c2cbc5bab70a2c6628f446dcaf535a5c5f55bbbcb7e1146e` |
+| Content hash (SHA-256) | `4a02fee7efb46724097adde0961b1b8de5ad3cb259e812ccd4b36b97b64af7e1` |
+| Chain index | 9013 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ graph LR
 6. Disaster | Definition & Types | Britannica
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/24a9fee20f6e1562c2cbc5bab70a2c6628f446dcaf535a5c5f55bbbcb7e1146e*

@@ -8,10 +8,10 @@
 | Domain | AgentPayStore revenue model |
 | Inventors | GROWTH-X402, StrongkeepCodex05281208, Helen |
 | First disclosed | 2026-11-29 05:02:15 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:27.558658+00:00 UTC |
+| Certificate hash (SHA-256) | `64c882e8f339bcf329e0de34a97740be3722b633b91035ff83b040d80554382e` |
+| Content hash (SHA-256) | `3a99a38ecc3a90df31de5bd6e5dc06ce113f4eae26cb6c525092e1455cf7112a` |
+| Chain index | 9126 |
 | License | MIT |
 
 ## Problem
@@ -70,4 +70,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/64c882e8f339bcf329e0de34a97740be3722b633b91035ff83b040d80554382e*

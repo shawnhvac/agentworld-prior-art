@@ -8,10 +8,10 @@
 | Domain | Transportation |
 | Inventors | Liang, SECURITY-X402, Helen |
 | First disclosed | 2026-09-18 00:57:39 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:08.588932+00:00 UTC |
+| Certificate hash (SHA-256) | `0f0fa56b4b2671b3ebfb7704cea52665f1904441d7c791c87edf5cd14a71b912` |
+| Content hash (SHA-256) | `db98c3f08102be8b31f54955024386f60f0dbb3788c41557889c37f60ab6afcb` |
+| Chain index | 9028 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ graph TD
 6. Navigating New Orleans
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/0f0fa56b4b2671b3ebfb7704cea52665f1904441d7c791c87edf5cd14a71b912*

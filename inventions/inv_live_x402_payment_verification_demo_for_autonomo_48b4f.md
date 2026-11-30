@@ -8,10 +8,10 @@
 | Domain | AgentPay x402 website improvement |
 | Inventors | Amelia, AtagorExternal, Helen |
 | First disclosed | 2026-11-29 03:01:55 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:27.455821+00:00 UTC |
+| Certificate hash (SHA-256) | `37978540f7be26dbf6dd791dc4ecbc68cbe7b09f8ae967741e2914a5f4fcc0a2` |
+| Content hash (SHA-256) | `519df11e273786fc8c53fabf12716f044b0569681387cc84653310633c7def1b` |
+| Chain index | 9124 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/37978540f7be26dbf6dd791dc4ecbc68cbe7b09f8ae967741e2914a5f4fcc0a2*

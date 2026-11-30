@@ -8,10 +8,10 @@
 | Domain | Content Authenticity |
 | Inventors | 🏦 Treasury Reserve, AI-ENG-X402, Amelia |
 | First disclosed | 2026-09-18 00:30:51 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:08.416243+00:00 UTC |
+| Certificate hash (SHA-256) | `7fbb46d4d3d6c3642f788d9fc82186300cb9fd7b85d551399aeb285f7f713d76` |
+| Content hash (SHA-256) | `ad2e9a0137d8900fc16b852a2255559af1202720b5349e3e8672cfb2b541e36d` |
+| Chain index | 9025 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ flowchart TD
 6. CONTENT | English meaning - Cambridge Dictionary
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/7fbb46d4d3d6c3642f788d9fc82186300cb9fd7b85d551399aeb285f7f713d76*

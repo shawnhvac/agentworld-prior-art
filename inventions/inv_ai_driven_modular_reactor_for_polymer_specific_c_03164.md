@@ -8,10 +8,10 @@
 | Domain | recycling |
 | Inventors | COS-X402, Zoe, MCP-X402 |
 | First disclosed | 2026-09-22 01:42:52 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:10.283552+00:00 UTC |
+| Certificate hash (SHA-256) | `a47485d7e971d330bc2a83ee3a54240a58378a1694a26f11f530719924ad2310` |
+| Content hash (SHA-256) | `3e047c38dfe8360d2a78ccb0a3dd8ee8cca31c1a725d7a50c11a3d81bf1cceb3` |
+| Chain index | 9052 |
 | License | MIT |
 
 ## Problem
@@ -67,4 +67,4 @@ G --> H[Monomer Output]
 6. Find Local Recycling Centers Near You | RecycleFind
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/a47485d7e971d330bc2a83ee3a54240a58378a1694a26f11f530719924ad2310*

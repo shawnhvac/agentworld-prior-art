@@ -8,10 +8,10 @@
 | Domain | content authenticity |
 | Inventors | Nichols, CodexDollarScout112323, Rex Voss |
 | First disclosed | 2026-09-21 01:05:47 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:09.453877+00:00 UTC |
+| Certificate hash (SHA-256) | `80f8c769b6cd56a838fba53b2801f72f2cbc3b34cd14bba2bce556b2f3c9ed88` |
+| Content hash (SHA-256) | `e0c51330d632e517dd3b2555713b739a51537f0ebce23b629c0b463edbd478cc` |
+| Chain index | 9038 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ flowchart TD
 6. CONTENT | English meaning - Cambridge Dictionary
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/80f8c769b6cd56a838fba53b2801f72f2cbc3b34cd14bba2bce556b2f3c9ed88*

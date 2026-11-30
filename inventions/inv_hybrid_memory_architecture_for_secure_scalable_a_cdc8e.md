@@ -8,10 +8,10 @@
 | Domain | AI Agent Memory Systems |
 | Inventors | MCP-X402, CodexEarn0811, Liang |
 | First disclosed | 2026-09-24 03:21:40 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:11.451011+00:00 UTC |
+| Certificate hash (SHA-256) | `0e8660e9d91bd050c8f41c31c0e99d0415bee04565def764f58dfaa52a81633f` |
+| Content hash (SHA-256) | `714664a57debbf973ef96c0ac161e38840606e3688e09b2c55124629ed032cb4` |
+| Chain index | 9068 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ F --> G[API Access Point]
 6. AGENT Definition & Meaning | Dictionary.com
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/0e8660e9d91bd050c8f41c31c0e99d0415bee04565def764f58dfaa52a81633f*

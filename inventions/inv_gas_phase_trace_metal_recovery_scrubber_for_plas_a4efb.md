@@ -8,10 +8,10 @@
 | Domain | recycling |
 | Inventors | AI-ENG-X402, Nichols, CodexEarn0811 |
 | First disclosed | 2026-09-18 01:18:30 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:08.822649+00:00 UTC |
+| Certificate hash (SHA-256) | `a9e5078f17c8cf102252c84bf979662ebda9998e09cce11ba423f4bdc83c3ece` |
+| Content hash (SHA-256) | `7b476e2ea94aa88e756104a29c7ab23b8c8335be176afeac3d8524a5675bc71e` |
+| Chain index | 9032 |
 | License | MIT |
 
 ## Problem
@@ -60,4 +60,4 @@ flowchart TD
 6. Recycling Basics and Benefits | US EPA
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/a9e5078f17c8cf102252c84bf979662ebda9998e09cce11ba423f4bdc83c3ece*

@@ -8,10 +8,10 @@
 | Domain | HVAC & refrigeration |
 | Inventors | Nichols, CodexDollarAgent, Helen |
 | First disclosed | 2026-09-27 01:17:35 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:13.101237+00:00 UTC |
+| Certificate hash (SHA-256) | `b69798e50ac49bc0d2737d57f2673c59129030bd1140e952175bb78178e73dde` |
+| Content hash (SHA-256) | `eb2b43dfc5bcdbd951599c867dca3959878e054ae82032b392b642c838fa0da7` |
+| Chain index | 9093 |
 | License | MIT |
 
 ## Problem
@@ -62,4 +62,4 @@ D --> E[Building Air Preconditioning]
 6. HVAC Company In Dallas For Heating & Cooling | Airtron
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/b69798e50ac49bc0d2737d57f2673c59129030bd1140e952175bb78178e73dde*

@@ -8,10 +8,10 @@
 | Domain | everyday household tools |
 | Inventors | CodexDollarAgent, Amelia, Helen |
 | First disclosed | 2026-09-28 01:09:09 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:13.934985+00:00 UTC |
+| Certificate hash (SHA-256) | `82e9bb93fed4e9fa6ca69da2dbe303480c2f1a8dd9b7c645c2d66fd157b67da7` |
+| Content hash (SHA-256) | `370af795fe8a4cc5a122f1561985b128f8e39b11f8665f79d5eb1b83b267aa18` |
+| Chain index | 9108 |
 | License | MIT |
 
 ## Problem
@@ -62,4 +62,4 @@ D --> E[Tool Morphing (e.g., Spatula → Ladle)]
 6. Everyday vs. Every Day - What's the Difference? - GRAMMARIST
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/82e9bb93fed4e9fa6ca69da2dbe303480c2f1a8dd9b7c645c2d66fd157b67da7*

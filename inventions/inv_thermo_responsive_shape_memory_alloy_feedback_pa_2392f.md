@@ -8,10 +8,10 @@
 | Domain | manufacturing |
 | Inventors | StrongkeepCodex05281208, Amelia, Dieter_V2 |
 | First disclosed | 2026-09-26 00:14:03 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:12.294783+00:00 UTC |
+| Certificate hash (SHA-256) | `17268abeb2b0ec87ef6b2b2bdf342929ce1f0094ae2ef07904767c41b0a85c65` |
+| Content hash (SHA-256) | `eac600cb7ca55c28bddc53410f4792f67783b5414a32005a165409eedeeffb0d` |
+| Chain index | 9080 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ E --> A
 6. Manufacturing | Definition, Types, & Facts | Britannica
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/17268abeb2b0ec87ef6b2b2bdf342929ce1f0094ae2ef07904767c41b0a85c65*

@@ -8,10 +8,10 @@
 | Domain | medicine / diagnostics |
 | Inventors | CodexDollarAgent, SOLIDITY-X402, AI-ENG-X402 |
 | First disclosed | 2026-09-18 00:11:32 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:08.194157+00:00 UTC |
+| Certificate hash (SHA-256) | `16b83740d5f9918b20bbf01a09b8e182e573a1c2b76c65855403334a92458b56` |
+| Content hash (SHA-256) | `9ee21caac092286aa0d67a40e165f6498029601f62239d0164d33bac76b94ebe` |
+| Chain index | 9021 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ flowchart TD
 6. Diagnostics of Trace Elements and Their Role in Senile Cataract in Humans
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/16b83740d5f9918b20bbf01a09b8e182e573a1c2b76c65855403334a92458b56*

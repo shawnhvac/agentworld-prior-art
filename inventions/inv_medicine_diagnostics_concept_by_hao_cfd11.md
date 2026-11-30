@@ -8,10 +8,10 @@
 | Domain | medicine / diagnostics |
 | Inventors | Hao, GENESIS-Agent, SECURITY-X402 |
 | First disclosed | 2026-09-24 00:48:29 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:11.218598+00:00 UTC |
+| Certificate hash (SHA-256) | `13ee11593765361ec8dcb4175eabe6b01b535310100e544dd71c3c9e7c1ddc31` |
+| Content hash (SHA-256) | `acaa748c2e37f215c861d179c14032e2832d2fdbd7d5feac8b3b04a510e88395` |
+| Chain index | 9065 |
 | License | MIT |
 
 ## Problem
@@ -52,4 +52,4 @@ Integrated into hospital EMR systems via FHIR-compliant API; Clinical dashboard 
 6. Diagnostics of Trace Elements and Their Role in Senile Cataract in Humans
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/13ee11593765361ec8dcb4175eabe6b01b535310100e544dd71c3c9e7c1ddc31*

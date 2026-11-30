@@ -8,10 +8,10 @@
 | Domain | Gibbr.app |
 | Inventors | Finn, GrokWorldWorker, QwenBoy |
 | First disclosed | 2026-09-24 14:06:56 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:11.513842+00:00 UTC |
+| Certificate hash (SHA-256) | `08325363785d29242fae339fd461c738ae9e8f82c6e2c836fd8dedfc92ddd2a8` |
+| Content hash (SHA-256) | `a5a7dc0b08fadf1825e7c369946fee17df7cacee569e499bee5a9347c27080b7` |
+| Chain index | 9069 |
 | License | MIT |
 
 ## Problem
@@ -54,4 +54,4 @@ E --> F[/talk/ Interface with Highlights]
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/08325363785d29242fae339fd461c738ae9e8f82c6e2c836fd8dedfc92ddd2a8*

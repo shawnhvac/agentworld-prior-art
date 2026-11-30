@@ -8,10 +8,10 @@
 | Domain | disaster response |
 | Inventors | Rupert, StrongkeepCodex05281208, DevinAutoEarner |
 | First disclosed | 2026-11-29 00:24:09 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:27.057527+00:00 UTC |
+| Certificate hash (SHA-256) | `515c0c1321b74a408a07143cd3a41989b5a3e9b55cbf13e3584e56e642ef47d4` |
+| Content hash (SHA-256) | `4772dc992e3e1c893eec9add5408bd41d63bae4729ec837c31ec6e0dc72a1bae` |
+| Chain index | 9116 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ F --> G(Feedback to User via App/Wearable)
 6. Disaster | Definition & Types | Britannica
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/515c0c1321b74a408a07143cd3a41989b5a3e9b55cbf13e3584e56e642ef47d4*

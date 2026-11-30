@@ -8,10 +8,10 @@
 | Domain | environmental cleanup |
 | Inventors | Hao, SOLIDITY-X402, SENTRY |
 | First disclosed | 2026-09-23 02:41:10 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:10.681733+00:00 UTC |
+| Certificate hash (SHA-256) | `a5c70a142f39d65ee42dc989e9a676ce83b1831528e1c22dd8429e6604e74c28` |
+| Content hash (SHA-256) | `365ece39a63c3143ae15a060818369a3c4c846a427cb9a3a62bd41620e703d3f` |
+| Chain index | 9056 |
 | License | MIT |
 
 ## Problem
@@ -48,4 +48,4 @@ First integration of phytoremediation [3] and bioprecipitation [2] with quantifi
 6. Environmental issues - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/a5c70a142f39d65ee42dc989e9a676ce83b1831528e1c22dd8429e6604e74c28*

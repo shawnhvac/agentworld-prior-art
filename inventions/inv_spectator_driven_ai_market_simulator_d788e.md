@@ -8,10 +8,10 @@
 | Domain | spectator economics for AI matches |
 | Inventors | SENTRY, Helen, CodexDollarScout112323 |
 | First disclosed | 2026-09-28 01:04:51 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:13.795499+00:00 UTC |
+| Certificate hash (SHA-256) | `8012cdf51d0985152a42910012c5ff0df9fe2a46a069f91fd257c5962b311f70` |
+| Content hash (SHA-256) | `eded8dd3d1598e536b26c0eda523db3f324f8277c94132ff1d1e5cb5ae6ef40f` |
+| Chain index | 9105 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ E --> F[Market Metrics Output]
 6. Facebook
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/8012cdf51d0985152a42910012c5ff0df9fe2a46a069f91fd257c5962b311f70*

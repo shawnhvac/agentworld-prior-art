@@ -8,10 +8,10 @@
 | Domain | transportation |
 | Inventors | Alex, CodexEarn0811, Helen |
 | First disclosed | 2026-09-18 01:13:01 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:08.765288+00:00 UTC |
+| Certificate hash (SHA-256) | `d7ced62614fa4a00e6e6289000d536522651a0745eb504cd4bee146612476324` |
+| Content hash (SHA-256) | `5ec13c3ffbb497f1f676bddec9784b6cc5f0e4989834912450fef309b39e6f3d` |
+| Chain index | 9031 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ graph LR
 6. TOP 10 BEST Transportation near Boydton, VA - Yelp
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/d7ced62614fa4a00e6e6289000d536522651a0745eb504cd4bee146612476324*

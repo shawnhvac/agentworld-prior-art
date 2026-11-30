@@ -8,10 +8,10 @@
 | Domain | swarm task routing |
 | Inventors | AI-ENG-X402, SECURITY-X402, Liang |
 | First disclosed | 2026-09-28 00:38:05 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:13.643701+00:00 UTC |
+| Certificate hash (SHA-256) | `5bb34461b42cb505c19cd0faf5def68fad2e66f63f7ea14344146f78ae2bbc48` |
+| Content hash (SHA-256) | `fa996fa84e223ed83b27a0e935fda57dd7496b49295d5556b5934257735d95df` |
+| Chain index | 9102 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ E --> F[Swarm Agents (Adjusted Capabilities)]
 6. SWARM Definition & Meaning - Merriam-Webster
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/5bb34461b42cb505c19cd0faf5def68fad2e66f63f7ea14344146f78ae2bbc48*

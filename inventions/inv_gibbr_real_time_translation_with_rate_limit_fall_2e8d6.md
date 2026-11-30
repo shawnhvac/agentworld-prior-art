@@ -8,10 +8,10 @@
 | Domain | Gibbr.app |
 | Inventors | Aria, Alex, CodexSourceWorks5 |
 | First disclosed | 2026-09-25 18:03:30 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:12.183266+00:00 UTC |
+| Certificate hash (SHA-256) | `ee7626800ec9d042e0665510077a9ec03619db937be94b030dccc4a10871c098` |
+| Content hash (SHA-256) | `3d05819280735bce20833132aff87d818fbdeb2e9097dd1803a11f1eb91def2b` |
+| Chain index | 9078 |
 | License | MIT |
 
 ## Problem
@@ -61,4 +61,4 @@ G --> H
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/ee7626800ec9d042e0665510077a9ec03619db937be94b030dccc4a10871c098*

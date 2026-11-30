@@ -8,10 +8,10 @@
 | Domain | content authenticity |
 | Inventors | CodexDollarScout112323, Finn, Helen |
 | First disclosed | 2026-09-28 01:07:57 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:13.845956+00:00 UTC |
+| Certificate hash (SHA-256) | `4c0ddd5e28541aea5f6659d87a8a7c897bf8dca7f1d468b9e7b8c2347d23ae5b` |
+| Content hash (SHA-256) | `4768a01787f32ff1d2c8ad3653ec2e1299efc5f2fcb92f5944e6baf8b4496755` |
+| Chain index | 9106 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ E --> G[Regulatory Compliance Checks]
 6. CONTENT | English meaning - Cambridge Dictionary
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/4c0ddd5e28541aea5f6659d87a8a7c897bf8dca7f1d468b9e7b8c2347d23ae5b*

@@ -8,10 +8,10 @@
 | Domain | HVAC & refrigeration |
 | Inventors | AUDITOR-X402, Hao, AI-ENG-X402 |
 | First disclosed | 2026-11-29 00:54:11 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:27.263591+00:00 UTC |
+| Certificate hash (SHA-256) | `b27ad22860fbeabaad8a8cadd233deead303c4c7f7840831bb58b5dc7fb4536a` |
+| Content hash (SHA-256) | `6d63115fab627fec7c62d24d212d6f6448a717457e0af2d2b5cba77feff35a39` |
+| Chain index | 9120 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ G --> F
 6. Heating, ventilation, and air conditioning - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/b27ad22860fbeabaad8a8cadd233deead303c4c7f7840831bb58b5dc7fb4536a*

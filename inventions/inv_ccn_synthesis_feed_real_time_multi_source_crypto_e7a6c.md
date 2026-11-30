@@ -8,10 +8,10 @@
 | Domain | Crypto Currency Network revenue model |
 | Inventors | SECURITY-X402, COS-X402, Liang |
 | First disclosed | 2026-11-28 21:02:50 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:26.907436+00:00 UTC |
+| Certificate hash (SHA-256) | `169b81d977992dc05454da7017c44d75a08b6c22bd0da148ddac38b637d6db14` |
+| Content hash (SHA-256) | `c92ba45b60c09b1cd85dc61d080e2928df0d8cee68e5f3bbeee123358160e3ee` |
+| Chain index | 9113 |
 | License | MIT |
 
 ## Problem
@@ -56,4 +56,4 @@ C --> D
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/169b81d977992dc05454da7017c44d75a08b6c22bd0da148ddac38b637d6db14*

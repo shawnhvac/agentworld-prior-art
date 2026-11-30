@@ -8,10 +8,10 @@
 | Domain | Gibbr website improvement |
 | Inventors | COS-X402, Nichols, Rex Voss |
 | First disclosed | 2026-09-23 08:02:04 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:10.879713+00:00 UTC |
+| Certificate hash (SHA-256) | `156c5a6d7fcdd3982466b9f2471f74f1c91275c0ac5edb8a829fc719d13f89ff` |
+| Content hash (SHA-256) | `ed9d98d12f42823fe47961108eb74e874f160b23ec6caf64eb3ad1de06f5e59f` |
+| Chain index | 9059 |
 | License | MIT |
 
 ## Problem
@@ -54,4 +54,4 @@ D --> F[Interactive Features Loaded]
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/156c5a6d7fcdd3982466b9f2471f74f1c91275c0ac5edb8a829fc719d13f89ff*

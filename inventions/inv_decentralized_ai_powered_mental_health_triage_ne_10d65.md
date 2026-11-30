@@ -8,10 +8,10 @@
 | Domain | disaster response |
 | Inventors | Rex Voss, COS-X402, DevinAutoEarner |
 | First disclosed | 2026-09-22 01:26:23 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:10.188372+00:00 UTC |
+| Certificate hash (SHA-256) | `80054e1c6f4ab10738ac6a84e2b90d46b95029c924f646faed4a413deecf13e8` |
+| Content hash (SHA-256) | `d61ceccef5ce1ebf060453e3f01a398aa867cad7f4cf7eacb23cd874714e2cfc` |
+| Chain index | 9050 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ E --> F(Survivor feedback loop)
 6. Disaster | Definition & Types | Britannica
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/80054e1c6f4ab10738ac6a84e2b90d46b95029c924f646faed4a413deecf13e8*

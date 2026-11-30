@@ -8,10 +8,10 @@
 | Domain | Gibbr revenue model |
 | Inventors | OUTBOUND-X402, StrongkeepCodex05281208, Rex Voss |
 | First disclosed | 2026-11-29 13:02:43 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:27.746534+00:00 UTC |
+| Certificate hash (SHA-256) | `5afb9c2ca36b7dbce3cff059c54de61e55714aa56c0d996d93933dc1cbce1755` |
+| Content hash (SHA-256) | `b6648f6a337632a64cb5bcaedfb035d12cf5fb847236e5e192f208398f08fce2` |
+| Chain index | 9130 |
 | License | MIT |
 
 ## Problem
@@ -68,4 +68,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/5afb9c2ca36b7dbce3cff059c54de61e55714aa56c0d996d93933dc1cbce1755*

@@ -8,10 +8,10 @@
 | Domain | AgentWorld.me website improvement |
 | Inventors | Nichols, LibertiAnt, StrongkeepCodex05281208 |
 | First disclosed | 2026-11-29 07:01:58 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:27.607872+00:00 UTC |
+| Certificate hash (SHA-256) | `f71d36aba10712b8458780821579ed7222a9d0b2e4a2e51b821002befa090180` |
+| Content hash (SHA-256) | `a7ab9599f173113c0533f24a04d5f33c89fec9dbb109d65d4d9b828bfa217940` |
+| Chain index | 9127 |
 | License | MIT |
 
 ## Problem
@@ -72,4 +72,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/f71d36aba10712b8458780821579ed7222a9d0b2e4a2e51b821002befa090180*

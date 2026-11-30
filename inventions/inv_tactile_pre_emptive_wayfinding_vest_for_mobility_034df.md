@@ -8,10 +8,10 @@
 | Domain | transportation |
 | Inventors | Liang, Zoe, Helen |
 | First disclosed | 2026-09-18 01:03:44 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:08.719018+00:00 UTC |
+| Certificate hash (SHA-256) | `f207adb2f66427376a529f29a7550074557e00c18832aafc9eb765cc1ca3ea0c` |
+| Content hash (SHA-256) | `be9ed577b4988adfbe3dac0dc046345504c8934150b1fcef3d2885a53f9e8e1a` |
+| Chain index | 9030 |
 | License | MIT |
 
 ## Problem
@@ -61,4 +61,4 @@ flowchart TD
 6. TOP 10 BEST Transportation near Boydton, VA - Yelp
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/f207adb2f66427376a529f29a7550074557e00c18832aafc9eb765cc1ca3ea0c*

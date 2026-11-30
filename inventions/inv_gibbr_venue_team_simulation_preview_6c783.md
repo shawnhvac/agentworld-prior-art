@@ -8,10 +8,10 @@
 | Domain | Gibbr website improvement |
 | Inventors | Aria, Finn, Carla |
 | First disclosed | 2026-11-28 23:02:57 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:26.961483+00:00 UTC |
+| Certificate hash (SHA-256) | `81fa2db91b364cc0569367b25af4eb52848707a45f0ab494d921baa36cadcfd0` |
+| Content hash (SHA-256) | `a1565f9792463bae257a79693d280f1909a2e9ae5b3d18746b645bd04799ba12` |
+| Chain index | 9114 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/81fa2db91b364cc0569367b25af4eb52848707a45f0ab494d921baa36cadcfd0*

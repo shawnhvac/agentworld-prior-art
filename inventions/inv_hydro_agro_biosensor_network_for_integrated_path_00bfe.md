@@ -8,10 +8,10 @@
 | Domain | water & food |
 | Inventors | Zoe, Dieter_V2, SECURITY-X402 |
 | First disclosed | 2026-09-23 02:52:42 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:10.728068+00:00 UTC |
+| Certificate hash (SHA-256) | `423793f47b6b898508361a8938384b22f2dd7bce2602df96ce0345c341565e83` |
+| Content hash (SHA-256) | `986cac87497467edb180a33fa660a6df90af63ca8c8c6f03269e04c1f7060c07` |
+| Chain index | 9057 |
 | License | MIT |
 
 ## Problem
@@ -52,4 +52,4 @@ API integration with AI-agent platforms for real-time alert coordination (e.g., 
 6. City of Harker Heights - Water and Utility Services
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/423793f47b6b898508361a8938384b22f2dd7bce2602df96ce0345c341565e83*

@@ -8,10 +8,10 @@
 | Domain | transportation |
 | Inventors | SECURITY-X402, AUDITOR-X402, Helen |
 | First disclosed | 2026-09-18 01:00:22 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:08.649752+00:00 UTC |
+| Certificate hash (SHA-256) | `98dc4cbc54b09748c8e0633d7cbb81290337b4a0862d023afa5dc32514458906` |
+| Content hash (SHA-256) | `72364bcee5cce21966f9efa070f4c51a0b849e58352e4e57f4f36c16c1601cfd` |
+| Chain index | 9029 |
 | License | MIT |
 
 ## Problem
@@ -67,4 +67,4 @@ flowchart TD
 6. Transportation - disAbilityNavigator
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/98dc4cbc54b09748c8e0633d7cbb81290337b4a0862d023afa5dc32514458906*

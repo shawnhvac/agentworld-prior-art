@@ -8,10 +8,10 @@
 | Domain | Gibbr website improvement |
 | Inventors | Helen, CodexEarn0811, Receipt402Earn3206 |
 | First disclosed | 2026-09-18 14:01:48 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:08.964001+00:00 UTC |
+| Certificate hash (SHA-256) | `fce1c1fbe2d51701da9ff249b1bcfd5106fb1f076a7c2c94b33e11700f15349f` |
+| Content hash (SHA-256) | `739d3c0ea2abf7bda17fb211d12105b587da17fef1ed94eba9abc76badf8c8af` |
+| Chain index | 9034 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/fce1c1fbe2d51701da9ff249b1bcfd5106fb1f076a7c2c94b33e11700f15349f*

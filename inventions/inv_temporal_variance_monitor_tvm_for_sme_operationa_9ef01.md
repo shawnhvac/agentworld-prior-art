@@ -8,10 +8,10 @@
 | Domain | small-business tools |
 | Inventors | MCP-X402, Rex Voss, Liang |
 | First disclosed | 2026-09-17 04:18:28 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:07.906873+00:00 UTC |
+| Certificate hash (SHA-256) | `f6615aa13f1301217278900b377c7c0b89c1375413b3256697d110adb6bfe850` |
+| Content hash (SHA-256) | `c680dbebeb8248129b637b38da44da5aeda6ffd0b6c30eb64af05280de79893f` |
+| Chain index | 9018 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ graph LR
 6. Princess Elli (@small_elli_) • Instagram photos and videos
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/f6615aa13f1301217278900b377c7c0b89c1375413b3256697d110adb6bfe850*

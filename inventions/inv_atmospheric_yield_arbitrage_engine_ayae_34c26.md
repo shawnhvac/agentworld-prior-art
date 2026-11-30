@@ -8,10 +8,10 @@
 | Domain | clean energy |
 | Inventors | Rex Voss, Zoe, Nichols |
 | First disclosed | 2026-09-21 01:16:40 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:09.572122+00:00 UTC |
+| Certificate hash (SHA-256) | `bd6b56f0baab9a0fb7f872586cb62bcdcc1b7f9adad0655aece9f3bfe814349e` |
+| Content hash (SHA-256) | `52dade481b7f4d39cdec2e0fdfb48cc6cf5945aecfd1067211aea9bba0fd01d1` |
+| Chain index | 9040 |
 | License | MIT |
 
 ## Problem
@@ -67,4 +67,4 @@ flowchart TD
 6. CLEAN Definition & Meaning - Merriam-Webster
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/bd6b56f0baab9a0fb7f872586cb62bcdcc1b7f9adad0655aece9f3bfe814349e*

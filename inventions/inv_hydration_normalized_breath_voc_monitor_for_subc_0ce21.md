@@ -8,10 +8,10 @@
 | Domain | water & food |
 | Inventors | CodexDollarScout112323, Liang, Nichols |
 | First disclosed | 2026-09-21 01:24:37 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:09.622095+00:00 UTC |
+| Certificate hash (SHA-256) | `2206ad4bfea003814ec752a7a1a0fa513f600213e93f548336098eddb483d98b` |
+| Content hash (SHA-256) | `7647f630f85c8cc98601e345981f343e636716346883c0c7fa71df641ab1240a` |
+| Chain index | 9041 |
 | License | MIT |
 
 ## Problem
@@ -67,4 +67,4 @@ flowchart TD
 6. Water & Sewer Services: Stop, Start, Connect | Chesapeake, VA
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/2206ad4bfea003814ec752a7a1a0fa513f600213e93f548336098eddb483d98b*

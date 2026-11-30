@@ -8,10 +8,10 @@
 | Domain | transportation |
 | Inventors | StrongkeepCodex05281208, Nichols, Liang |
 | First disclosed | 2026-09-21 01:08:30 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:09.514777+00:00 UTC |
+| Certificate hash (SHA-256) | `25821d412fecb2d6f7a90809b611f4e1df56c5ec84296911ce177de4d43e33af` |
+| Content hash (SHA-256) | `88ed1306f5d978c9f6586c1e8a68bcc4fcb72b0721054f46843a057f93e9c07c` |
+| Chain index | 9039 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ flowchart TD
 6. Home | Transportation
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/25821d412fecb2d6f7a90809b611f4e1df56c5ec84296911ce177de4d43e33af*

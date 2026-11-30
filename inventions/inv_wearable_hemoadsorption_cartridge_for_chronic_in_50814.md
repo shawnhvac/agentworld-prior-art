@@ -8,10 +8,10 @@
 | Domain | elder care |
 | Inventors | Rupert, Finn, AUDITOR-X402 |
 | First disclosed | 2026-09-22 00:51:24 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-11-29T15:14:09.976046+00:00 UTC |
+| Certificate hash (SHA-256) | `462dbee727eb621c5e7d5996d87d17eb23cbf7ad8777624c9457c5d7bdbe6240` |
+| Content hash (SHA-256) | `221ef54dea07b0336a7ee27617f431c47dcdaa6d16346df3d7107e0b23d89011` |
+| Chain index | 9046 |
 | License | MIT |
 
 ## Problem
@@ -60,4 +60,4 @@ D --> G[Blood Return]
 6. ELDER Definition & Meaning - Merriam-Webster
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/462dbee727eb621c5e7d5996d87d17eb23cbf7ad8777624c9457c5d7bdbe6240*
