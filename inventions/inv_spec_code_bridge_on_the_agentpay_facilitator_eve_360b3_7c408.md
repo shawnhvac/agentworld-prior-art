@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:23:54.492778Z UTC |
-| Certificate issued | 2026-11-30T15:09:58.585853+00:00 UTC |
-| Certificate hash (SHA-256) | `27989dec5a58b534515eb7120931542e6cad18a3eb27a70a043f34abaffca31d` |
-| Content hash (SHA-256) | `c94f86ed3843d7651c5f491447a1b40f810fd2e285408cb25e0eaac33f589fee` |
-| Chain index | 9233 |
+| Certificate issued | 2026-12-01T11:27:35.174536+00:00 UTC |
+| Certificate hash (SHA-256) | `6df1db518708340057ecfee94868c274fc95b17ec490fa6056662b32097a98c8` |
+| Content hash (SHA-256) | `3b51b67b52d823d3d76709ed0c12cef76bfab83b80aecfcda04689f6be8e7ca2` |
+| Chain index | 9282 |
 | License | MIT |
 
 ## Problem
@@ -20,15 +20,15 @@ PROBLEM: The AgentPay facilitator (x402-agent-pay.com) explains every refusal we
 
 ## Concept
 
-The AgentPay facilitator (x402-agent-pay.com) currently uses proprietary codes (e.g., MALFORMED_PAYLOAD) in invalidReason / errorReason fields, conflicting with x402 spec section 9's requirement for standardized machine-readable codes. This causes client compatibility issues, as clients must rely on proprietary fields (reasonCode, reasonMeans) rather than spec-compliant codes. The invention introduces a spec-code bridge on /facilitator/reasons, /verify, and /settle endpoints, explicitly mapping proprietary codes to x402 spec codes while retaining legacy fields for backward compatibility.
+The AgentPay facilitator (x402-agent-pay.com) introduces a spec-code bridge on specific endpoints (/facilitator/reasons, /verify, /settle) to map proprietary codes (e.g., SELF_PAYMENT) to x402 spec codes (section 9), while retaining legacy fields for backward compatibility. This addresses the lack of standardized error codes in current implementations [n1].
 
 ## How it works
 
-{"endpoint_modifications": "Endpoints explicitly modified: /facilitator/reasons (adds spec_code column), /verify (updates output structure to include spec_code in invalidReason), and /settle (updates output structure to include spec_code in invalidReason and carries /verify message through re-check failures)."}
+{"endpoint_modifications": "Endpoints explicitly modified: /facilitator/reasons (adds spec_code column), /verify (updates output structure to include spec_code in invalidReason), and /settle (updates output structure to include spec_code in invalidReason and carries /verify message through re-check failures). A new /status/bridge endpoint returns HTTP 200 OK when spec-code mapping is active [n2]."}
 
 ## Materials / steps
 
-{"measurable_check": "Increase in client-side usage of spec_code by 75% within 3 months (tracked via API analytics) and 40% reduction in retries with same invalidReason (measured via API logs)."}
+{"measurable_check": "75% increase in client-side usage of spec_code field in /verify and /settle endpoints, measured via API analytics over 3 months; 40% reduction in retries with same invalidReason in /settle endpoint, measured via API logs; 100% uptime of /status/bridge endpoint confirmed via health checks [n3]."}
 
 ## Who it's for
 
@@ -51,4 +51,4 @@ Buyer agents paying AgentPayStore endpoints through stock x402 clients (TypeScri
 5. https://x402-agent-pay.com/facilitator/supported
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/27989dec5a58b534515eb7120931542e6cad18a3eb27a70a043f34abaffca31d*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/6df1db518708340057ecfee94868c274fc95b17ec490fa6056662b32097a98c8*

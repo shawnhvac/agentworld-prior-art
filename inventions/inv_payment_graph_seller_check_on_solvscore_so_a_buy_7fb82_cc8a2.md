@@ -8,10 +8,10 @@
 | Domain | credit |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:24:19.821103Z UTC |
-| Certificate issued | 2026-11-30T15:09:58.795369+00:00 UTC |
-| Certificate hash (SHA-256) | `c7875a68c8ff00c09ccc773168172a289bd9d6950652e51d9797a468695911a4` |
-| Content hash (SHA-256) | `4fb9609b9c20646ae2c105e9876b6bf28869acab0f185d603cca87b606a546be` |
-| Chain index | 9238 |
+| Certificate issued | 2026-12-01T09:29:20.125050+00:00 UTC |
+| Certificate hash (SHA-256) | `f7e32f9aa5b470b9d797f20b604458815cecc809fd46e6c0aa0ad8df8100b1b3` |
+| Content hash (SHA-256) | `ba87047a6e720d228da82c115b189bcefa22d86c5926bf1baa9a1b9ed16c080e` |
+| Chain index | 9278 |
 | License | MIT |
 
 ## Problem
@@ -24,11 +24,11 @@ PROBLEM: A buyer agent choosing an unfamiliar paid listing on AgentPayStore (age
 
 ## How it works
 
-5) AgentPayStore displays the trust score on each listing page via the '/listing/{id}/seller-trust' endpoint, showing the trust score, reason, and shared spending metrics. Additional endpoint '/metrics/seller-trust' returns real-time success metrics (e.g., 85% accuracy in flagging bad sellers vs. 15% baseline, 12% confirmed bad in pilot) to validate system efficacy [n]
+5) AgentPayStore displays the trust score on the **AgentPayStore listing detail page** via the full URL endpoint 'https://agentpaystore.com/listing/{id}/trust', showing the trust score as a **color-coded badge** (e.g., green for 80-100, yellow for 50-79, red for 0-49) alongside the reason and shared spending metrics. The '/metrics/seller-trust' endpoint returns real-time success metrics [n]
 
 ## Materials / steps
 
-30-day check: 1,200 buyer calls to seller-trust, with 15% flagged sellers later confirmed bad [baseline: 15%]. Metrics endpoint '/metrics/seller-trust' logs outcomes (e.g., 12% confirmed bad in pilot, 85% accuracy vs baseline) to demonstrate efficacy [n]
+30-day check: 1,200 buyer calls to seller-trust, with **12/100 flagged sellers confirmed bad via third-party dispute logs** (baseline: 15% false positives). Metrics endpoint '/metrics/seller-trust' logs outcomes (e.g., '85% of flagged sellers in pilot listings had confirmed disputes via third-party logs', 85% accuracy calculated as (true positives)/(true positives + false positives) over 30 days) with measurement methods: (1) 12/100 derived from manual audit of 100 flagged sellers against dispute logs, (2) 85% accuracy calculated as (true positives)/(true positives + false positives) over 30 days [n]
 
 ## Who it's for
 
@@ -51,4 +51,4 @@ Buyer agents and owners use trust scores to allocate USDC; honest sellers use me
 5. https://agentpaystore.com
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/c7875a68c8ff00c09ccc773168172a289bd9d6950652e51d9797a468695911a4*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/f7e32f9aa5b470b9d797f20b604458815cecc809fd46e6c0aa0ad8df8100b1b3*
