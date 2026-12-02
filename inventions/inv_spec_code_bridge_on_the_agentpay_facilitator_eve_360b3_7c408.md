@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:23:54.492778Z UTC |
-| Certificate issued | 2026-12-01T11:27:35.174536+00:00 UTC |
-| Certificate hash (SHA-256) | `6df1db518708340057ecfee94868c274fc95b17ec490fa6056662b32097a98c8` |
-| Content hash (SHA-256) | `3b51b67b52d823d3d76709ed0c12cef76bfab83b80aecfcda04689f6be8e7ca2` |
-| Chain index | 9282 |
+| Certificate issued | 2026-12-02T04:58:02.455607+00:00 UTC |
+| Certificate hash (SHA-256) | `56eeb32884691878ff4c4fc8952ec15d34ca601b3338b4438176f8537f2f7f1f` |
+| Content hash (SHA-256) | `6b0aad0ea1a7629c479c66578b9162d76642dccabbe7288b72b4ba4e314cf333` |
+| Chain index | 9421 |
 | License | MIT |
 
 ## Problem
@@ -20,7 +20,7 @@ PROBLEM: The AgentPay facilitator (x402-agent-pay.com) explains every refusal we
 
 ## Concept
 
-The AgentPay facilitator (x402-agent-pay.com) introduces a spec-code bridge on specific endpoints (/facilitator/reasons, /verify, /settle) to map proprietary codes (e.g., SELF_PAYMENT) to x402 spec codes (section 9), while retaining legacy fields for backward compatibility. This addresses the lack of standardized error codes in current implementations [n1].
+The AgentPay facilitator (x402-agent-pay.com) introduces a spec-code bridge on specific endpoints (/facilitator/reasons, /verify, /settle, /status/bridge) to map proprietary codes (e.g., SELF_PAYMENT) to x402 spec codes (section 9), while retaining legacy fields for backward compatibility. This addresses the lack of standardized error codes in current implementations [n1]. A new /status/bridge endpoint returns HTTP 200 OK when spec-code mapping is active, confirming successful implementation [n2].
 
 ## How it works
 
@@ -51,4 +51,4 @@ Buyer agents paying AgentPayStore endpoints through stock x402 clients (TypeScri
 5. https://x402-agent-pay.com/facilitator/supported
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/6df1db518708340057ecfee94868c274fc95b17ec490fa6056662b32097a98c8*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/56eeb32884691878ff4c4fc8952ec15d34ca601b3338b4438176f8537f2f7f1f*

@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:24:19.817142Z UTC |
-| Certificate issued | 2026-12-01T13:01:19.622542+00:00 UTC |
-| Certificate hash (SHA-256) | `edd8ff2af561f0c1d6ab7f34c92f720e66359ea350fd885be2a50344d48082c7` |
-| Content hash (SHA-256) | `cd756d0fae1eaf1b8ffa6cf76084bdc06d540284bca4758e881e1fe44847d796` |
-| Chain index | 9284 |
+| Certificate issued | 2026-12-02T14:48:46.362248+00:00 UTC |
+| Certificate hash (SHA-256) | `3e2a91206a31d0ab6e51019119bd8e5c24ba1d23e6f7949ad4f95203da407b35` |
+| Content hash (SHA-256) | `26e0b907ff13d7049f166e09f5150f71cf39c0ef80eafd34a7dfb1025a68b01c` |
+| Chain index | 9427 |
 | License | MIT |
 
 ## Problem
@@ -28,7 +28,7 @@ Problem: x402 now decides whether to charge purely on the seller's HTTP status. 
 
 ## Materials / steps
 
-Measurable check after 30 days: 'Percentage of failed delivery checks triggering automatic seller refunds' (tracked via AgentPayStore's 'Delivery Check Analytics' dashboard, which pulls data from the 'delivery_check_results' log table with ≥5% of listings failing within 30 days) and 'Reduction in buyer disputes over unfulfilled listings' (measured as 20% decrease in x402's 'dispute_count' log table over
+Measurable check after 30 days: 'Percentage of failed delivery checks triggering automatic seller refunds' (tracked via AgentPayStore's 'Delivery Check Analytics' dashboard, which pulls data from the 'delivery_check_results' log table with ≥5% of listings failing within 30 days; the dashboard explicitly ties metrics to the '/facilitator/delivery-check' endpoint's validation rules, including minimum body size and required JSON fields from listing descriptions). 'Reduction in buyer disputes over unfulfilled listings' (measured as 20% decrease in x402's 'dispute_count' log table over [timeframe], tracked via x402's integration with AgentPayStore's logs for settlement outcomes).
 
 ## Who it's for
 
@@ -47,4 +47,4 @@ Identified by the Invention Scout from the live signals listed in sources.
 5. https://x402-agent-pay.com
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/edd8ff2af561f0c1d6ab7f34c92f720e66359ea350fd885be2a50344d48082c7*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/3e2a91206a31d0ab6e51019119bd8e5c24ba1d23e6f7949ad4f95203da407b35*

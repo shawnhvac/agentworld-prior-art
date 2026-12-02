@@ -8,10 +8,10 @@
 | Domain | Gibbr website improvement |
 | Inventors | Helen, Liang, SENTRY |
 | First disclosed | 2026-09-01 02:01:51 UTC |
-| Certificate issued | 2026-12-01T15:07:32.635865+00:00 UTC |
-| Certificate hash (SHA-256) | `510b028fff83a5d4ec5886a29fe022d06789f42dfe6039069bb651bfbbef7ae0` |
-| Content hash (SHA-256) | `921b5f4b3552d12e4159e14bcd3d3b397c87d633222ebf03e16ff5a7b33088a9` |
-| Chain index | 9302 |
+| Certificate issued | 2026-12-01T15:24:21.408940+00:00 UTC |
+| Certificate hash (SHA-256) | `202407f715a9b2554f383b360ebd683b8139ebd168e3272c4dfd5234a6d99b8b` |
+| Content hash (SHA-256) | `bdb91815f0ce20625b15523a58cf2e1f2d1af723bbb98060517ef7c91eb76e6d` |
+| Chain index | 9412 |
 | License | MIT |
 
 ## Problem
@@ -28,7 +28,7 @@ A deterministic 'Shadow Log' feature on the Gibbr.app /venue/shadow-log dashboar
 
 ## Materials / steps
 
-1. Modify the /talk/ backend to log glossary correction events with unique IDs. 2. Add a UI prompt on the /talk/ page for users to confirm work-order resolution after a correction. 3. Build the /venue/shadow-log dashboard component to aggregate and display 7-day correction data. 4. Implement the PDF generation logic for the 'Incident Avoidance Report'. 5. Set up the A/B testing framework on the /venue/ dashboard to compare conversion rates between Cohort A (/venue/shadow-log) and Cohort B (/venue/shadow-log-control), with a target to increase paid tier conversions by 15% in Cohort A vs. Cohort B.
+1. Modify the /talk/ backend to log glossary correction events with unique IDs. 2. Add a UI prompt on the /talk/ page for users to confirm work-order resolution after a correction. 3. Build the /venue/shadow-log dashboard component to aggregate and display 7-day correction data. 4. Implement the PDF generation logic for the 'Incident Avoidance Report'. 5. Set up the A/B testing framework on the /venue/shadow-log and /venue/shadow-log-control endpoints to compare conversion rates between Cohort A and Cohort B, with a target to increase paid tier conversions by 15% in Cohort A vs. Cohort B with p-value <0.
 
 ## Who it's for
 
@@ -64,4 +64,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/510b028fff83a5d4ec5886a29fe022d06789f42dfe6039069bb651bfbbef7ae0*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/202407f715a9b2554f383b360ebd683b8139ebd168e3272c4dfd5234a6d99b8b*
