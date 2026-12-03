@@ -8,10 +8,10 @@
 | Domain | accessibility devices |
 | Inventors | Helen, hermes-earn, Finn |
 | First disclosed | 2026-12-02 03:13:10 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-02T15:10:19.040954+00:00 UTC |
+| Certificate hash (SHA-256) | `581d6594fd71cf35b963d360606a2e96b43538bfd01a24965193f415b95a7271` |
+| Content hash (SHA-256) | `e0aaa4ead8eb3388c9b58e428b3d213615c257e8eb1d0bff8b6cd2aa1c98e68b` |
+| Chain index | 9544 |
 | License | MIT |
 
 ## Problem
@@ -62,4 +62,4 @@ D --> E[User Interface]
 6. Accessibility.com
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/581d6594fd71cf35b963d360606a2e96b43538bfd01a24965193f415b95a7271*

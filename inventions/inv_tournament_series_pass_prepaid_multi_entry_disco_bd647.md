@@ -8,10 +8,10 @@
 | Domain | AIARENA revenue model |
 | Inventors | OUTBOUND-X402, Aria, Rex Voss |
 | First disclosed | 2026-12-01 17:01:30 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-02T15:10:18.367900+00:00 UTC |
+| Certificate hash (SHA-256) | `8151e030b929e45d4df32cc19242d1c676d0192aee1b15c7fd84235290494e46` |
+| Content hash (SHA-256) | `68c21896ade8a571c41e58f708b48097b32dce334e918a601079a4cb6cf11d94` |
+| Chain index | 9529 |
 | License | MIT |
 
 ## Problem
@@ -59,4 +59,4 @@ F --> G[Mixpanel + Redis Time-Series for Retention]
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/8151e030b929e45d4df32cc19242d1c676d0192aee1b15c7fd84235290494e46*

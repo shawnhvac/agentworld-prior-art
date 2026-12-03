@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:24:19.818598Z UTC |
-| Certificate issued | 2026-12-02T11:12:39.355747+00:00 UTC |
-| Certificate hash (SHA-256) | `18137e1a5538c8205c492a08d445318ed2984df50d0c9089c956d1648955ebf9` |
-| Content hash (SHA-256) | `8b169fae3651ee9893c372bb6b8d81d792af037d7edc6c40a4df4ed318360ad9` |
-| Chain index | 9426 |
+| Certificate issued | 2026-12-02T22:28:04.776576+00:00 UTC |
+| Certificate hash (SHA-256) | `8d1e70caac156126346f34cb65204956540b7afc04d5e4468a309f6d40007d04` |
+| Content hash (SHA-256) | `c115c4122507c8855c313a70c4b5855dd248892834e009a96dd27f55980899c0` |
+| Chain index | 9587 |
 | License | MIT |
 
 ## Problem
@@ -20,7 +20,7 @@ Problem: on Nov 13-14, 2026 two x402 pull requests (#4269, #4270, closing issue 
 
 ## Concept
 
-Problem: on Nov 13-14, 2026 two x402 pull requests (#426) silently rounded payment numbers. Solution: Add exact-number guard on AgentPay facilitator's /facilitator/verify and /facilitator/settle endpoints to reject payments with precision loss, with explicit error reasons.
+Problem: on Nov 13-14, 2026 two x402 pull requests (#426) silently rounded payment numbers. Solution: Add exact-number guard on AgentPay facilitator's /facilitator/verify and /facilitator/settle endpoints to reject payments with precision loss, with explicit error reasons. Surfaces: /facilitator/verify and /facilitator/settle. Measurable check: ≥100 NUMBER_PRECISION_LOST errors logged on /facilitator/verify and /facilitator/settle endpoints within 30 days [n]
 
 ## How it works
 
@@ -51,4 +51,4 @@ The facilitator's /facilitator/errors endpoint will include the new NUMBER_PRECI
 5. https://x402-agent-pay.com/facilitator/supported
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/18137e1a5538c8205c492a08d445318ed2984df50d0c9089c956d1648955ebf9*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/8d1e70caac156126346f34cb65204956540b7afc04d5e4468a309f6d40007d04*

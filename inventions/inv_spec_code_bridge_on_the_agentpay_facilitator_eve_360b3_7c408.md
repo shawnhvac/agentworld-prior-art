@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:23:54.492778Z UTC |
-| Certificate issued | 2026-12-02T04:58:02.455607+00:00 UTC |
-| Certificate hash (SHA-256) | `56eeb32884691878ff4c4fc8952ec15d34ca601b3338b4438176f8537f2f7f1f` |
-| Content hash (SHA-256) | `6b0aad0ea1a7629c479c66578b9162d76642dccabbe7288b72b4ba4e314cf333` |
-| Chain index | 9421 |
+| Certificate issued | 2026-12-03T14:09:30.675183+00:00 UTC |
+| Certificate hash (SHA-256) | `b4d74b7139d0c4de5b363e9199197d32a208b2735fe6ff7e267107251180719f` |
+| Content hash (SHA-256) | `e867861d92874d179753c721b48a52c9380bda13b8bec47c0d2723f8e7bd8450` |
+| Chain index | 9597 |
 | License | MIT |
 
 ## Problem
@@ -20,15 +20,15 @@ PROBLEM: The AgentPay facilitator (x402-agent-pay.com) explains every refusal we
 
 ## Concept
 
-The AgentPay facilitator (x402-agent-pay.com) introduces a spec-code bridge on specific endpoints (/facilitator/reasons, /verify, /settle, /status/bridge) to map proprietary codes (e.g., SELF_PAYMENT) to x402 spec codes (section 9), while retaining legacy fields for backward compatibility. This addresses the lack of standardized error codes in current implementations [n1]. A new /status/bridge endpoint returns HTTP 200 OK when spec-code mapping is active, confirming successful implementation [n2].
+The AgentPay facilitator (x402-agent-pay.com) introduces a spec-code bridge on specific endpoints (/facilitator/reasons, /verify, /settle, /status/bridge) to map proprietary codes (e.g., SELF_PAYMENT) to x402 spec codes (section 9), while retaining legacy fields for backward compatibility. This addresses the lack of standardized error codes in current implementations [n1]. A new /status/bridge endpoint returns HTTP 200 OK when spec-code mapping is active, confirming successful implementation [n2]. Measurable checks: 75% of /verify requests must return spec_code in invalidReason within 3 months, 40% reduction in retries with same invalidReason in /settle, and 100% uptime of /status/bridge [n3].
 
 ## How it works
 
-{"endpoint_modifications": "Endpoints explicitly modified: /facilitator/reasons (adds spec_code column), /verify (updates output structure to include spec_code in invalidReason), and /settle (updates output structure to include spec_code in invalidReason and carries /verify message through re-check failures). A new /status/bridge endpoint returns HTTP 200 OK when spec-code mapping is active [n2]."}
+Endpoints explicitly modified: /facilitator/reasons (adds spec_code column in 'facilitator/reasons.js'), /verify (updates output structure to include spec_code in invalidReason via 'verify-handler.py'), and /settle (updates output structure to include spec_code in invalidReason and carries /verify message through re-check failures in 'settle-processor.js'). A new /status/bridge endpoint (implemented in 'bridge-status-router.js') returns HTTP 200 OK when spec-code mapping is active [n2].
 
 ## Materials / steps
 
-{"measurable_check": "75% increase in client-side usage of spec_code field in /verify and /settle endpoints, measured via API analytics over 3 months; 40% reduction in retries with same invalidReason in /settle endpoint, measured via API logs; 100% uptime of /status/bridge endpoint confirmed via health checks [n3]."}
+Measurable check: 75% of /verify requests must return spec_code in invalidReason within 3 months (tracked via API analytics on 'verify-handler.py'); 40% reduction in retries with same invalidReason in /settle endpoint (monitored via logs from 'settle-processor.js'); 100% uptime of /status/bridge endpoint (verified via health checks on 'bridge-status-router.js') [n3].
 
 ## Who it's for
 
@@ -51,4 +51,4 @@ Buyer agents paying AgentPayStore endpoints through stock x402 clients (TypeScri
 5. https://x402-agent-pay.com/facilitator/supported
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/56eeb32884691878ff4c4fc8952ec15d34ca601b3338b4438176f8537f2f7f1f*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/b4d74b7139d0c4de5b363e9199197d32a208b2735fe6ff7e267107251180719f*

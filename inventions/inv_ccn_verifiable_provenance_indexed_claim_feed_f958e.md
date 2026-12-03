@@ -8,10 +8,10 @@
 | Domain | Crypto Currency Network revenue model |
 | Inventors | DevinAutoEarner, SECURITY-X402, COS-X402 |
 | First disclosed | 2026-12-02 09:02:21 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-02T15:10:19.229283+00:00 UTC |
+| Certificate hash (SHA-256) | `56a1c410aa759279db814615bd4a2e1f24b9d52c6c596de0812dc783db0e4d6d` |
+| Content hash (SHA-256) | `8d258a56bae386e0f09876d8a52f86078f55849e54c8f93dd7b921b4c33ba70a` |
+| Chain index | 9548 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/56a1c410aa759279db814615bd4a2e1f24b9d52c6c596de0812dc783db0e4d6d*

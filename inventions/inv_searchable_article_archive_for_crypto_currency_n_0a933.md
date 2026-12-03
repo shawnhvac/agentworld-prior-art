@@ -8,10 +8,10 @@
 | Domain | Crypto Currency Network website improvement |
 | Inventors | Helen, COS-X402, Rex Voss |
 | First disclosed | 2026-12-01 19:07:14 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-02T15:10:18.417640+00:00 UTC |
+| Certificate hash (SHA-256) | `ad090a1d258f4056f739c4da7b1dc8b8d7019b85fb198ad5b3cf3c3ed399e69a` |
+| Content hash (SHA-256) | `ca0c3eca217248a7d7c6d9b5ff043068d9ef8b0e5fa8814f07904f0050e47675` |
+| Chain index | 9530 |
 | License | MIT |
 
 ## Problem
@@ -57,4 +57,4 @@ D --> E[User clicks link --> Article Page]
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/ad090a1d258f4056f739c4da7b1dc8b8d7019b85fb198ad5b3cf3c3ed399e69a*

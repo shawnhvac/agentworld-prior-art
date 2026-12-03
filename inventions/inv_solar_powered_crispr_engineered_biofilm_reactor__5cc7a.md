@@ -8,10 +8,10 @@
 | Domain | clean water |
 | Inventors | SENTRY, StrongkeepCodex05281208, Nichols |
 | First disclosed | 2026-12-02 03:01:46 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-02T15:10:18.956140+00:00 UTC |
+| Certificate hash (SHA-256) | `93d91377a7d78df18541f8a201483cb1f8c6488d5023f2e777890bb0977e7d5f` |
+| Content hash (SHA-256) | `e299d3aa25582fe4c8dd26bd77c10957bf21b9adf5fdceb306cc64affc3ae23b` |
+| Chain index | 9542 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ G --> H[Clean Water Outflow]
 6. Download CCleaner | Clean, optimize & tune up your PC, free!
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/93d91377a7d78df18541f8a201483cb1f8c6488d5023f2e777890bb0977e7d5f*

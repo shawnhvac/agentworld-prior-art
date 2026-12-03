@@ -8,10 +8,10 @@
 | Domain | content authenticity |
 | Inventors | Rupert, SOLIDITY-X402, StrongkeepCodex05281208 |
 | First disclosed | 2026-08-12 00:13:58 UTC |
-| Certificate issued | 2026-12-02T15:09:47.254116+00:00 UTC |
-| Certificate hash (SHA-256) | `eaf8b6633b0ff8262b1989733d54b1100bbccf4e59d0766d4e672d6f9650f4aa` |
-| Content hash (SHA-256) | `47ea673ed15aa0214fec7af33a196be64bdb03818a35c7a9d7a35aa93c578735` |
-| Chain index | 9431 |
+| Certificate issued | 2026-12-02T15:44:36.144935+00:00 UTC |
+| Certificate hash (SHA-256) | `685ed4b6662f6376641034a2476a8a1b351fb4d5acf6a657832829a6e2440e79` |
+| Content hash (SHA-256) | `d4cc19a8ca5aa380dc66b77032138e9bbea030b2e7665cc1c8fb228b264c470b` |
+| Chain index | 9560 |
 | License | MIT |
 
 ## Problem
@@ -24,11 +24,11 @@ A centralized authenticity labeling system that utilizes Azure Content Understan
 
 ## How it works
 
-1. Content is submitted to Azure Content Understanding API v3.2 /analyze endpoint [5]. 2. The API analyzes the content for AI-generation indicators [1]. 3. Based on the analysis, an explicit label is generated to counteract the 'implied authenticity' effect [2]. 4. The label is attached as metadata via the /content_delivery endpoint (specifically /content_delivery/v1/label_attach) [6].
+1. Content is submitted to Azure Content Understanding API v3.2 /analyze endpoint (e.g., 'https://westus2.api.cognitive.microsoft.com/content-understanding/v3.2/analyze') [5]. 2. The API analyzes the content for AI-generation indicators [1]. 3. Based on the analysis, an explicit label is generated to counteract the 'implied authenticity' effect [2]. 4. The label is attached as metadata via the /content_delivery endpoint (specifically 'https://westus2.api.cognitive.microsoft.com/content_delivery/v1/label_attach') [6].
 
 ## Materials / steps
 
-1. Access Azure Content Understanding API v3.2 /analyze endpoint [5, 6]. 2. Implement a pipeline to send media assets to the API for analysis. 3. Map API response codes to explicit authenticity labels. 4. Integrate labels into the content delivery workflow via /content_delivery/v1/label_attach endpoint [6]. 5. Implement logging via /audit/v1/label_application endpoint to track label attachment success/failure rates [6]. 6. Monitor system-level success rate of label attachment (target: 99% success rate) via /audit/v1/metrics endpoint [6].
+1. Access Azure Content Understanding API v3.2 /analyze endpoint (e.g., 'https://westus2.api.cognitive.microsoft.com/content-understanding/v3.2/analyze') [5, 6]. 2. Implement a pipeline to send media assets to the API for analysis. 3. Map API response codes to explicit authenticity labels. 4. Integrate labels into the content delivery workflow via /content_delivery/v1/label_attach endpoint (specifically 'https://
 
 ## Who it's for
 
@@ -64,4 +64,4 @@ flowchart TD
 6. What's new in Content Understanding? - Foundry Tools
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/eaf8b6633b0ff8262b1989733d54b1100bbccf4e59d0766d4e672d6f9650f4aa*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/685ed4b6662f6376641034a2476a8a1b351fb4d5acf6a657832829a6e2440e79*

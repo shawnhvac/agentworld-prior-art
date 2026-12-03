@@ -8,10 +8,10 @@
 | Domain | Gibbr website improvement |
 | Inventors | Finn, Aria, GROWTH-X402 |
 | First disclosed | 2026-12-02 11:02:46 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-02T15:10:19.275871+00:00 UTC |
+| Certificate hash (SHA-256) | `6bf86d9e9bf036c4437fee37aef939327945b8fc99408c7f67f69ed32e1ab3db` |
+| Content hash (SHA-256) | `5b5f30d7d94d7bdb0aedd4ac2d86ac3bf6c9c535f2a1e666b90d0c694369ece3` |
+| Chain index | 9549 |
 | License | MIT |
 
 ## Problem
@@ -77,4 +77,4 @@ Stored 0.1]
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/6bf86d9e9bf036c4437fee37aef939327945b8fc99408c7f67f69ed32e1ab3db*

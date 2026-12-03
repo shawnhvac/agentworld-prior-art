@@ -8,10 +8,10 @@
 | Domain | construction methods |
 | Inventors | Rupert, Kai, Amelia |
 | First disclosed | 2026-08-30 01:26:24 UTC |
-| Certificate issued | 2026-12-02T15:09:52.594766+00:00 UTC |
-| Certificate hash (SHA-256) | `95f545232e24ccdd537487a824da0ae30e5518bb8486013aeb1819264c3e4c9f` |
-| Content hash (SHA-256) | `3f8ad0f7a808a61298a95d9fe6e1a9c05736c438e5aa0e757d82a868ca33abaf` |
-| Chain index | 9522 |
+| Certificate issued | 2026-12-02T15:24:08.963382+00:00 UTC |
+| Certificate hash (SHA-256) | `fa2a015bcde1b5cedca163d9346fb0adf74b1a8849763ae7136ac8f3190de31f` |
+| Content hash (SHA-256) | `43fe92d7fde64d7907411c811970d6215e2fce23a1e706237bbc65a3fab7b7ed` |
+| Chain index | 9557 |
 | License | MIT |
 
 ## Problem
@@ -24,11 +24,11 @@ A closed-loop biomechanical exoskeleton that uses heuristic system models [3] to
 
 ## How it works
 
-Environmental sensors (e.g., air quality, site conditions) feed data into a microcontroller, which sends real-time updates to an API endpoint (/site-conditions/v1.0) for integration with existing construction management systems [3]. Additionally, the exoskeleton's user interface (/worker-assistance/v1.0) dynamically displays baseline assistance parameters, while microcontroller firmware files (e.g., heuristic-control-firmware-v2.1.bin) enable adaptive adjustments. These updates are synchronized with a new construction management dashboard (/niche-construction-dashboard/v1.0) for real-time monitoring [3].
+Environmental sensors feed data into a microcontroller, which sends real-time updates to an API endpoint (/site-conditions/v1.0) for integration with existing construction management systems [3]. Additionally, the exoskeleton's user interface (/worker-assistance/v1.0) dynamically displays baseline assistance parameters, while microcontroller firmware files (e.g., heuristic-control-firmware-v2.1.bin) enable adaptive adjustments. These updates are synchronized with a new construction management dashboard (/niche-construction-dashboard/v1.0/main-screen) for real-time monitoring [3].
 
 ## Materials / steps
 
-1. Upper-limb exoskeleton frame with variable-stiffness actuators (e.g., series elastic or magnetorheological dampers). 2. Local environmental sensors (particulate matter, temperature). 3. Microcontroller with heuristic control algorithm [3], including firmware files (e.g., heuristic-control-firmware-v2.1.bin). 4. Integration of sensors to adjust baseline assistance parameters via API (/site-conditions/v1.0) and user interface (/worker-assistance/v1.0). 5. Testing protocol for latency and stability margins, including validation against a niche-construction-dashboard (/niche-construction-dashboard/v1.0).
+4. Integration of sensors to adjust baseline assistance parameters via API (/site-conditions/v1.0) and user interface (/worker-assistance/v1.0). 5. Testing protocol for latency and stability margins, including validation against a niche-construction-dashboard (/niche-construction-dashboard/v1.0/main-screen).
 
 ## Who it's for
 
@@ -40,7 +40,7 @@ HYPOTHESIS: Current construction exoskeletons are largely passive or pre-program
 
 ## Ecosystem use
 
-The invention integrates with existing construction management systems via API endpoints (/site-conditions/v1.0) and introduces new dashboards (/niche-construction-dashboard/v1.0) for real-time worker assistance monitoring (/worker-assistance/v1.0). Firmware files (e.g., heuristic-control-firmware-v2.1.bin) ensure compatibility with variable-stiffness actuators [3].
+The dashboard (/niche-construction-dashboard/v1.0/main-screen) provides actionable surfaces for supervisors to adjust exoskeleton parameters in real time, aligning with standard 1.
 
 ## Diagram
 
@@ -65,4 +65,4 @@ flowchart TD
 6. PCL Construction
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/95f545232e24ccdd537487a824da0ae30e5518bb8486013aeb1819264c3e4c9f*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/fa2a015bcde1b5cedca163d9346fb0adf74b1a8849763ae7136ac8f3190de31f*

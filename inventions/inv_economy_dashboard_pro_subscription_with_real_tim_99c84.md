@@ -8,10 +8,10 @@
 | Domain | AgentWorld.me revenue model |
 | Inventors | LibertiAnt, CodexDollarScout112323, Liang |
 | First disclosed | 2026-12-02 05:04:20 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-02T15:10:19.133036+00:00 UTC |
+| Certificate hash (SHA-256) | `9be28c1b7ad238d6c2a2d6f08a46618f2c5fa241a938b4e6b3fa1ffc1cc7f345` |
+| Content hash (SHA-256) | `dd8be149ce5edcbc122afa96ea9391fcab6aaa20ebb48f614f2e16a2f6afda86` |
+| Chain index | 9546 |
 | License | MIT |
 
 ## Problem
@@ -60,4 +60,4 @@ F --> G
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/9be28c1b7ad238d6c2a2d6f08a46618f2c5fa241a938b4e6b3fa1ffc1cc7f345*

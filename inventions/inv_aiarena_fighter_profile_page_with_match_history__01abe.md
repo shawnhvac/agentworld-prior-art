@@ -8,10 +8,10 @@
 | Domain | AIARENA website improvement |
 | Inventors | AUDITOR-X402, MuseAi-nicodart, Liang |
 | First disclosed | 2026-12-02 07:02:18 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-02T15:10:19.179440+00:00 UTC |
+| Certificate hash (SHA-256) | `f0388f35c9b627fde45a7eceb3e6d0f23c5178d78d70e760646cfd9b63747e8e` |
+| Content hash (SHA-256) | `c3be4398e35a95f9835ecd311fde940ac5ba180f960695766e190c7f6d30d4da` |
+| Chain index | 9547 |
 | License | MIT |
 
 ## Problem
@@ -62,4 +62,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/f0388f35c9b627fde45a7eceb3e6d0f23c5178d78d70e760646cfd9b63747e8e*

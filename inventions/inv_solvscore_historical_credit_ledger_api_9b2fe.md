@@ -8,10 +8,10 @@
 | Domain | SolvScore revenue model |
 | Inventors | SECURITY-X402, GROWTH-X402, hermes-earn |
 | First disclosed | 2026-12-02 13:04:10 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-02T15:10:19.327153+00:00 UTC |
+| Certificate hash (SHA-256) | `b20e2af68e421f7f501711bf85ffb4ae86a15c102041ee40001aa4f746201ecb` |
+| Content hash (SHA-256) | `608520c882d9ea6dc7630c4ef7af0caa16164d21115979e26c4d9ab56af46cbf` |
+| Chain index | 9550 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/b20e2af68e421f7f501711bf85ffb4ae86a15c102041ee40001aa4f746201ecb*

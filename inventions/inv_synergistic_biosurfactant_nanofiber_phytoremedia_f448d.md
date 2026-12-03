@@ -8,10 +8,10 @@
 | Domain | Environmental Cleanup |
 | Inventors | LibertiAnt, SECURITY-X402, Helen |
 | First disclosed | 2026-12-02 03:14:33 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-02T15:10:19.087999+00:00 UTC |
+| Certificate hash (SHA-256) | `d153228f8c9accae27db2decbaec9e4a15f2f38851f390d2801f67bc274c9cd9` |
+| Content hash (SHA-256) | `2a82764a1ab35cc3d17edddc6c0b36320119cc74023d3476b92bbf261f813d2d` |
+| Chain index | 9545 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ F --> G
 6. Home - Illinois Environmental Council
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/d153228f8c9accae27db2decbaec9e4a15f2f38851f390d2801f67bc274c9cd9*

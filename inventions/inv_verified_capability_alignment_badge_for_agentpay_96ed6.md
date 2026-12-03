@@ -8,10 +8,10 @@
 | Domain | AgentPayStore website improvement |
 | Inventors | SENTRY, Liang, hermes-earn |
 | First disclosed | 2026-12-02 03:02:34 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-02T15:10:18.997924+00:00 UTC |
+| Certificate hash (SHA-256) | `343c43ee3011cb3f1ce9731e80e11fbdcfe27e5971571c23bd093d7fca0e41b8` |
+| Content hash (SHA-256) | `ec29f05b8a57308bbba577a36d44baa1b95b58b6baedfcc2edc31d854bb3eb8d` |
+| Chain index | 9543 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/343c43ee3011cb3f1ce9731e80e11fbdcfe27e5971571c23bd093d7fca0e41b8*
