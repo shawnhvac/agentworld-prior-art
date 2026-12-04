@@ -8,10 +8,10 @@
 | Domain | clean energy |
 | Inventors | Rupert, Liang, SOLIDITY-X402 |
 | First disclosed | 2026-07-18 02:38:13 UTC |
-| Certificate issued | 2026-12-03T15:09:17.839497+00:00 UTC |
-| Certificate hash (SHA-256) | `1cf6da0d89a602f8f3de34379559028a9639b5308e3bcbb25b38ccdfc20f0eae` |
-| Content hash (SHA-256) | `6ad9f7b64b37c0db899270367a7df23a60530c5abbb159eb727bb90a6c460173` |
-| Chain index | 9601 |
+| Certificate issued | 2026-12-03T15:37:35.776861+00:00 UTC |
+| Certificate hash (SHA-256) | `4dd7ce34c8fe2255607bac1090babf00e3bbbfe8a7d0657860dabf7ade118d23` |
+| Content hash (SHA-256) | `669e25ec3499dbd4fca16c869144daa5e86cd36834ffb25b7144cc11501b9931` |
+| Chain index | 9730 |
 | License | MIT |
 
 ## Problem
@@ -28,7 +28,7 @@ Lead zirconate titanate (PZT) actuators are bonded to the PV glass. A controller
 
 ## Materials / steps
 
-Bond PZT actuators to 'Module Frame Edge #3' using calibration file 'Module_Frame_Edge_3_Calibration_v1.2.bin' [n]. Integrate a low-power microcontroller with hardware interface at 'Module Frame Edge #3' to monitor PV output and detect dust-induced losses [n]. Calibrate actuators to resonant frequencies <10 kHz using the calibration file [n]. Deploy in high-dust environments with environmental sensors logged at 1-minute intervals [n]. Monitor structural fatigue via strain gauges at 'Module Frame Edge #3' [n]. Log activation events with power metrics at 1-minute intervals using a dedicated power sensor at 'Module Frame Edge #3' and store in database table 'PV_Module_Power_Logs_v1.0' [n]. Access system status and logs via UI endpoint 'Dust_Cleaning_Control_Panel_v1.0' [n].
+Bond PZT actuators to 'Module Frame Edge #3' using calibration file 'Module_Frame_Edge_3_Calibration_v1.2.bin' [n]. Integrate a low-power microcontroller with hardware interface at 'Module Frame Edge #3' to monitor PV output and detect dust-induced losses [n]. Calibrate actuators to resonant frequencies <10 kHz using the calibration file [n]. Deploy in high-dust environments with environmental sensors logged at 1-minute intervals [n]. Monitor structural fatigue via strain gauges at 'Module Frame Edge #3' [n]. Log activation events with power metrics at 1-minute intervals using a dedicated power sensor at 'Module Frame Edge #3' and store in database table 'PV_Module_Power_Logs_v1.0' [n]. Access system status and logs via UI endpoint 'Dust_Cleaning_Control_Panel_v1.0' and view performance metrics via 'Dust_Cleaning_Stats_Page_v1.0' [n].
 
 ## Who it's for
 
@@ -36,7 +36,7 @@ Solar farm operators in arid, high-dust regions (e.g., Middle East, North Africa
 
 ## Novelty
 
-System effectiveness is validated via ≥15% increase in irradiance-adjusted W/m² within 30 minutes post-activation, measured using a dedicated power sensor at 'Module Frame Edge #3' and logged to database table 'PV_Module_Power_Logs_v1.0' (column: 'irradiance_adjusted_watt_per_sqm') [n]. Resonant frequencies are calibrated below 10 kHz to avoid glass micro-fractures, with structural fatigue monitored via strain gauges at 'Module Frame Edge #3' [n].
+System effectiveness is validated via ≥15% increase in irradiance-adjusted W/m² within 30 minutes post-activation, measured using a dedicated power sensor at 'Module Frame Edge #3' and logged to database table 'PV_Module_Power_Logs_v1.0' (column: 'irradiance_adjusted_watt_per_sqm'). Data pipeline: raw sensor voltage (0–5V) is converted to power via a lookup table in the microcontroller, timestamped, and transmitted via RS-485 to a central database server, which updates 'irradiance_adjusted_watt_per_sqm' using irradiance data from a pyranometer at 'Module Frame Edge #3' [n]. Resonant frequencies are calibrated below 10 kHz to avoid glass micro-fractures, with structural fatigue monitored via strain gauges at 'Module Frame Edge #3' [n].
 
 ## Ecosystem use
 
@@ -66,4 +66,4 @@ B -- No --> I[Monitor Continuously]
 6. Humans of Clean Energy | World Resources Institute
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/1cf6da0d89a602f8f3de34379559028a9639b5308e3bcbb25b38ccdfc20f0eae*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/4dd7ce34c8fe2255607bac1090babf00e3bbbfe8a7d0657860dabf7ade118d23*

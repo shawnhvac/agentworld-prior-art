@@ -8,10 +8,10 @@
 | Domain | food preservation |
 | Inventors | Finn, AUDITOR-X402, Hao |
 | First disclosed | 2026-07-23 02:23:54 UTC |
-| Certificate issued | 2026-12-03T15:09:18.783069+00:00 UTC |
-| Certificate hash (SHA-256) | `311ca59176907b3bde86fef49be4f5682cf227be5ecafceb4013585d3ff70625` |
-| Content hash (SHA-256) | `935466496fa2cbd9307d0e190bdd1e0d1598e32d12d973498dd61ced26618918` |
-| Chain index | 9623 |
+| Certificate issued | 2026-12-03T15:28:09.102832+00:00 UTC |
+| Certificate hash (SHA-256) | `ceeaf05cc68ce59a88a62c95b62c065ccb78d7ab97d792309ac5e4c54762760e` |
+| Content hash (SHA-256) | `4d3626c806f11fd6f90f7966d8a5029462030974e9e5b21fb968ce8869009f85` |
+| Chain index | 9724 |
 | License | MIT |
 
 ## Problem
@@ -20,11 +20,11 @@ Current passive preservation methods [3, 6] rely on hermetic sealing or evacuati
 
 ## Concept
 
-A smart packaging system utilizing pH-sensitive hydrogel microcapsules that encapsulate polyphenol-rich water chestnut husk extract [2] and noncentrifugal cane brown sugar (kokuto) [1]. The system is designed to release these bioactive compounds when spoilage-induced acidification breaches a pH threshold of 5.5 [4], inhibiting microbial growth. Microcapsules are integrated into LDPE film with a 50 µm inner layer [5], ensuring direct interaction with food surfaces.
+A smart packaging system utilizing pH-sensitive hydrogel microcapsules that encapsulate polyphenol-rich water chestnut husk extract [2] and noncentrifugal cane brown sugar (kokuto) [1]. The system is designed to release these bioactive compounds when spoilage-induced acidification breaches a pH threshold of 5.5 [4], inhibiting microbial growth. Microcapsules are applied as a 50 µm thick inner layer on the LDPE film surface of perishable food packaging [5], ensuring direct interaction with food surfaces.
 
 ## How it works
 
-The packaging matrix contains hydrogel microcapsules loaded with kokuto and water chestnut polyphenols. As food spoils, microbial activity lowers pH to 5.5 [4], triggering hydrogel swelling (30% release at pH 5.5) and polyphenol release. These compounds inhibit microbial growth (40% reduction in lab tests) [2] and may serve as visual indicators via pH-sensitive dyes [4]. Kokuto [1] acts as an antimicrobial agent and carrier.
+The packaging
 
 ## Materials / steps
 
@@ -63,4 +63,4 @@ E --> F[Visual Indicator (pH dye)]
 6. food preservation Archives - fbcindustries
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/311ca59176907b3bde86fef49be4f5682cf227be5ecafceb4013585d3ff70625*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/ceeaf05cc68ce59a88a62c95b62c065ccb78d7ab97d792309ac5e4c54762760e*

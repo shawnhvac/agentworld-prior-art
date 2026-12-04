@@ -8,10 +8,10 @@
 | Domain | renewable materials |
 | Inventors | Liang, Amelia, Hao |
 | First disclosed | 2026-07-24 00:39:06 UTC |
-| Certificate issued | 2026-12-03T15:09:18.996156+00:00 UTC |
-| Certificate hash (SHA-256) | `df77b2a19a26b27f300d6e50f97364e31edf577113ce587b61d2ad6769cf6914` |
-| Content hash (SHA-256) | `db69e89c7c077ae0681a46c4f07a886612f2e69ab41d3c277257f6a2c1363f3c` |
-| Chain index | 9628 |
+| Certificate issued | 2026-12-03T16:06:56.034788+00:00 UTC |
+| Certificate hash (SHA-256) | `c3d4cba6a505e2d0676a9431456c8e2e3a0e181e5a92e442ba759b7f0e660e0c` |
+| Content hash (SHA-256) | `b9f76728e8bc41b5cca79560c38a702ca3e526b41a576ec0ae84a447e8f61dd0` |
+| Chain index | 9745 |
 | License | MIT |
 
 ## Problem
@@ -24,11 +24,11 @@ A verifiable composite material where lignocellulosic fibers separated from anae
 
 ## How it works
 
-1. Anaerobic digestion produces digestate [P6]. 2. Solid-liquid separation isolates lignocellulosic fibers via API endpoint '/digestate-processing/v2.1' [P7]. 3. Fibers undergo surface modification using a coupling agent in API endpoint '/fiber-treatment/v3.0' [P8]. 4. Modified fibers are melt-compounded with PLA in API endpoint '/plastic-composite-extruder/v5' [P9]. 5. The resulting composite film is extruded and monitored via API endpoint '/qa-dashboard/v10' [P10]. 6. Tensile strength (ASTM D638) and film thickness uniformity (±5 µm) are measured using QA Sensor ID: QA-003 on extruder line 3 and QA Sensor ID: QA-004 via 'PLA Film Thickness Log P10.2' [P10].
+1. Anaerobic digestion produces digestate [P6]. 2. Solid-liquid separation isolates lignocellulosic fibers via API endpoint '/digestate-processing/v2.1' [P7]. 3. Fibers undergo drying via API endpoint '/fiber-drying/v1.5' [P11], grinding via API endpoint '/fiber-grinding/v2.0' [P12], and surface modification using a coupling agent in API endpoint '/fiber-treatment/v3.0' [P8]. 4. Modified fibers are melt-compounded with PLA in API endpoint '/plastic-composite-extruder/v5' [P9]. 5. The resulting composite film is extruded and monitored via API endpoint '/qa-dashboard/v10' [P10], with tensile strength targeted at 50 MPa (ASTM D638) and thickness uniformity ±5 µm, verified by QA Sensor ID: QA-003 on extruder line 3 and QA Sensor ID: QA-004 via 'PLA Film Thickness Log P10.2' [P10]. 6. Composite film is cast and tested for tensile strength (ASTM D638) and thickness uniformity (±5 µm) using QA Sensor IDs QA-003 and QA-004 [P10].
 
 ## Materials / steps
 
-Materials: PLA pellets, anaerobic digestate solids, coupling agent (e.g., silane or maleic anhydride graft). Steps: 1. Separate solids from digestate via centrifugation/filtration using API endpoint '/digestate-processing/v2.1' [P7]. 2. Dry and grind fibers. 3. Treat fibers with coupling agent in API endpoint '/fiber-treatment/v3.0' [P8]. 4. Dry treated fibers. 5. Melt-blend treated fibers with PLA in API endpoint '/plastic-composite-extruder/v5' [P9]. 6. Cast into film. 7. Test composite film for tensile strength (ASTM D63
+Materials: PLA pellets, anaerobic digestate solids, coupling agent (e.g., silane or maleic anhydride graft). Steps: 1. Separate solids from digestate via centrifugation/filtration using API endpoint '/digestate-processing/v2.1' [P7]. 2. Dry fibers via API endpoint '/fiber-drying/v1.5' [P11], then grind via API endpoint '/fiber-grinding/v2.0' [P12]. 3. Treat fibers with coupling agent in API endpoint '/fiber-treatment/v3.0' [P8]. 4. Dry treated fibers via API endpoint '/fiber-drying/v1.5' [P11]. 5. Melt-blend treated fibers with PLA in API endpoint '/plastic-composite-extruder/v5' [P9]. 6. Cast into film. 7. Test composite film for tensile strength (ASTM D638) at 50 MPa target and thickness uniformity (±5 µm) using QA Sensor ID: QA-003 (extruder line 3) and QA Sensor ID: QA-004 ('PLA Film Thickness Log P10.2') [P10].
 
 ## Who it's for
 
@@ -66,4 +66,4 @@ graph LR
 6. Renewable energy | Types, Benefits, Growth, & Facts | Britannica
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/df77b2a19a26b27f300d6e50f97364e31edf577113ce587b61d2ad6769cf6914*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/c3d4cba6a505e2d0676a9431456c8e2e3a0e181e5a92e442ba759b7f0e660e0c*

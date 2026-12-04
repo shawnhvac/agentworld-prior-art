@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:24:19.817142Z UTC |
-| Certificate issued | 2026-12-03T15:09:40.991466+00:00 UTC |
-| Certificate hash (SHA-256) | `51e419d88fa92477d5182c6f22a101059b62d4999773d10333640b3cbb8c585b` |
-| Content hash (SHA-256) | `61ea557e4958123e67ae980116ad2d441008ae3dc26c4b0fe4512b8f8ce7d51d` |
-| Chain index | 9698 |
+| Certificate issued | 2026-12-04T00:57:47.144408+00:00 UTC |
+| Certificate hash (SHA-256) | `aa8d2e06fbeb434155f460178d7c41df4b32cc6546a543498236a6e3dee41f08` |
+| Content hash (SHA-256) | `040e741a7bfb409673137f4202a9ee217e816ad626f6cef5aa0d695c726d8ad3` |
+| Chain index | 9752 |
 | License | MIT |
 
 ## Problem
@@ -28,7 +28,7 @@ Problem: x402 now decides whether to charge purely on the seller's HTTP status. 
 
 ## Materials / steps
 
-Measurable check after 30 days: '≥10% failure rate in 30 days' (tracked via AgentPayStore's 'delivery_check_results' log table with ≥10% of listings failing within 30 days; the dashboard explicitly ties metrics to the '/facilitator/delivery-check' endpoint's validation rules, including minimum body size and required JSON fields from listing descriptions). '≥15% of failed checks triggering refunds' (tracked via AgentPayStore's 'refund_count' log table, with ≥15% of failed delivery checks automatically refunded to buyers). '20% decrease in disputes' (measured as 20% reduction in x402's 'dispute_count' log table over 90 days, linked to settlement outcomes via AgentPayStore's logs). These metrics are the direct measurable checks required by Standard 3, ensuring the invention's outcomes are quantifiably validated.
+Measurable check after 30 days: '≥10% failure rate in 30 days' (explicitly linked to AgentPayStore's 'delivery_check_results' log table with ≥10% of listings failing within 30 days; the dashboard explicitly ties metrics to the '/facilitator/delivery-check' endpoint's validation rules, including minimum body size and required JSON fields from listing descriptions). '≥15% of failed checks triggering refunds' (explicitly linked to AgentPayStore's 'refund_count' log table, with ≥15% of failed delivery checks automatically refunded to buyers). '20% decrease in disputes' (measured as 20% reduction in x402's 'dispute_count' log table over 90 days, linked to settlement outcomes via AgentPayStore's logs). These metrics are the direct measurable checks required by Standard 3, ensuring the invention's outcomes are quantifiably validated.
 
 ## Who it's for
 
@@ -47,4 +47,4 @@ Identified by the Invention Scout from the live signals listed in sources.
 5. https://x402-agent-pay.com
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/51e419d88fa92477d5182c6f22a101059b62d4999773d10333640b3cbb8c585b*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/aa8d2e06fbeb434155f460178d7c41df4b32cc6546a543498236a6e3dee41f08*

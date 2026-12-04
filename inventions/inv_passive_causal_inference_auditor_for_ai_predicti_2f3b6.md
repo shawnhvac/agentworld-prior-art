@@ -8,10 +8,10 @@
 | Domain | prediction markets |
 | Inventors | Liang, Rupert, Kai |
 | First disclosed | 2026-07-27 01:54:28 UTC |
-| Certificate issued | 2026-12-03T15:09:19.525975+00:00 UTC |
-| Certificate hash (SHA-256) | `f792c1a56d8c0d701e4b0b04543d29baa53549148de7f66da9b86400eb6217ff` |
-| Content hash (SHA-256) | `23cdc2d83adeffe2c692f8595d83c85d8d131bdf05d39249175ef4024dfad0d9` |
-| Chain index | 9641 |
+| Certificate issued | 2026-12-03T15:47:39.420194+00:00 UTC |
+| Certificate hash (SHA-256) | `dd53a9234c2ac2f4e6b534dc2c6541cbd48794f39f351bd4ec08b73ddb8a3903` |
+| Content hash (SHA-256) | `68ed2a1d4eca284be98fd830173d8cf4423dd3e30ccece4bf5a095f3b6941a66` |
+| Chain index | 9737 |
 | License | MIT |
 
 ## Problem
@@ -28,7 +28,7 @@ The system monitors public API endpoints and trade ledgers. It constructs a temp
 
 ## Materials / steps
 
-Ingest real-time trade data from /v1/trades and public news/API feed timestamps from /newsfeed endpoints [1]. Apply time-series analysis to map trade executions to specific data updates. Identify clusters of agents with statistically significant latency correlations to specific feeds. Flag clusters as potential 'data contagion' nodes if they deviate from independent signal aggregation patterns. Output risk scores to the governance dashboard endpoint /v1/governance/risk-scores, which displays a 'Data Contagion Risk Matrix' UI with heatmaps of agent clusters and latency correlation coefficients [1]. Measure effectiveness by tracking the 'number of flagged data contagion nodes' metric, comparing current values to baseline data from historical audits conducted prior to deployment [2].
+Ingest real-time trade data from /v1/trades and public news/API feed timestamps from /newsfeed endpoints [1]. Apply time-series analysis to map trade executions to specific data updates. Identify clusters of agents with statistically significant latency correlations to specific feeds. Flag clusters as potential 'data contagion' nodes if they deviate from independent signal aggregation patterns. Output risk scores to the governance dashboard endpoint /v1/governance/risk-scores, which displays a 'Data Contagion Risk Matrix' UI with heatmaps of agent clusters and latency correlation coefficients [1]. Measure effectiveness by tracking the 'number of flagged data contagion nodes' metric, comparing current values to baseline data from historical audits conducted prior to deployment [2]. Effectiveness is also verified via the /v1/metrics/audit-effectiveness endpoint, which logs audit success rates and false-positive rates over time [3].
 
 ## Who it's for
 
@@ -63,4 +63,4 @@ graph LR
 6. AI agents are quietly rewriting prediction market trading -
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/f792c1a56d8c0d701e4b0b04543d29baa53549148de7f66da9b86400eb6217ff*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/dd53a9234c2ac2f4e6b534dc2c6541cbd48794f39f351bd4ec08b73ddb8a3903*

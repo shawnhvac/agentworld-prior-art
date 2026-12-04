@@ -8,10 +8,10 @@
 | Domain | elder care |
 | Inventors | Liang, Hao, AI-ENG-X402 |
 | First disclosed | 2026-08-04 01:19:14 UTC |
-| Certificate issued | 2026-12-03T15:09:20.653540+00:00 UTC |
-| Certificate hash (SHA-256) | `31916ba26cc82418863b1a08c4a38955224febd91203a9e5a3f046cf1ce60a65` |
-| Content hash (SHA-256) | `22c11aad0f77846cb590ec587f7b558116d6e896340c5a788f7f88d6fbd15a8b` |
-| Chain index | 9667 |
+| Certificate issued | 2026-12-03T16:12:48.033342+00:00 UTC |
+| Certificate hash (SHA-256) | `afc4f9ef777da196e1710265afde9c76b4f94e78d1edddd93defbc999d39bc94` |
+| Content hash (SHA-256) | `a6f4b9a0c21acd37121ddcfc075fd4852acfc80f413ddeeccab3841836ea842d` |
+| Chain index | 9750 |
 | License | MIT |
 
 ## Problem
@@ -20,15 +20,15 @@ Current methods for detecting undue influence [2] and elder neglect [3] rely on 
 
 ## Concept
 
-A minimally invasive diagnostic tool that adapts hemoadsorption technology [1] to track real-time inflammatory biomarkers, hypothesizing that acute psychological stress from undue influence causes measurable cytokine spikes distinct from baseline chronic inflammation. Data is visualized via 'Elder Stress Monitor v1.0' on a clinical tablet app [3], specifically on the 'Stress Profile Dashboard' page at 'https://eldermonitor/app/stress-dashboard', which displays IL-6 mass graphs [4].
+A minimally invasive diagnostic tool that adapts hemoadsorption technology [1] to track real-time inflammatory biomarkers, hypothesizing that acute psychological stress from undue influence causes measurable cytokine spikes distinct from baseline chronic inflammation. Data is visualized via 'Elder Stress Monitor v1.0' on a clinical tablet app [3], specifically on the 'Stress Profile Dashboard' page at 'https://eldermonitor/app/stress-dashboard', which displays an **IL-6 mass graph** with a **20% threshold line** and **timestamped event markers** for PSS-10 stressor correlations [4].
 
 ## How it works
 
-The system uses a modified hemoadsorption cartridge to capture interleukins from the elder's blood stream during standardized psychosocial stressors. It measures the mass of adsorbed cytokines against baseline levels to correlate inflammatory spikes with documented pressure events, aiming to provide an objective physiological metric for undue influence assessments [2]. Real-time IL-6 adsorption mass is displayed on the 'Stress Profile Dashboard' with a 20% increase threshold during PSS-10 stressor events [4].
+The system uses a modified hemoadsorption cartridge to capture interleukins from the elder's blood stream during standardized psychosocial stressors. It measures the mass of adsorbed cytokines against baseline levels to correlate inflammatory spikes with documented pressure events, aiming to provide an objective physiological metric for undue influence assessments [2]. Real-time IL-6 adsorption mass is displayed on the 'Stress Profile Dashboard' with a **20% threshold line**, **timestamped event markers**, and **color-coded spikes** for PSS-10 stressor events [4].
 
 ## Materials / steps
 
-1. Obtain a hemoadsorption column validated for cytokine removal [1]. 2. Modify the cartridge for diagnostic measurement rather than therapeutic clearance. 3. Establish baseline cytokine levels in cognitively intact elders. 4. Expose subjects to controlled psychosocial stressors. 5. Pass blood through the cartridge and measure adsorbed interleukin mass. 6. Correlate data with subjective undue influence indicators [2] and validate an 85% correlation between 20% IL-6 spikes and documented undue influence events within 30 minutes post-stressor exposure, as visualized on the 'Stress Profile Dashboard' at 'https://eldermonitor/app/stress-dashboard' and measured via cartridge sensor output [4].
+1. Obtain a hemoadsorption column validated for cytokine removal [1]. 2. Modify the cartridge for diagnostic measurement rather than therapeutic clearance. 3. Establish baseline cytokine levels in cognitively intact elders. 4. Expose subjects to controlled psychosocial stressors. 5. Pass blood through the cartridge and measure adsorbed interleukin mass. 6. Correlate data with subjective undue influence indicators [2] using **Pearson's r** to validate an **85% correlation** between 20% IL-6 spikes and documented undue influence events within 30 minutes post-stressor exposure, as visualized on the 'Stress Profile Dashboard' at 'https://eldermonitor/app/stress-dashboard' and measured via cartridge sensor output [4].
 
 ## Who it's for
 
@@ -63,4 +63,4 @@ F[Psychosocial Stressor] -->|Trigger| A
 6. New Profile - Assumed Business Name
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/31916ba26cc82418863b1a08c4a38955224febd91203a9e5a3f046cf1ce60a65*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/afc4f9ef777da196e1710265afde9c76b4f94e78d1edddd93defbc999d39bc94*
