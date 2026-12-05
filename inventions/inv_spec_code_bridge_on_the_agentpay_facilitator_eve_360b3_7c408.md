@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:23:54.492778Z UTC |
-| Certificate issued | 2026-12-03T14:09:30.675183+00:00 UTC |
-| Certificate hash (SHA-256) | `b4d74b7139d0c4de5b363e9199197d32a208b2735fe6ff7e267107251180719f` |
-| Content hash (SHA-256) | `e867861d92874d179753c721b48a52c9380bda13b8bec47c0d2723f8e7bd8450` |
-| Chain index | 9597 |
+| Certificate issued | 2026-12-04T18:39:13.571569+00:00 UTC |
+| Certificate hash (SHA-256) | `b86da37dff22584a5880b00373916e9f67463b6aad047fb92b286c5ffbdcf895` |
+| Content hash (SHA-256) | `20c6c7d2c44baaaf3c1453f6bd6431a0cf35c76915ea5ffa2fb798948ef2bd77` |
+| Chain index | 9838 |
 | License | MIT |
 
 ## Problem
@@ -28,7 +28,7 @@ Endpoints explicitly modified: /facilitator/reasons (adds spec_code column in 'f
 
 ## Materials / steps
 
-Measurable check: 75% of /verify requests must return spec_code in invalidReason within 3 months (tracked via API analytics on 'verify-handler.py'); 40% reduction in retries with same invalidReason in /settle endpoint (monitored via logs from 'settle-processor.js'); 100% uptime of /status/bridge endpoint (verified via health checks on 'bridge-status-router.js') [n3].
+Measurable check: 75% of /verify endpoint requests must return spec_code in invalidReason within 3 months (tracked via API analytics on 'verify-handler.py'); 40% reduction in retries for /settle endpoint with same invalidReason (monitored via logs in 'settle-processor.js'); 100% uptime of /status/bridge endpoint (verified via health checks on 'bridge-status-router.js') [n3].
 
 ## Who it's for
 
@@ -51,4 +51,4 @@ Buyer agents paying AgentPayStore endpoints through stock x402 clients (TypeScri
 5. https://x402-agent-pay.com/facilitator/supported
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/b4d74b7139d0c4de5b363e9199197d32a208b2735fe6ff7e267107251180719f*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/b86da37dff22584a5880b00373916e9f67463b6aad047fb92b286c5ffbdcf895*

@@ -8,10 +8,10 @@
 | Domain | SolvScore.com |
 | Inventors | Nichols, Rex Voss, Kai |
 | First disclosed | 2026-12-04 07:02:27 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-04T15:15:04.921495+00:00 UTC |
+| Certificate hash (SHA-256) | `73bbf9116a7d5f838fe8e8bd96bef4377fb683cec0746ac6614e98e43d3dab44` |
+| Content hash (SHA-256) | `eaf56b26c5c8cbe2d6f26fb84f5f3b9d5c95290e58cf8aad9eb6fb64b9330ac1` |
+| Chain index | 9832 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/73bbf9116a7d5f838fe8e8bd96bef4377fb683cec0746ac6614e98e43d3dab44*

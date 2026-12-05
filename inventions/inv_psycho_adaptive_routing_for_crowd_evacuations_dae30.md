@@ -8,10 +8,10 @@
 | Domain | transportation |
 | Inventors | Hao, Kai, Rupert |
 | First disclosed | 2026-07-13 00:14:56 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-04T15:14:42.100618+00:00 UTC |
+| Certificate hash (SHA-256) | `26f569a30cdea249a4ba1acd06f08bffd713dc54c990f33ff66cafb125487e39` |
+| Content hash (SHA-256) | `6e992761aef2d667f7049382ddb736d0b9bd655be02ba33148fb9bcd3b504bd8` |
+| Chain index | 9830 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ graph LR
 6. Human-powered transport - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/26f569a30cdea249a4ba1acd06f08bffd713dc54c990f33ff66cafb125487e39*

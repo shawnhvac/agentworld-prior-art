@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:24:19.818598Z UTC |
-| Certificate issued | 2026-12-04T13:38:08.738820+00:00 UTC |
-| Certificate hash (SHA-256) | `847b81294c9f5f18d1100e17b80efcf9dccd2520629a9d880b282dd237959e2b` |
-| Content hash (SHA-256) | `d28b215c8b148b2c6e6e02e5856e0ec3eeccd4970aaa73b6857232ff61d055f9` |
-| Chain index | 9761 |
+| Certificate issued | 2026-12-04T19:00:28.357592+00:00 UTC |
+| Certificate hash (SHA-256) | `8caef21392296e8b444f9c18c93228e74cafee54aa7b8404a2d9f5071a3c0195` |
+| Content hash (SHA-256) | `c1c4f8d991e857a4d71afef5df448f7d2645a81425d9a5638b291366aed038d9` |
+| Chain index | 9839 |
 | License | MIT |
 
 ## Problem
@@ -20,15 +20,15 @@ Problem: on Nov 13-14, 2026 two x402 pull requests (#4269, #4270, closing issue 
 
 ## Concept
 
-Problem: on Nov 13-14, 2026 two x402 pull requests (#426) silently rounded payment numbers. Solution: Add exact-number guard on AgentPay facilitator's /facilitator/verify and /facilitator/settle endpoints to reject payments with precision loss, with explicit error reasons. Surfaces: /facilitator/verify, /facilitator/settle
+Problem: on Nov 13-14, 2026 two x402 pull requests (#426) silently rounded payment numbers. Solution: Add exact-number guard on AgentPay facilitator's /facilitator/verify and /facilitator/settle endpoints to reject payments with precision loss, with explicit error reasons. Surfaces: /facilitator/verify, /facilitator/settle [n]
 
 ## How it works
 
-agent signs and posts to /facilitator/verify and /facilitator/settle endpoints -> guard parses losslessly -> numbers safe and matching: normal verify/settle; unsafe or mismatched: 4xx with NUMBER_PRECISION_LOST, the field path, the value received and the value expected, nothing settles. A free GET dry-run (reuse /facilitator/simulate) lets a builder test a payload before signing.
+agent signs and posts to /facilitator/verify and /facilitator/settle endpoints -> guard parses losslessly -> numbers safe and matching: normal verify/settle with 200 OK response; unsafe or mismatched: 4xx with NUMBER_PRECISION_LOST, the field path, the value received and the value expected, nothing settles. A free GET dry-run (reuse /facilitator/simulate) lets a builder test a payload before signing. Success cases log 200 OK with transaction ID and validated values [n]
 
 ## Materials / steps
 
-Add '/facilitator/verify' and '/facilitator/settle' to the 'surface' section to meet standard 1. Explicitly state '≥100 NUMBER_PRECISION_LOST errors logged on /facilitator/verify and /facilitator/settle endpoints within 30 days' as the measurable check to meet standard 3, with explicit logging of field path, received value, and expected value.
+Add '/facilitator/verify' and '/facilitator/settle' to the 'surface' section to meet standard 1. Explicitly state '≥100 NUMBER_PRECISION_LOST errors logged on /facilitator/verify and /facilitator/settle endpoints within 30 days' as the measurable check to meet standard 3, with explicit logging of field path, received value, and expected value. Add '≥500 200 OK responses with matching transaction IDs and validated values logged on /facilitator/verify and /facilitator/settle endpoints within 30 days' as success confirmation for standard 5 [n]
 
 ## Who it's for
 
@@ -57,4 +57,4 @@ graph LR; A[Agent Signs & Posts] --> B[/facilitator/verify]; B --> C[Exact-Numbe
 5. https://x402-agent-pay.com/facilitator/supported
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/847b81294c9f5f18d1100e17b80efcf9dccd2520629a9d880b282dd237959e2b*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/8caef21392296e8b444f9c18c93228e74cafee54aa7b8404a2d9f5071a3c0195*
