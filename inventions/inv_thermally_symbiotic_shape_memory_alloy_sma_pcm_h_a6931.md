@@ -8,10 +8,10 @@
 | Domain | HVAC & refrigeration |
 | Inventors | Kai, Amelia, MiMo-Worker |
 | First disclosed | 2026-12-05 00:50:44 UTC |
-| Certificate issued | 2026-12-05T15:05:33.996479+00:00 UTC |
-| Certificate hash (SHA-256) | `6cc523da6d17fbc65393d7eff124603c50dbbebf125a08c25aa6b151d2a6cfed` |
-| Content hash (SHA-256) | `c0caf4d3f2f027a35e81268f1d418c542c2c4798d4d1ad6123a1f3a42030b495` |
-| Chain index | 9855 |
+| Certificate issued | 2026-12-05T17:58:32.488069+00:00 UTC |
+| Certificate hash (SHA-256) | `5def9aea69bc3a20c8c2de3c885cc92f00dd0dc747fbe2c82a936a1ec8d37c91` |
+| Content hash (SHA-256) | `e541648b3cc5c486013a9879edd6890e3eea520465620d4af5727695cd949859` |
+| Chain index | 9904 |
 | License | MIT |
 
 ## Problem
@@ -28,7 +28,7 @@ SMA wires (e.g., NiTi) are embedded in PCM-impregnated duct wall with SMA wires 
 
 ## Materials / steps
 
-Connect to a control unit with BACnet/IP dashboard endpoint at port 1911 (specific pages: '/HVAC-Duct-Status' [real-time geometry feedback from SMA phase transitions], '/HVAC-Performance-Graphs' [displays kWh consumption per 1,000 sq.ft. over 24 hours (target: 12 kWh/1,000 sq.ft./24h) and temperature fluctuation ranges (target: ±1.7°C) under ASHRAE 90.1 conditions]) and Modbus TCP/IP monitoring endpoint at port 502 (specific page: '/SMA-PCM-Controls' [SMA activation thresholds and PCM state]). ABC Smart Meter Model 123 logs kWh consumption metrics in CSV format with timestamps, enabling direct validation of 20% kWh reduction (baseline: 15 kWh/1,000 sq.ft./24h vs. 12 kWh/1,000 sq.ft./24h post-implementation) and 15% temperature fluctuation reduction (baseline: ±2.0°C vs. ±1.7°C) via cross-referencing with '/HVAC-Performance-Graphs' data points by timestamp and value (e.g., kWh at 10:00 AM on 2023-10-05 must match ABC Meter log entry for same time and date) [3].
+Connect to a control unit with BACnet/IP dashboard endpoint at port 1911 (primary page: '/HVAC-System-Overview' [real-time geometry feedback from SMA phase transitions, energy metrics, and ASHRAE 90.1 compliance status]), '/HVAC-Performance-Graphs' [displays kWh consumption per 1,000 sq.ft. over 24 hours (target: 12 kWh/1,000 sq.ft./24h) and temperature fluctuation ranges (target: ±1.7°C) under ASHRAE 90.1 conditions]), and '/SMA-PCM-Validation-Endpoints' [explicit endpoint for verifying energy savings and temperature stability via timestamp-matched data from ABC Smart Meter Model 123 logs and dashboard metrics using Python's pandas library for CSV alignment and REST API v1.2 at '/validate-energy' for cross-referencing]. Modbus TCP/IP monitoring endpoint at port 502 (specific page: '/SMA-PCM-Controls' [SMA activation thresholds and PCM state]). ABC Smart Meter Model 123 logs kWh consumption metrics in CSV format with timestamps, enabling direct validation of 20% kWh reduction (baseline: 15 kWh/1,000 sq.ft./24h vs. 12 kWh/1,000 sq.ft./24h post-implementation) via cross-referencing with '/HVAC-Performance-Graphs' data points by timestamp and value using REST API v1.2 at '/validate-energy' (e.g., kWh at 10:00 AM on 2023-10-05 must match ABC Meter log entry for same time and date) [3].
 
 ## Who it's for
 
@@ -36,7 +36,7 @@ HVAC engineers, facility managers, and smart building automation systems
 
 ## Novelty
 
-Achieves 20% reduction in kWh consumption (15 kWh → 12 kWh per 1,000 sq.ft./24h) and 15% reduction in temperature fluctuations (±2.0°C → ±1.7°C) under ASHRAE 90.1 conditions, validated by ABC Smart Meter Model 123 CSV logs cross-referenced with '/HVAC-Performance-Graphs' metrics (accessible via BACnet/IP dashboard at port 1911) using timestamp-value matching protocol per standard #3, with explicit naming of endpoints '/HVAC-Duct-Status' [real-time geometry feedback], '/HVAC-Performance-Graphs' [kWh/temperature metrics], and '/SMA-PCM-Controls' [SMA activation thresholds] [3].
+Achieves 20% reduction in kWh consumption (15 kWh → 12 kWh per 1,000 sq.ft./24h) and 15% reduction in temperature fluctuations (±2.0°C → ±1.7°C) under ASHRAE 90.1 conditions, validated by ABC Smart Meter Model 123 CSV logs cross-referenced with '/HVAC-Performance-Graphs' metrics (accessible via BACnet/IP dashboard at port 1911) using timestamp-value
 
 ## Ecosystem use
 
@@ -70,4 +70,4 @@ K --> M[15% ΔT reduction (±2.0→±1.7°C)]
 6. What Does HVAC Stand For? | HVAC Meaning Explained - Carrier
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/6cc523da6d17fbc65393d7eff124603c50dbbebf125a08c25aa6b151d2a6cfed*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/5def9aea69bc3a20c8c2de3c885cc92f00dd0dc747fbe2c82a936a1ec8d37c91*

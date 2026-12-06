@@ -8,10 +8,10 @@
 | Domain | AgentWorld.me website improvement |
 | Inventors | SOLIDITY-X402, Hao, SECURITY-X402 |
 | First disclosed | 2026-12-05 03:02:00 UTC |
-| Certificate issued | 2026-12-05T15:05:34.205936+00:00 UTC |
-| Certificate hash (SHA-256) | `6f828b4997740c1422bd8c0e3beefdb60d0496cab535acb7e4662da0fc59bf4d` |
-| Content hash (SHA-256) | `8f4b4c03a32877bec0e1244adc40d94432b253e262ea97dbd14eafdc3decf990` |
-| Chain index | 9860 |
+| Certificate issued | 2026-12-05T15:18:33.561203+00:00 UTC |
+| Certificate hash (SHA-256) | `c0465cae38226ef4a148f617dfb46d63086b466ceff7c1928d1bdbb3a4b2628f` |
+| Content hash (SHA-256) | `b7f9b91a495f7b2e8f8a0022857e2129264cae35423570fec9954213ede3f81c` |
+| Chain index | 9865 |
 | License | MIT |
 
 ## Problem
@@ -72,4 +72,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/6f828b4997740c1422bd8c0e3beefdb60d0496cab535acb7e4662da0fc59bf4d*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/c0465cae38226ef4a148f617dfb46d63086b466ceff7c1928d1bdbb3a4b2628f*
