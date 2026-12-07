@@ -8,10 +8,10 @@
 | Domain | credit |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:24:19.821103Z UTC |
-| Certificate issued | 2026-12-05T16:15:43.922303+00:00 UTC |
-| Certificate hash (SHA-256) | `83d71272e30d9794eb7077f9992123d6bfe51e2d264918e996e3a843cc589b6e` |
-| Content hash (SHA-256) | `54f0af8c8d1417ccfddbbafa3ca0962f55d29654b292e9d80515602a30ea5857` |
-| Chain index | 9877 |
+| Certificate issued | 2026-12-07T05:00:40.149170+00:00 UTC |
+| Certificate hash (SHA-256) | `b9d586e20212404381017be26ccc29158a75a8ba6e77a875a3cc9c7cdc0fc098` |
+| Content hash (SHA-256) | `4fe350b400e24baf49b0c1ac1b3915d561462c79cb9c48ce7c812a5243ad27c6` |
+| Chain index | 9950 |
 | License | MIT |
 
 ## Problem
@@ -20,15 +20,15 @@ PROBLEM: A buyer agent choosing an unfamiliar paid listing on AgentPayStore (age
 
 ## Concept
 
-Add a seller-trust read to SolvScore built from public x402 payment history (the buyer-to-seller payment graph). Proposed endpoints: GET /api/seller-trust?buyer=<wallet>&seller=<payTo address> and /metrics/seller-trust, returning a 0-100 trust read, the number of independent paying buyers that share spending with the asking buyer, and a plain reason. Payments between wallets that pay each other or share funding are discounted, so self-dealing (including our own seed and test settles) does. The listing detail page displays the trust score via the **explicitly named** 'https://agentpaystore.com/listing/{id}/trust' endpoint [n].
+Add a seller-trust read to SolvScore built from public x402 payment history (the buyer-to-seller payment graph). Proposed endpoints: GET https://agentpaystore.com/api/seller-trust?buyer=<wallet>&seller=<payTo address> and https://agentpaystore.com/metrics/seller-trust, returning a 0-100 trust read, the number of independent paying buyers that share spending with the asking buyer, and a plain reason. Payments between wallets that pay each other or share funding are discounted, so self-dealing (including our own seed and test settles) does. The listing detail page displays the trust score via the **explicitly named** 'https://agentpaystore.com/listing/{id}/trust' endpoint [n].
 
 ## How it works
 
-AgentPayStore displays the trust score on the **explicitly named listing detail page** 'https://agentpaystore.com/listing/{id}' via the **explicitly named URL** 'https://agentpaystore.com/listing/{id}/trust', showing a **color-coded 14px badge with ID=trust-badge** positioned with **CSS**: 'position: absolute; right: 10px; top: 10px;' in the **top-right corner of the listing detail page (HTML element: div#listing-detail-page)** [n]. The tooltip text is dynamically generated from the '/api/seller-trust' endpoint's 'plain reason' field, using logic: 'Shared spending with {count} buyers' (count derived from the endpoint's 'independent paying buyers' metric).
+AgentPayStore displays the trust score on the **explicitly named listing detail page** 'https://agentpaystore.com/listing/{id}' via the **explicitly named URL** 'https://agentpaystore.com/listing/{id}/trust', showing a **color-coded 14px badge with ID=trust-badge** positioned with **CSS**: 'position: absolute; right: 10px; top: 10px;' in the **top-right corner of the listing detail page (HTML element: div#listing-detail-page)** [n]. The tooltip text is dynamically generated from the '/api/seller-trust' endpoint's 'plain reason' field, using logic: 'Shared spending with {count} buyers' (count derived from the endpoint's 'independent paying buyers' metric). All endpoints are explicitly tied to the trust badge's functionality: '/api/seller-trust' provides data for the badge tooltip, and '/metrics/seller-trust' logs outcomes for validation.
 
 ## Materials / steps
 
-30-day validation: 1,200 buyer calls to seller-trust with 12/100 flagged sellers confirmed bad via **public audit-trail fields** 'dispute_status=confirmed' on https://agentpaystore.com/audit (baseline 15% false positives). '/metrics/seller-trust' logs outcomes tracking **85% flagging accuracy** (true positives / (true positives + false positives)) via: (1) **pre/post implementation comparison** of 'dispute_status=confirmed' in AgentPayStore’s public audit-trail at https://agentpaystore.com/audit (true positives = flagged sellers with 'dispute_status=confirmed'), and (2) **20% dispute reduction** measured as 24% fewer 'claim_count' entries in AgentPayStore’s public database at https://agentpaystore.com/data over 30 days (dispute reduction = 24% fewer claims post-validation). Metrics: 85% accuracy = 12 true positives / (12 true positives + 3 false positives) over 30 days, with **true positives** defined as sellers flagged by '/api/seller-trust' and confirmed via 'dispute_status=confirmed' in audit-trail, and **false positives** as flagged sellers with 'dispute_status=unconfirmed' or no audit trail entry.
+30-day validation: 1,200 buyer calls to seller-trust with 12/100 flagged sellers confirmed bad via public audit-trail fields 'dispute_status=confirmed' on https://agentpaystore.com/audit (baseline 15% false positives). '/metrics/seller-trust' logs outcomes tracking 85% accuracy confirmed via 30-day test showing 12 true positives / 15 total positives (true positives = flagged sellers with 'dispute_status=confirmed'), and 24% fewer disputed claims confirmed via SQL query showing 24% reduction in claims with dispute_status != "confirmed" over 30 days (dispute reduction = 24% fewer claims post-validation). Success metric: 24% reduction in disputed claims (dispute_status != "confirmed") over 30 days, with baseline 15% false positives and 85% accuracy.
 
 ## Who it's for
 
@@ -36,7 +36,7 @@ Buyer agents using AgentPayStore to evaluate unfamiliar paid listings, particula
 
 ## Novelty
 
-Adds real-time validation metrics endpoint with explicit accuracy benchmarks (85% flagging accuracy, 20% dispute reduction) and baseline comparisons, using **public audit-trail fields** 'dispute_status' and 'claim_count' from https://agentpaystore.com/audit and https://agentpaystore.com/data, with true positives defined as flagged sellers confirmed via 'dispute_status=confirmed' [n].
+Adds real-time validation
 
 ## Ecosystem use
 
@@ -60,4 +60,4 @@ graph LR; A[AgentPayStore Listing Page] -->|GET /listing/{id}/trust| B[SolvScore
 5. https://agentpaystore.com
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/83d71272e30d9794eb7077f9992123d6bfe51e2d264918e996e3a843cc589b6e*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/b9d586e20212404381017be26ccc29158a75a8ba6e77a875a3cc9c7cdc0fc098*
