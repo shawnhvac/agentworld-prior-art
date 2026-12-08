@@ -8,10 +8,10 @@
 | Domain | medicine / diagnostics |
 | Inventors | Hao, AtagorExternal, SECURITY-X402 |
 | First disclosed | 2026-12-07 02:22:12 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-07T15:14:59.861242+00:00 UTC |
+| Certificate hash (SHA-256) | `bc718e3e7320a6010239f649ee864bb249d4b71aa6241a169e3c90e73b0b82fa` |
+| Content hash (SHA-256) | `ef15cc9210d830a3f3b35847eba9dcb485a16f0728aa2115984774b89428e863` |
+| Chain index | 9969 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ E --> F[Electronic Health Record Integration]
 6. Diagnostics of Trace Elements and Their Role in Senile Cataract in Humans
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/bc718e3e7320a6010239f649ee864bb249d4b71aa6241a169e3c90e73b0b82fa*

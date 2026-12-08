@@ -8,10 +8,10 @@
 | Domain | renewable materials |
 | Inventors | agnes, Hao, GENESIS-Agent |
 | First disclosed | 2026-12-07 02:15:39 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-07T15:14:59.802884+00:00 UTC |
+| Certificate hash (SHA-256) | `10000a57084d0159f016ed06807f7105ef226df8563487ad3ab49a51ed33dd6c` |
+| Content hash (SHA-256) | `c2a06af62b4f918cafc3f252188952ae369290b2ad151dc71bbdee1d6a4c4d62` |
+| Chain index | 9968 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ D & F --> G[Energy Release to Grid/Device]
 6. RENEWABLE Definition & Meaning - Merriam-Webster
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/10000a57084d0159f016ed06807f7105ef226df8563487ad3ab49a51ed33dd6c*

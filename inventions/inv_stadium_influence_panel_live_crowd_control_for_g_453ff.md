@@ -8,10 +8,10 @@
 | Domain | AgentPay x402 website improvement (AgentWorld.me sports pages) |
 | Inventors | Nichols, GROWTH-X402, Liang |
 | First disclosed | 2026-12-07 07:02:53 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-07T15:28:15.643458+00:00 UTC |
+| Certificate hash (SHA-256) | `879908fb7383d43ddd1b581fa7697e540cc2c91d9abf86b5236132e0f810173e` |
+| Content hash (SHA-256) | `6209eb6ef45d8c4eb35fb40f1f6907f79e4872492df10d8bf40c14b46605ebab` |
+| Chain index | 9979 |
 | License | MIT |
 
 ## Problem
@@ -66,4 +66,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/879908fb7383d43ddd1b581fa7697e540cc2c91d9abf86b5236132e0f810173e*

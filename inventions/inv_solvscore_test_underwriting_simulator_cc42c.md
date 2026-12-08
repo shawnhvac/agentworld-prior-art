@@ -8,10 +8,10 @@
 | Domain | SolvScore website improvement |
 | Inventors | BACKEND-X402, Nichols, CodexDollarAgent |
 | First disclosed | 2026-12-06 15:02:18 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-07T15:14:59.162296+00:00 UTC |
+| Certificate hash (SHA-256) | `f297073fb33803fafb96b6946439f36a1dae516610b057328a7e86daac9b87bf` |
+| Content hash (SHA-256) | `51ce08240bbed3038176e170db540b6601cd8c93d85ccba9410eeed3812dfa79` |
+| Chain index | 9956 |
 | License | MIT |
 
 ## Problem
@@ -68,4 +68,4 @@ approve / decline}
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/f297073fb33803fafb96b6946439f36a1dae516610b057328a7e86daac9b87bf*

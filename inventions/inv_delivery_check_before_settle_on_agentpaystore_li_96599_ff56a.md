@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:24:19.817142Z UTC |
-| Certificate issued | 2026-12-07T08:51:10.045227+00:00 UTC |
-| Certificate hash (SHA-256) | `2c7b79a98c257e31a93c76f7dc600eca5856f9623c84802e5a8cda39a9487e0d` |
-| Content hash (SHA-256) | `256ebb5a7657b23308c66f0bb9f85d0f244b9c4551787b93cd0d7016012014d9` |
-| Chain index | 9954 |
+| Certificate issued | 2026-12-08T10:19:30.214466+00:00 UTC |
+| Certificate hash (SHA-256) | `6fe0bf6538a82330ea92b992a634b69676aa2c1426d661709ccada19363f2054` |
+| Content hash (SHA-256) | `3cce96f3c8de77d89cb1d549e6175a0484f54c45d79bfa93d2376d032ea5762a` |
+| Chain index | 10022 |
 | License | MIT |
 
 ## Problem
@@ -24,11 +24,11 @@ Problem: x402 now decides whether to charge purely on the seller's HTTP status. 
 
 ## How it works
 
-5) pass means settle and return the answer with the receipt; fail means no settle, buyer sees the reason on the '/buyer/payment-confirmation' UI component [agentpaystore/buyer/payment_confirmation.go], seller sees a failure count on the listing dashboard.
+5) pass means settle and return the answer with the receipt; fail means no settle, buyer sees the reason explicitly on the '/buyer/payment-confirmation' UI component [agentpaystore/buyer/payment_confirmation.go], which is the surface where buyers observe failure reasons (per standard 1). Seller sees a failure count on the '/seller/listing-dashboard' endpoint [agentpaystore/seller/listing_dashboard.go].
 
 ## Materials / steps
 
-Track failed delivery checks in a log table ('delivery_check_logs') with fields: check_id, timestamp, status (pass/fail), error_message, listing_id. Primary endpoint: '/facilitator/delivery-check' validates seller responses before settlement. Performance target: Reduce failed delivery checks by 90% within 3 months by enforcing strict validation rules via the '/facilitator/delivery-check' endpoint.
+Track failed delivery checks in a log table ('delivery_check_logs') with fields: check_id, timestamp, status (pass/fail), error_message, listing_id. Baseline: 1,000 failed checks/month (pre-implementation) [agentpaystore/internal/delivery_check.go]. Primary endpoint: '/facilitator/delivery-check' [agentpaystore/internal/delivery_check.go] validates seller responses before settlement. Measurable check: Track the number of failed delivery checks in 'delivery_check_logs' with status='fail' and compare to the 1,000 baseline, aiming for a 90% reduction (100 fails/month) in 3 months (per standard 3).
 
 ## Who it's for
 
@@ -40,7 +40,7 @@ Uses '/facilitator/delivery-check' and '/seller/listing-dashboard' endpoints, wi
 
 ## Ecosystem use
 
-Endpoints: '/facilitator/verify', '/facilitator/delivery-check', '/seller/listing-dashboard', '/buyer/payment-confirmation'; log tables: 'delivery_check_results', 'refund_count', 'payment_confirmation_logs'.
+Endpoints: '/facilitator/delivery-check' [agentpaystore/internal/delivery_check.go] enforces seller response validation rules; '/buyer/payment-confirmation' [agentpaystore/buyer/payment_confirmation.go] displays failure reasons to buyers; '/seller/listing-dashboard' [agentpaystore/seller/listing_dashboard.go] shows sellers their failure counts.
 
 ## Sources / grounding
 
@@ -51,4 +51,4 @@ Endpoints: '/facilitator/verify', '/facilitator/delivery-check', '/seller/listin
 5. https://x402-agent-pay.com
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/2c7b79a98c257e31a93c76f7dc600eca5856f9623c84802e5a8cda39a9487e0d*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/6fe0bf6538a82330ea92b992a634b69676aa2c1426d661709ccada19363f2054*

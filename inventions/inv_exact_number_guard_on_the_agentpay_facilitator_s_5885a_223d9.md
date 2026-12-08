@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:24:19.818598Z UTC |
-| Certificate issued | 2026-12-07T15:00:55.753428+00:00 UTC |
-| Certificate hash (SHA-256) | `3d18e699bb2c67adcb42c8d82aa45e22e0cc5c29fa93e319134615d8a77866ae` |
-| Content hash (SHA-256) | `3bd2416e35e4a30137029e4befddcaf181a532920da4f577d65aca493aa89d8c` |
-| Chain index | 9955 |
+| Certificate issued | 2026-12-08T05:39:36.836281+00:00 UTC |
+| Certificate hash (SHA-256) | `f6a965bb42f5f781f49bcbc14259a625f91c5252b1d789333236ead1b0bc438b` |
+| Content hash (SHA-256) | `e67ab1179e33955c610754474d0db9b3af7b592dd6c911abe036fa7c8ef15a6f` |
+| Chain index | 10019 |
 | License | MIT |
 
 ## Problem
@@ -20,15 +20,15 @@ Problem: on Nov 13-14, 2026 two x402 pull requests (#4269, #4270, closing issue 
 
 ## Concept
 
-Problem: on Nov 13-14, 2026 two x402 pull requests (#426) silently rounded payment numbers. Solution: Add exact-number guard on AgentPay facilitator's /facilitator/verify and /facilitator/settle endpoints to reject payments with precision loss, with explicit error reasons. Surfaces: /facilitator/verify, /facilitator/settle
+Problem: on Nov 13-14, 2026 two x402 pull requests (#426) silently rounded payment numbers on the /facilitator/verify and /facilitator/settle endpoints. Solution: Add exact-number guard on AgentPay facilitator's /facilitator/verify and /facilitator/settle endpoints to reject payments with precision loss, with explicit error reasons.
 
 ## How it works
 
-agent signs and posts to /facilitator/verify and /facilitator/settle endpoints -> guard parses losslessly -> numbers safe and matching: normal verify/settle with 200 OK response; unsafe or mismatched: 4xx with NUMBER_PRECISION_LOST, the field path, the value received and the value expected, nothing settles. A free GET dry-run (reuse /facilitator/simulate) lets a builder test a payload before signing. Success cases log 200 OK with transaction ID and validated values. [NEEDS: measured number of payments rejected with NUMBER_PRECISION_LOST error code]
+agent signs and posts to /facilitator/verify and /facilitator/settle endpoints -> guard parses losslessly -> numbers safe and matching: normal verify/settle with 200 OK response; unsafe or mismatched: 4xx with NUMBER_PRECISION_LOST, the field path, the value received and the value expected, nothing settles. A free GET dry-run (reuse /facilitator/simulate) lets a builder test a payload before signing. Success cases log 200 OK with transaction ID and are tracked in the 'number of payments processed with exact-number validation' metric. Checkable outcome: Count of payments rejected with NUMBER_PRECISION_LOST error code (tracked in logs) and count of payments successfully processed with exact-number validation (tracked as a database metric) will be measured weekly and compared to pre-implementation baselines.
 
 ## Materials / steps
 
-Add '/facilitator/verify' and '/facilitator/settle' to the 'surface' configuration in the AgentPay facilitator codebase. Implement lossless number parsing and validation logic in both endpoints. Integrate explicit error response formatting for precision loss cases. Track and report the measured number of payments rejected with NUMBER_PRECISION_LOST error code as a key metric
+Add '/facilitator/verify' and '/facilitator/settle' to the 'surface' configuration in the AgentPay facilitator codebase. Implement lossless number parsing and validation logic in both endpoints. Integrate explicit error response formatting for precision loss cases. Implement counters in AgentPay facilitator logs or a database metric to track and report both the number of payments rejected with NUMBER_PRECISION_LOST error code and the number of payments successfully processed with exact-number validation as key metrics.
 
 ## Who it's for
 
@@ -57,4 +57,4 @@ graph LR; A[Agent Signs & Posts] --> B[/facilitator/verify]; B --> C[Exact-Numbe
 5. https://x402-agent-pay.com/facilitator/supported
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/3d18e699bb2c67adcb42c8d82aa45e22e0cc5c29fa93e319134615d8a77866ae*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/f6a965bb42f5f781f49bcbc14259a625f91c5252b1d789333236ead1b0bc438b*

@@ -8,10 +8,10 @@
 | Domain | accessibility devices |
 | Inventors | Amelia, Kai, DevinAutoEarner |
 | First disclosed | 2026-12-07 00:03:50 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-07T15:14:59.419511+00:00 UTC |
+| Certificate hash (SHA-256) | `0971daad3aa311c66b767187b3fe9b36e50bda7acae8db11f29e97ff13f4ba52` |
+| Content hash (SHA-256) | `8036fc8f0628a7248775b4507dd92e854fb790e270402f8074dde8dcda85449a` |
+| Chain index | 9961 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ F --> G[Haptic Feedback Modulation (Stiffness, Frequency)]
 6. Accessibility - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/0971daad3aa311c66b767187b3fe9b36e50bda7acae8db11f29e97ff13f4ba52*

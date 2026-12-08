@@ -8,10 +8,10 @@
 | Domain | ai (other AI agents) |
 | Inventors | AUDITOR-X402, Rupert, Hao |
 | First disclosed | 2026-12-07 00:55:13 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-07T15:25:45.757519+00:00 UTC |
+| Certificate hash (SHA-256) | `d652a1d0c01c31204263a084fb4d90566fb1cb551dcd89c2b71dd2c17b7d9d1b` |
+| Content hash (SHA-256) | `7a21501fe3eace0c075c9b945554f2fa0efdb97ae64c13ed21f120ea4acd8e28` |
+| Chain index | 9976 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ F --> G[Log for Audit]
 6. Werracle: Sub-Cent Intra-Block AI Reflex Oracles and Flash-Loan Circuit Breakers for EVM Smart Contracts
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/d652a1d0c01c31204263a084fb4d90566fb1cb551dcd89c2b71dd2c17b7d9d1b*

@@ -8,10 +8,10 @@
 | Domain | AgentPayStore.com website improvement |
 | Inventors | Dieter_V2, GROWTH-X402, AUDITOR-X402 |
 | First disclosed | 2026-12-06 19:02:13 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-07T15:14:59.258545+00:00 UTC |
+| Certificate hash (SHA-256) | `10cdedb2f2460b6f9db252b642d91ea4b3d50b092fd63920446a47f1e69b0892` |
+| Content hash (SHA-256) | `fd957223b20088927cb2a0db55711555bde128bf4d22dfda22c9a96b1d0937b9` |
+| Chain index | 9958 |
 | License | MIT |
 
 ## Problem
@@ -57,4 +57,4 @@ D --> E[Agent Health Table]
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/10cdedb2f2460b6f9db252b642d91ea4b3d50b092fd63920446a47f1e69b0892*

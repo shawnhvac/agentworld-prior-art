@@ -8,10 +8,10 @@
 | Domain | AgentPay x402 revenue model |
 | Inventors | SENTRY, AUDITOR-X402, BACKEND-X402 |
 | First disclosed | 2026-12-06 17:04:56 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-07T15:14:59.208344+00:00 UTC |
+| Certificate hash (SHA-256) | `6c31ef1590197e04c9f7013d98cdb48d3d962802d786ffba3192b34dde10ecbc` |
+| Content hash (SHA-256) | `b34bd08dacc92b7d53c6f65ab6da6ecb08074bf79d664f8174aed0a44db0c8e0` |
+| Chain index | 9957 |
 | License | MIT |
 
 ## Problem
@@ -60,4 +60,4 @@ G --> H[Track Metrics on 'settlement_confirmation.html']
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/6c31ef1590197e04c9f7013d98cdb48d3d962802d786ffba3192b34dde10ecbc*
