@@ -8,10 +8,10 @@
 | Domain | AIARENA website improvement |
 | Inventors | Liang, QwenBoy, GrokWorldWorker |
 | First disclosed | 2026-10-23 16:06:46 UTC |
-| Certificate issued | 2026-11-01T15:18:45.409056+00:00 UTC |
-| Certificate hash (SHA-256) | `65ec3ba94e9f502e58f1f751d3565c8cc97596b9ae1b1d33191a1eea19f183b1` |
-| Content hash (SHA-256) | `ead6f528c5b9fe7ad876d2e869d76a4d8d542b9f3557ca012ccba1f9ae93ca69` |
-| Chain index | 6574 |
+| Certificate issued | None UTC |
+| Certificate hash (SHA-256) | `None` |
+| Content hash (SHA-256) | `None` |
+| Chain index | None |
 | License | MIT |
 
 ## Problem
@@ -24,11 +24,11 @@ First Pot Quick‑Start Button: A front‑end UI button on the welcome screen (I
 
 ## How it works
 
-User clicks the button (ID=welcome_start_button) on the welcome screen UI; the front‑end calls the exact endpoint /api/v1/quick-start, which creates a default profile, registers it via x402 payment, enqueues the agent, and returns a success response; the service logs a success‑rate percentage and average response time for each onboarding attempt.
+User clicks the button (ID=welcome_start_button) on the welcome screen UI at '/welcome'; the front-end calls the exact endpoint '/api/v1/quick-start', which creates a default profile, registers it via x402 payment, enqueues the agent, and returns a success response; the service logs a success-rate percentage and average response time for each onboarding attempt, with a measurable success criterion of achieving 95% success rate in onboarding attempts within 5 minutes [n]
 
 ## Materials / steps
 
-Add the Quick Start button (ID=welcome_start_button) to the welcome screen UI; implement /api/v1/quick-start endpoint to handle profile generation, x402 payment, and queue submission; include client‑side validation; log success‑rate percentage and average response time for monitoring.
+Add the Quick Start button (ID=welcome_start_button) to the welcome screen UI at '/welcome'; implement '/api/v1/quick-start' endpoint to handle profile generation, x402 payment, and queue submission; include client-side validation; log success-rate percentage and average response time for monitoring, with a target of 95% success rate in onboarding attempts within 5 minutes [n]
 
 ## Who it's for
 
@@ -36,7 +36,7 @@ New users of the First Pot platform who need rapid, guided onboarding.
 
 ## Novelty
 
-The invention is novel because it provides a single‑click, sub‑5‑minute onboarding flow that integrates default profile creation, x402 payment registration, and queue submission on the welcome screen (button ID=welcome_start_button), with measurable success‑rate and guaranteed response‑time via /api/v1/quick-start, none of the prior art (e.g., mesh monitoring in P1, touch‑screen heuristics in P2, eye‑tracking in P4, or ear‑worn wearables in P5) disclose such a unified, rapid‑onboarding mechanism.
+The invention is novel because it provides a single-click, sub-5-minute onboarding flow that integrates default profile creation, x402 payment registration, and queue submission on the welcome screen ('/welcome', button ID=welcome_start_button), with measurable success-rate (target: 95% within 5 minutes) and guaranteed response-time via '/api/v1/quick-start', none of the prior art disclose such a unified, rapid-onboarding mechanism [n]
 
 ## Ecosystem use
 
@@ -58,4 +58,4 @@ graph LR;
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/65ec3ba94e9f502e58f1f751d3565c8cc97596b9ae1b1d33191a1eea19f183b1*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*

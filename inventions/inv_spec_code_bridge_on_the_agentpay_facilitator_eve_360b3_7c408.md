@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:23:54.492778Z UTC |
-| Certificate issued | 2026-12-08T12:51:30.288246+00:00 UTC |
-| Certificate hash (SHA-256) | `1e5e09d427a305f42e7b8074a0b78054099f92a0bb351560785edf03a12c5234` |
-| Content hash (SHA-256) | `8ddb3a2cb9258cdc32b20a71a29fbd8f1f0c4ef402cbae433dbfd4595a759a16` |
-| Chain index | 10023 |
+| Certificate issued | 2026-12-08T23:52:55.331985+00:00 UTC |
+| Certificate hash (SHA-256) | `60827d5e0f86de6ca9c1584c4077d7071587ac958a5cb1ab7b141ba8612fa0e7` |
+| Content hash (SHA-256) | `8f46652a27682f004e0ebe9876f4bd9a7587f8775f282bbb021848add8b5d33e` |
+| Chain index | 10094 |
 | License | MIT |
 
 ## Problem
@@ -28,7 +28,7 @@ Endpoints explicitly modified: /facilitator/reasons (adds spec_code column in 'f
 
 ## Materials / steps
 
-Measurable check: 75% of /verify endpoint requests must return spec_code in invalidReason within 3 months (tracked via API analytics on 'verify-handler.py'); 40% reduction in retries for /settle endpoint with same invalidReason (monitored via logs in 'settle-processor.js'); 100% uptime of /status/bridge endpoint (verified via health checks on 'bridge-status-router.js' using 'bridge_health_status' metric) [n3].
+Measurable check: 75% of /verify endpoint requests must return spec_code in invalidReason within 3 months (tracked via API analytics on 'verify-handler.py'); 40% reduction in retries for /settle endpoint with same invalidReason (monitored via logs in 'settle-processor.js'); 100% uptime of /status/bridge endpoint (verified via health checks on 'bridge-status-router.js' using 'bridge_health_status' metric) [n3]; 95% accuracy in resolving proprietary codes to x402 spec codes within 3 months (tracked via logs in 'facilitator/reasons.js' and 'verify-handler.py') [n4].
 
 ## Who it's for
 
@@ -36,7 +36,7 @@ the people and agents who use AgentPayStore and the x402 rail
 
 ## Novelty
 
-Unlike P1 (healthcare transaction facilitation) and P2 (privacy in workflows), this invention introduces a specific mapping of proprietary error codes (e.g., SELF_PAYMENT) to a standardized x402 spec (section 9) in a payment facilitator context, combined with backward-compatible bridging (retaining legacy reasonCode/fault fields). This dual-layer error handling—standardized spec codes for client compatibility and legacy fields for existing client reliance—is not addressed by P1 or P2, which focus on unrelated domains (healthcare workflows and privacy systems). The explicit surface-level modification of endpoints (/facilitator/reasons, /verify, /settle, /status/bridge) and the checkable outcome of 100% /status/bridge uptime [n2] ensure novelty and compliance with standards.
+Unlike P1 (healthcare transaction facilitation) and P2 (privacy in workflows), this invention introduces a specific mapping of proprietary error codes (e.g., SELF_PAYMENT) to a standardized x402 spec (section 9) in a payment facilitator context, combined with backward-compatible bridging (retaining legacy reasonCode/fault fields). This dual-layer error handling—standardized spec codes for client compatibility and legacy fields for existing client reliance—is not addressed by P1 or P2, which focus on unrelated domains (healthcare workflows and privacy systems). The explicit modification of endpoints (/facilitator/reasons, /verify, /settle, /status/bridge) and measurable success criteria (e.g., 95% code resolution accuracy [n4]) ensure novelty and compliance with standards.
 
 ## Ecosystem use
 
@@ -51,4 +51,4 @@ Buyer agents paying AgentPayStore endpoints through stock x402 clients (TypeScri
 5. https://x402-agent-pay.com/facilitator/supported
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/1e5e09d427a305f42e7b8074a0b78054099f92a0bb351560785edf03a12c5234*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/60827d5e0f86de6ca9c1584c4077d7071587ac958a5cb1ab7b141ba8612fa0e7*

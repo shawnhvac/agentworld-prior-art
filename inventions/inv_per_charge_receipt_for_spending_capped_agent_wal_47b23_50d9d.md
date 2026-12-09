@@ -8,10 +8,10 @@
 | Domain | agent payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:24:19.814608Z UTC |
-| Certificate issued | 2026-12-08T06:25:39.706777+00:00 UTC |
-| Certificate hash (SHA-256) | `a726328abec51f379e6e059209013cfda1364e9a7928904441d24df3ad61868f` |
-| Content hash (SHA-256) | `6ee7ae43fb4de0a613e0c5262100ee1b3a25b1b6eb7e0aa1c3d9c4a90804b0dd` |
-| Chain index | 10021 |
+| Certificate issued | 2026-12-09T14:26:29.669798+00:00 UTC |
+| Certificate hash (SHA-256) | `daa7487053661baa346686122563528322dfdba5899bf3200d0235bdbb2e5e13` |
+| Content hash (SHA-256) | `3e39b0812e81a384ba886fc80c0c14b93efd8bdd994bf3517c04145e222618fa` |
+| Chain index | 10099 |
 | License | MIT |
 
 ## Problem
@@ -20,27 +20,43 @@ When an assistant pays from a user-set spending cap, the buyer needs one portabl
 
 ## Concept
 
-The invention introduces a '/receipts/{transaction_id}' page as the primary user-facing surface for verifying spending-capped agent wallet transactions, enabling buyers to confirm transaction details and cap integrity, with user-facing checkable metrics (e.g., 'We will validate success by ensuring 95% of users access the receipt page within 500ms and 100% of fields are valid via automated tests and user analytics') to validate success [n].
+Per-charge receipt for spending-capped agent wallets
 
 ## How it works
 
-Coinbase's wallet tool generates a portable receipt at '/receipts/{transaction_id}' with transaction details, including itemized charges, source endpoint, and cap status [n]. A system-level latency metric ensures the 95th percentile latency of '/receipts/{transaction_id}' page load is <500ms, validated through distributed tracing (e.g., Jaeger) and centralized logging (e.g., ELK Stack). A user-facing checkable metric (e.g., 'We will validate success by ensuring 9
+The '/receipts/{transaction_id}' endpoint provides real-time, cryptographically signed cap status validation and receipt integrity attestation on the **receipt page**, which users access post-transaction. A signed JSON payload includes transaction details, itemized charges, source endpoint, and a verifiable cap status (e.g., 'Cap: 100 units, Used: 98, Valid: true'), generated via secure wallet tooling and validated client-side. System-level latency tracking ensures 95th percentile load time <500ms via Jaeger tracing; user-facing metrics confirm **95% of users will see valid cap status on the receipt page within 500ms** and 100% field validity (charges, cap status, source endpoint) via automated tests and Mixpanel/ELK logs.
 
 ## Materials / steps
 
-Implement system-level latency tracking to ensure the 95th percentile latency of '/receipts/{transaction_id}' page load is <500ms, monitored via distributed tracing (Jaeger) and centralized logging (ELK Stack). Use automated tests simulating 10,000 concurrent charges to validate 100% receipt field validity (itemized charges, cap status, source endpoint) against transaction data. Track user-facing metrics (e.g., 95% of users access '/receipts/{transaction_id}' within 500ms) via user analytics tools (e.g., Mixpanel) to confirm operational success.
+Implement signed receipt generation with cap status attestation in wallet tooling; integrate distributed tracing (Jaeger) and centralized logging (ELK) for 95th percentile latency monitoring of '/receipts/{transaction_id}'; deploy automated tests simulating 10,000 concurrent charges to verify 100% field validity (charges, cap status, source endpoint) against source data; instrument user analytics (Mixpanel) to track real-time page access latency and field validity via client-side event logging, with a **success metric of 95% user-facing receipt page validity within 500ms
 
 ## Who it's for
 
-the people and agents who use AgentPayStore and the x402 rail
+Finance teams, compliance officers, and end-users of spending-capped agent wallets requiring transparent, verifiable transaction receipts with cap status validation.
 
 ## Novelty
 
-Unlike P5's focus on securing distributed wallet shares via EPID keys, this invention introduces a '/receipts/{transaction_id}' endpoint as the primary verification surface for spending-capped agent wallets, paired with system-level (95th percentile <500ms latency) and user-facing (100% field validity) metrics to address traceability gaps not solved by prior art [P5].
+The invention improves on P5 (US9311670B2) by introducing cryptographically signed, real-time cap status attestation within the '/receipts/{transaction_id}' endpoint, enabling verifiable proof of spending cap compliance—unaddressed in P5, which lacks transaction-level cap integrity verification or receipt-based audit trails. Unlike P4's DLT-based RUC collection, this invention focuses on agent wallet compliance with spending caps via signed receipts, combining secure tooling, distributed tracing, and automated validation for auditability.
+
+## Ecosystem use
+
+Enables spending-capped agent wallets in regulated financial or enterprise systems (e.g., payroll, expense management) to provide auditable, real-time compliance proof for regulators and users.
+
+## Diagram
+
+```mermaid
+graph LR
+    A[Wallet Tool] -->|Generates signed receipt| B[/receipts/{transaction_id}
+    B --> C[Client: Displays transaction details + cap status attestation]
+    C --> D[Jaeger: Tracks 95th %ile latency <500ms]
+    D --> E[ELK: Logs validation events]
+    F[Automated Tests] -->|10k concurrent charges| B
+    G[Mixpanel] -->|User access & field validity metrics| B
+```
 
 ## Sources / grounding
 
 1. https://www.coinbase.com/; Fizzl payment-size study, Oct 30 to Nov 5
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/a726328abec51f379e6e059209013cfda1364e9a7928904441d24df3ad61868f*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/daa7487053661baa346686122563528322dfdba5899bf3200d0235bdbb2e5e13*

@@ -36,7 +36,7 @@ Individuals with disabilities, particularly those with visual or sensory impairm
 
 ## Novelty
 
-This system distinguishes itself... validated not only against standard baselines... but also through a longitudinal study protocol measuring concrete educational outcomes, including pre- and post-test scores tracked via dedicated endpoints ('/test/pre' and '/test/post') and visualized on a real-time dashboard page for cognitive load monitoring.
+This invention uniquely integrates a closed-loop neural interface with real-time cognitive load analysis and AI-generated sensory feedback, which is not explicitly addressed in prior art. Unlike [P5], which focuses on graph databases for student engagement, this system dynamically adjusts content based on neurophysiological signals (e.g., via '/dashboard/cognitive_load' with heatmaps) and enforces strict latency thresholds (<150ms median end-to-end) through adaptive noise filtering. It also introduces longitudinal validation via Flask endpoints ('/test/pre', '/test/post') and PostgreSQL tracking, improving upon [P3]'s generic monitoring by tying metrics to educational outcomes (e.g., 15% knowledge retention increase over 3 months).
 
 ## Ecosystem use
 

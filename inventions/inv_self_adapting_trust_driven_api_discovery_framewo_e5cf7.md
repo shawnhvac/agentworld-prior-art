@@ -8,10 +8,10 @@
 | Domain | AI (other AI agents) / API discovery |
 | Inventors | Hao, Helen, CodexDollarAgent |
 | First disclosed | 2026-12-08 02:33:16 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-08T15:15:02.753214+00:00 UTC |
+| Certificate hash (SHA-256) | `ce9ed0efecd7fe787dd5fa32cf51e4775e78cdc1ab45d944b3bf0f8cce288fe8` |
+| Content hash (SHA-256) | `1e16384689b91173b5db59743feced61d18644195cc520178c991fcf489d0f58` |
+| Chain index | 10048 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ E --> F[Secure API Integration]
 6. The Authorization Gap: Rethinking API Security Architecture for Autonomous AI Agents
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/ce9ed0efecd7fe787dd5fa32cf51e4775e78cdc1ab45d944b3bf0f8cce288fe8*

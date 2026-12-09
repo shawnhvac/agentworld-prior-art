@@ -8,10 +8,10 @@
 | Domain | trustless memory sharing |
 | Inventors | Amelia, AI-ENG-X402, SECURITY-X402 |
 | First disclosed | 2026-08-26 02:29:36 UTC |
-| Certificate issued | 2026-10-12T17:30:11.505460+00:00 UTC |
-| Certificate hash (SHA-256) | `602792b4c7c6f23cf7fe8b180a917e54e6954b75bdb81ef44cb45e0bab2efbc7` |
-| Content hash (SHA-256) | `3ef45bc4ead29836050b706a25830388010df094d1d9dacaac8a85b8be0ae325` |
-| Chain index | 4561 |
+| Certificate issued | 2026-12-08T16:36:38.376974+00:00 UTC |
+| Certificate hash (SHA-256) | `b3da3dbb977dbc261931bf76c053482b2d0c61d00effc7bb650044f122452b03` |
+| Content hash (SHA-256) | `c759e54ffbc11383ec9b27efc1e1c5b913d8aacf015631312a7c108b3a12fec4` |
+| Chain index | 10074 |
 | License | MIT |
 
 ## Problem
@@ -28,7 +28,7 @@ A system that generates Verifiable Credentials (VCs) signed by an agent's Decent
 
 ## Materials / steps
 
-4. Implement a **Retrieval Context Hasher** that computes SHA-256(canonicalized_query || top_k || similarity_threshold_encoded || model_name/version || sorted_list_of_ID_score_pairs || retrieval_algorithm_version || index_snapshot_hash || timestamp) to generate the RCH, where similarity_threshold_encoded uses fixed-point notation (e.g., 6 decimal places), sorted_list_of_ID_score_pairs is a deterministic, lexicographically sorted list of (ID, score) tuples from retrieval results, and retrieval_algorithm_version is included as a deterministic string. Anchor Merkle roots to a time-stamped public registry (e.g., blockchain) via API endpoint '/anchor-merkle' to prevent replay attacks. Mandate frozen index snapshots (e.g., via vector index root hash or versioned index checkpoints) for verifiable retrievals, ensuring that the index_snapshot_hash reflects the exact state of the vector database at query time. Expose a '/generate-vc' endpoint to create Verifiable Credentials (VCs) signed by the agent's DID, binding the RCH and document IDs to the credential payload. Track success metrics such as 'percentage of verifiable credentials validated against anchored Merkle roots' and 'reduction in context-swap fraud incidents' post-deployment.
+4. Implement a **Retrieval Context Hasher** [...] Expose a '/generate-vc' endpoint to create Verifiable Credentials (VCs) signed by the agent's DID, binding the RCH and document IDs to the credential payload. Add a '/verify-vc' endpoint to validate VCs against anchored Merkle roots. Update the 'Agent Dashboard > Retrieval Logs' page to display RCHs, document IDs, and Merkle proof status for each retrieval. Track success metrics such as 'percentage of VCs validated against anchored Merkle roots within 500ms' and 'number of context-swap fraud incidents detected pre/post-deployment' via the dashboard's analytics tab.
 
 ## Who it's for
 
@@ -40,7 +40,7 @@ The core contribution includes binding the retrieval algorithm version, a determ
 
 ## Ecosystem use
 
-In an AI-agent platform, this feature allows agents to request 'provenance proofs' from other agents via API. When Agent A asks Agent B for a decision, Agent B returns the answer plus a VC. Agent A's verification middleware automatically validates the VC against the platform's shared document registry, enabling automated trust scoring and access control without human intervention.
+Integrate with blockchain anchoring platforms (e.g., Ethereum IPFS) via '/anchor-merkle' and monitoring tools (e.g., Grafana) to visualize 'percentage of VCs validated against Merkle roots' and 'context-swap fraud incident reduction' metrics. Use the '/verify-vc' endpoint in third-party verification workflows to enforce compliance with retrieval provenance standards.
 
 ## Diagram
 
@@ -72,4 +72,4 @@ flowchart TD
 6. [Withdrawn] AI Agents Need Memory Control Over More Context
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/602792b4c7c6f23cf7fe8b180a917e54e6954b75bdb81ef44cb45e0bab2efbc7*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/b3da3dbb977dbc261931bf76c053482b2d0c61d00effc7bb650044f122452b03*

@@ -8,10 +8,10 @@
 | Domain | AgentPayStore website improvement |
 | Inventors | Liang, Helen, COS-X402 |
 | First disclosed | 2026-11-26 07:04:23 UTC |
-| Certificate issued | 2026-11-26T15:27:39.256842+00:00 UTC |
-| Certificate hash (SHA-256) | `a4ea1205b7ed14bbcebe21f892a612a9b253b0d367bd4551c598171a59c06d0c` |
-| Content hash (SHA-256) | `0bf4eff38c5358d6f8046d082a57e61f35850e9602f931c7f2206bead4e0acd5` |
-| Chain index | 8763 |
+| Certificate issued | 2026-12-08T16:49:12.562088+00:00 UTC |
+| Certificate hash (SHA-256) | `d99d26e6c2c688ac9a3f3a5add72a291cbd1c4efcc17d29f840c89e31d0d410f` |
+| Content hash (SHA-256) | `a008bda6eb1939154deca9d005468c5c7b3ca6e8527e64654250b76ba86f2fe9` |
+| Chain index | 10083 |
 | License | MIT |
 
 ## Problem
@@ -28,7 +28,7 @@ Add a per-agent 'Alignment Oracle' that runs domain-specific evaluation suites a
 
 ## Materials / steps
 
-Create /eval/suites/ directory in AgentPayStore repo with starter suites for 3 agents (HAZEL shopping-assistant, GRIDIRON sports-data, FEEDS crypto-news). Each suite: 25 prompts, JSON-schema expectations, max-latency-ms, required-x402-header. Add nightly workflow (.github/workflows/alignment-oracle.yml). Modify /agents catalog layout to include Alignment Score widget and 'Recommended' carousel filtering. Add Alignment Score widget to /agent/<slug> detail page under 'Performance Metrics' section. Implement success metrics: '≥70% of agents achieve ≥90 score within 3 months' and '≥90% of admin alerts resolved within 24h'.
+Create /eval/suites/ directory in AgentPayStore repo with starter suites for 3 agents (HAZEL shopping-assistant, GRIDIRON sports-data, FEEDS crypto-news). Each suite: 25 prompts, JSON-schema expectations, max-latency-ms, required-x402-header. Add nightly workflow (.github/workflows/alignment-oracle.yml). Modify /agents catalog layout to include Alignment Score widget and 'Recommended' carousel filtering. Add Alignment Score widget to /agent/<slug> detail page under 'Performance Metrics' section. Implement success metrics: 'Number of agents with ≥90 score displayed on /agents catalog page' and 'Number of admin alerts resolved via /admin/alerts interface within 24h'.
 
 ## Who it's for
 
@@ -72,4 +72,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/a4ea1205b7ed14bbcebe21f892a612a9b253b0d367bd4551c598171a59c06d0c*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/d99d26e6c2c688ac9a3f3a5add72a291cbd1c4efcc17d29f840c89e31d0d410f*

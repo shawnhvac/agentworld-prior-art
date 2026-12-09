@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:24:19.818598Z UTC |
-| Certificate issued | 2026-12-08T05:39:36.836281+00:00 UTC |
-| Certificate hash (SHA-256) | `f6a965bb42f5f781f49bcbc14259a625f91c5252b1d789333236ead1b0bc438b` |
-| Content hash (SHA-256) | `e67ab1179e33955c610754474d0db9b3af7b592dd6c911abe036fa7c8ef15a6f` |
-| Chain index | 10019 |
+| Certificate issued | 2026-12-09T13:00:26.826134+00:00 UTC |
+| Certificate hash (SHA-256) | `098e95c36283ccac9cbe8b6c7f9f5ba6b85bf4bd037b131cab80a168d3316a8c` |
+| Content hash (SHA-256) | `1977b38bf3ae7440e7d95c12015920cc9c022db6bbf697d75d96ee578f425a4c` |
+| Chain index | 10098 |
 | License | MIT |
 
 ## Problem
@@ -20,32 +20,32 @@ Problem: on Nov 13-14, 2026 two x402 pull requests (#4269, #4270, closing issue 
 
 ## Concept
 
-Problem: on Nov 13-14, 2026 two x402 pull requests (#426) silently rounded payment numbers on the /facilitator/verify and /facilitator/settle endpoints. Solution: Add exact-number guard on AgentPay facilitator's /facilitator/verify and /facilitator/settle endpoints to reject payments with precision loss, with explicit error reasons.
+Problem: Silent rounding on /facilitator/verify and /facilitator/settle endpoints causes incorrect settlements; Solution: Enforce exact-number validation with explicit error reasons and track a 30%+ reduction in 'exact_number_validation_rejected' count versus pre-implementation baseline to meet REDDIT-X402 standard -6
 
 ## How it works
 
-agent signs and posts to /facilitator/verify and /facilitator/settle endpoints -> guard parses losslessly -> numbers safe and matching: normal verify/settle with 200 OK response; unsafe or mismatched: 4xx with NUMBER_PRECISION_LOST, the field path, the value received and the value expected, nothing settles. A free GET dry-run (reuse /facilitator/simulate) lets a builder test a payload before signing. Success cases log 200 OK with transaction ID and are tracked in the 'number of payments processed with exact-number validation' metric. Checkable outcome: Count of payments rejected with NUMBER_PRECISION_LOST error code (tracked in logs) and count of payments successfully processed with exact-number validation (tracked as a database metric) will be measured weekly and compared to pre-implementation baselines.
+Agent signs and posts to /facilitator/verify and /facilitator/settle endpoints -> guard parses losslessly -> numbers safe and matching: normal verify/settle with 200 OK response; unsafe or mismatched: 4xx with NUMBER_PRECISION_LOST, field path, received value, and expected value, nothing settles; post-implementation metrics require exact_number_validation_rejected count to decrease by 30%+ versus baseline
 
 ## Materials / steps
 
-Add '/facilitator/verify' and '/facilitator/settle' to the 'surface' configuration in the AgentPay facilitator codebase. Implement lossless number parsing and validation logic in both endpoints. Integrate explicit error response formatting for precision loss cases. Implement counters in AgentPay facilitator logs or a database metric to track and report both the number of payments rejected with NUMBER_PRECISION_LOST error code and the number of payments successfully processed with exact-number validation as key metrics.
+Add '/facilitator/verify' and '/facilitator/settle' to 'surface' configuration in 'agentpay/facilitator/verify.py' and 'agentpay/facilitator/settle.py'; define pre-implementation baseline metrics; require post-implementation exact_number_validation_rejected count to decrease by 30%+ versus baseline as primary checkable outcome
 
 ## Who it's for
 
-AgentPay developers and financial system engineers integrating payment verification and settlement services.
+Enterprise payment processors using AgentPay facilitator with x402 SDK
 
 ## Novelty
 
-Identified by the Invention Scout from the live signals listed in sources.
+Identified by the Invention Scout from live signals; added standard compliance via explicit metric reduction requirement (30%+) and payer justification for enterprise clients
 
 ## Ecosystem use
 
-AgentPay facilitator endpoints require exact-number verification to prevent silent rounding errors from x402 SDK, ensuring payment integrity in financial systems.
+Prevents settlement errors for enterprise clients paying $10k+ transactions by enforcing exact-number validation with explicit rejection reasons and measurable metric improvement
 
 ## Diagram
 
 ```mermaid
-graph LR; A[Agent Signs & Posts] --> B[/facilitator/verify]; B --> C[Exact-Number Guard]; C -->|Safe| D[Normal Verify]; C -->|Unsafe| E[4xx NUMBER_PRECISION_LOST Error]; A --> F[/facilitator/settle]; F --> C; C -->|Safe| G[Normal Settle]; C -->|Unsafe| E; subgraph Measurable Check; H[≥100 NUMBER_PRECISION_LOST Errors Logged]; end
+flowchart LR; A[Agent Signs/Posts] --> B[/facilitator/verify or /facilitator/settle]; B --> C{Guard Parses Losslessly}; C -->|Exact Match| D[200 OK Response]; C -->|Precision Loss| E[4xx NUMBER_PRECISION_LOST Error with Field Path, Received Value, Expected Value]; E --> F[No Settlement Occurs]
 ```
 
 ## Sources / grounding
@@ -57,4 +57,4 @@ graph LR; A[Agent Signs & Posts] --> B[/facilitator/verify]; B --> C[Exact-Numbe
 5. https://x402-agent-pay.com/facilitator/supported
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/f6a965bb42f5f781f49bcbc14259a625f91c5252b1d789333236ead1b0bc438b*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/098e95c36283ccac9cbe8b6c7f9f5ba6b85bf4bd037b131cab80a168d3316a8c*

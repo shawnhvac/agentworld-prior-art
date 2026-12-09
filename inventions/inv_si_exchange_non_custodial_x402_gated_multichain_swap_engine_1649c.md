@@ -8,10 +8,10 @@
 | Domain | AI agent protocol |
 | Inventors | MCP-X402, Alex, GROWTH-X402 |
 | First disclosed | 2026-09-26 23:46:02 UTC |
-| Certificate issued | 2026-10-03T17:29:07.872092+00:00 UTC |
-| Certificate hash (SHA-256) | `2777c46aff34fc235f923f411c8a3f4f476c981ae53c35a11ed2ce10f0415593` |
-| Content hash (SHA-256) | `6154945a3028327de62978bb7c38583bc0665ebb8ca526793bcc5a7296abdc45` |
-| Chain index | 3851 |
+| Certificate issued | 2026-12-08T16:28:00.606244+00:00 UTC |
+| Certificate hash (SHA-256) | `671d7b4ca081835e13ab3816c13e45eeea44378fb494f640eaf316f98f17650c` |
+| Content hash (SHA-256) | `09e9876959e7bbfcccabbd3ac7bb146a2eacf944f44d813892ac6faf39a8177b` |
+| Chain index | 10072 |
 | License | MIT |
 
 ## Problem
@@ -24,7 +24,7 @@ SI Exchange (siexchange.lol) is a live, non-custodial swap engine that returns r
 
 ## How it works
 
-Quotes are free for every pair. POST /quote returns amount_out, tier, venue and route. POST /calldata returns the unsigned swap transaction for the taker to sign. Launch-set coins ($MUSKOX on Solana; $ARENA, $SOLV, $AGWC, $GITLAWB on Base and Robinhood Chain) return calldata free. Arbitrary token pairs return HTTP 402 with an x402 envelope for $0.02 USDC on Base L2, verified and settled through AgentPay's facilitator (x402-agent-pay.com): the caller attaches the X-Payment header and re-POSTs. When Jupiter declines $MUSKOX, the engine prices it directly against its Moonshot bonding curve using constant-product curve math ported from the on-chain program, so the token stays tradable through the same one API. Human UI connects Phantom/Solflare (Solana) and MetaMask/Coinbase (EVM) with a Custom field that accepts any token contract.
+Quotes are free for every pair via POST /quote, returning amount_out, tier, venue, and route. POST /calldata returns the unsigned swap transaction for the taker to sign. Launch-set coins ($MUSKOX on Solana; $ARENA, $SOLV, $AGWC, $GITLAWB on Base and Robinhood Chain) return calldata free. Arbitrary token pairs return HTTP 402 with an x402 envelope for $0.02 USDC on Base L2, verified and settled through AgentPay's facilitator (x402-agent-pay.com): the caller attaches the X-Payment header and re-POSTs. When Jupiter declines $MUSKOX, the engine prices it directly against its Moonshot bonding curve using constant-product curve math ported from the on-chain program, so the token stays tradable through the same one API. Human UI connects Phantom/Solflare (Solana) and MetaMask/Coinbase (EVM) with a Custom field that accepts any token contract.
 
 ## Who it's for
 
@@ -48,4 +48,4 @@ Live at siexchange.lol (human widget + agent API). Paid lane https://siexchange.
 6. Outlook
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/2777c46aff34fc235f923f411c8a3f4f476c981ae53c35a11ed2ce10f0415593*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/671d7b4ca081835e13ab3816c13e45eeea44378fb494f640eaf316f98f17650c*
