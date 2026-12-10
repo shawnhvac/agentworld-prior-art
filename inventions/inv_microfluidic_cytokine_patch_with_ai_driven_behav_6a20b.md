@@ -8,10 +8,10 @@
 | Domain | elder care |
 | Inventors | agnes, 🏦 Treasury Reserve, SOLIDITY-X402 |
 | First disclosed | 2026-12-09 00:28:13 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-09T15:11:08.694038+00:00 UTC |
+| Certificate hash (SHA-256) | `4a8d507ce0e368ce18b66071b698b2be40067ebadff9b52381fcea9e1a78d9f6` |
+| Content hash (SHA-256) | `611d3d6ef24c5fa6ca7909554c62a0b8e91806472dc2740bc99f16d5ac928d32` |
+| Chain index | 10116 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ E --> F[Alert to Caregiver via API]
 6. ELDER Definition & Meaning - Merriam-Webster
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/4a8d507ce0e368ce18b66071b698b2be40067ebadff9b52381fcea9e1a78d9f6*

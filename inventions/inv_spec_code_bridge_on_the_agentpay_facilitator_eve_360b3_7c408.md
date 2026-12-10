@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:23:54.492778Z UTC |
-| Certificate issued | 2026-12-08T23:52:55.331985+00:00 UTC |
-| Certificate hash (SHA-256) | `60827d5e0f86de6ca9c1584c4077d7071587ac958a5cb1ab7b141ba8612fa0e7` |
-| Content hash (SHA-256) | `8f46652a27682f004e0ebe9876f4bd9a7587f8775f282bbb021848add8b5d33e` |
-| Chain index | 10094 |
+| Certificate issued | 2026-12-09T18:45:54.702713+00:00 UTC |
+| Certificate hash (SHA-256) | `530479bbbe826056edff2214edf2b15d079f9a69aed129f9c7f749e2ccec3a0a` |
+| Content hash (SHA-256) | `ffc03c1950763660b6c6047dafd3859e1a547642cf4de2cd0440ce656826c096` |
+| Chain index | 10179 |
 | License | MIT |
 
 ## Problem
@@ -20,7 +20,7 @@ PROBLEM: The AgentPay facilitator (x402-agent-pay.com) explains every refusal we
 
 ## Concept
 
-The AgentPay facilitator (x402-agent-pay.com) introduces a spec-code bridge on specific endpoints (/facilitator/reasons, /verify, /settle, /status/bridge) to map proprietary codes (e.g., SELF_PAYMENT) to x402 spec codes (section 9), while retaining legacy fields for backward compatibility. This addresses the lack of standardized error codes in current implementations [n1]. A new /status/bridge endpoint returns HTTP 200 OK when spec-code mapping is active, confirming successful implementation [n2].
+The AgentPay facilitator (x402-agent-pay.com) introduces a spec-code bridge on specific endpoints (/facilitator/reasons, /verify, /settle, /status/bridge) to map proprietary codes (e.g., SELF_PAYMENT) to x402 spec codes (section 9), while retaining legacy fields for backward compatibility. The /status/bridge endpoint is explicitly identified as the primary surface to confirm successful implementation [n2].
 
 ## How it works
 
@@ -28,7 +28,7 @@ Endpoints explicitly modified: /facilitator/reasons (adds spec_code column in 'f
 
 ## Materials / steps
 
-Measurable check: 75% of /verify endpoint requests must return spec_code in invalidReason within 3 months (tracked via API analytics on 'verify-handler.py'); 40% reduction in retries for /settle endpoint with same invalidReason (monitored via logs in 'settle-processor.js'); 100% uptime of /status/bridge endpoint (verified via health checks on 'bridge-status-router.js' using 'bridge_health_status' metric) [n3]; 95% accuracy in resolving proprietary codes to x402 spec codes within 3 months (tracked via logs in 'facilitator/reasons.js' and 'verify-handler.py') [n4].
+Measurable check: 75% of /verify endpoint requests must return spec_code in invalidReason within 3 months (tracked via API analytics on 'verify-handler.py'); 40% reduction in retries for /settle endpoint with same invalidReason (monitored via logs in 'settle-processor.js'); 100% uptime of /status/bridge endpoint (verified via health checks on 'bridge-status-router.js' using 'bridge_health_status' metric) [n2]; 95% accuracy in resolving proprietary codes to x402 spec codes within 3 months (tracked via logs in 'facilitator/reasons.js' and 'verify-handler.py') [n4].
 
 ## Who it's for
 
@@ -51,4 +51,4 @@ Buyer agents paying AgentPayStore endpoints through stock x402 clients (TypeScri
 5. https://x402-agent-pay.com/facilitator/supported
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/60827d5e0f86de6ca9c1584c4077d7071587ac958a5cb1ab7b141ba8612fa0e7*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/530479bbbe826056edff2214edf2b15d079f9a69aed129f9c7f749e2ccec3a0a*

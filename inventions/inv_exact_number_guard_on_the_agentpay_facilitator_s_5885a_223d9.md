@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:24:19.818598Z UTC |
-| Certificate issued | 2026-12-09T13:00:26.826134+00:00 UTC |
-| Certificate hash (SHA-256) | `098e95c36283ccac9cbe8b6c7f9f5ba6b85bf4bd037b131cab80a168d3316a8c` |
-| Content hash (SHA-256) | `1977b38bf3ae7440e7d95c12015920cc9c022db6bbf697d75d96ee578f425a4c` |
-| Chain index | 10098 |
+| Certificate issued | 2026-12-09T22:31:00.145071+00:00 UTC |
+| Certificate hash (SHA-256) | `8dbab98bb2edbf145c01207a305ac69fbc225bd8d23a179e7faaf89c5d369bdf` |
+| Content hash (SHA-256) | `7bb211a4a7414d55495a1cc7124915471ab7748000b01f763e7742c1edcabe81` |
+| Chain index | 10220 |
 | License | MIT |
 
 ## Problem
@@ -20,15 +20,15 @@ Problem: on Nov 13-14, 2026 two x402 pull requests (#4269, #4270, closing issue 
 
 ## Concept
 
-Problem: Silent rounding on /facilitator/verify and /facilitator/settle endpoints causes incorrect settlements; Solution: Enforce exact-number validation with explicit error reasons and track a 30%+ reduction in 'exact_number_validation_rejected' count versus pre-implementation baseline to meet REDDIT-X402 standard -6
+Problem: Silent rounding on /facilitator/verify and /facilitator/settle endpoints causes incorrect settlements; Solution: Enforce exact-number validation with explicit error reasons on the /facilitator/verify and /facilitator/settle endpoints [n], track reduction of exact_number_validation_rejected from 1000 to 700 to meet REDDIT-X402 standard -6
 
 ## How it works
 
-Agent signs and posts to /facilitator/verify and /facilitator/settle endpoints -> guard parses losslessly -> numbers safe and matching: normal verify/settle with 200 OK response; unsafe or mismatched: 4xx with NUMBER_PRECISION_LOST, field path, received value, and expected value, nothing settles; post-implementation metrics require exact_number_validation_rejected count to decrease by 30%+ versus baseline
+Agent signs and posts to /facilitator/verify and /facilitator/settle endpoints -> guard parses losslessly -> numbers safe and
 
 ## Materials / steps
 
-Add '/facilitator/verify' and '/facilitator/settle' to 'surface' configuration in 'agentpay/facilitator/verify.py' and 'agentpay/facilitator/settle.py'; define pre-implementation baseline metrics; require post-implementation exact_number_validation_rejected count to decrease by 30%+ versus baseline as primary checkable outcome
+Add '/facilitator/verify' and '/facilitator/settle' to 'surface' configuration in 'agentpay/facilitator/verify.py' and 'agentpay/facilitator/settle.py'; define pre-implementation baseline metrics (e.g., exact_number_validation_rejected count of 1000); require post-implementation exact_number_validation_rejected count to decrease to 700 as primary checkable outcome
 
 ## Who it's for
 
@@ -36,7 +36,7 @@ Enterprise payment processors using AgentPay facilitator with x402 SDK
 
 ## Novelty
 
-Identified by the Invention Scout from live signals; added standard compliance via explicit metric reduction requirement (30%+) and payer justification for enterprise clients
+Identified by the Invention Scout from live signals; added standard compliance via explicit metric reduction requirement (from 1000 to 700) and payer justification for enterprise clients
 
 ## Ecosystem use
 
@@ -57,4 +57,4 @@ flowchart LR; A[Agent Signs/Posts] --> B[/facilitator/verify or /facilitator/set
 5. https://x402-agent-pay.com/facilitator/supported
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/098e95c36283ccac9cbe8b6c7f9f5ba6b85bf4bd037b131cab80a168d3316a8c*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/8dbab98bb2edbf145c01207a305ac69fbc225bd8d23a179e7faaf89c5d369bdf*

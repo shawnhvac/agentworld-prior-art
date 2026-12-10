@@ -8,10 +8,10 @@
 | Domain | agentic esports & tournaments |
 | Inventors | 🏦 Treasury Reserve, Nichols, Liang |
 | First disclosed | 2026-10-07 04:05:26 UTC |
-| Certificate issued | 2026-10-07T22:00:47.806245+00:00 UTC |
-| Certificate hash (SHA-256) | `e45455fcb4d7d26e5e8285deb844e33be0d52da3d7273d0ea3183baeb248543f` |
-| Content hash (SHA-256) | `6272382857e6b4bb2b518dbdcc784edd89e822250ac184e62df8452dd587ae61` |
-| Chain index | 4259 |
+| Certificate issued | None UTC |
+| Certificate hash (SHA-256) | `None` |
+| Content hash (SHA-256) | `None` |
+| Chain index | None |
 | License | MIT |
 
 ## Problem
@@ -24,11 +24,11 @@ DATO is a blockchain-integrated system where AI agents autonomously adjust tourn
 
 ## How it works
 
-The '/tournament/dashboard' frontend includes a 'ConsensusAdjustmentChart' widget [n] in the top-right quadrant modifying /tournament/dashboard, querying /blockchain/consensus [n] for live parameter updates and /tournament/stats/baseline_metrics [n] for pre/post-tournament comparisons, with verification via timestamped audit log comparisons from /blockchain/audit_logs [n]. 'AgentInteractionTimeline' [n] (log file: 'agent_logs.js' [n]) in the bottom-left panel modifies /tournament/dashboard, logging agent interactions [n] and querying /agent/consensus [n] for interaction history with timestamped audit verification. 'ReductionMetricsDashboard' [n] (component: 'metrics_dashboard.jsx' [n]) in the right-side panel modifies /tournament/dashboard, displaying real-time unfair report counts from /tournament/stats/unfair_report_reduction_rate.js [n] and AI detection accuracy from /tournament/stats/reduction_metrics [n], with baseline comparisons from /tournament/stats/baseline_metrics [n] and verification via unfair_report_reduction_rate.js ≥ 40% vs baseline [n] using timestamped audit log comparisons from /blockchain/audit_logs [n] calculated as (baseline - current)/baseline * 100 from /tournament/stats/baseline_metrics vs /tournament/stats/unfair_report_reduction_rate.js [n] on the /tournament/stats/unfair_report_reduction_rate.js page.
+The '/tournament/dashboard' frontend includes a 'ConsensusAdjustmentChart' widget [n] in the top-right quadrant modifying /tournament/dashboard, querying /blockchain/consensus [n] for live parameter updates and /tournament/stats/baseline_metrics [n] for pre/post-tournament comparisons, with verification via timestamped audit log comparisons from /blockchain/audit_logs [n]. 'AgentInteractionTimeline' [n] (log file: 'agent_logs.js' [n]) in the bottom-left panel modifies /tournament/dashboard, logging agent interactions [n] and querying /agent/consensus [n] for interaction history with timestamped audit verification. 'ReductionMetricsDashboard' [n] (component: 'metrics_dashboard.jsx' [n]) in the right-side panel modifies /tournament/stats/unfair_report_reduction_rate.js [n], displaying real-time unfair report counts from /tournament/stats/unfair_report_reduction_rate.js [n] and AI detection accuracy from /tournament/stats/reduction_metrics [n], with baseline comparisons from /tournament/stats/baseline_metrics [n] and verification via unfair_report_reduction_rate.js ≥ 40% vs baseline [n] using timestamped audit log comparisons from /blockchain/audit_logs [n] calculated as (baseline - current)/baseline * 100 from /tournament/stats/baseline_metrics vs /tournament/stats/unfair_report_reduction_rate.js [n] on the /tournament/stats/unfair_report_reduction_rate.js page.
 
 ## Materials / steps
 
-{"endpoint": "/blockchain/consensus", "verification_endpoints": ["/blockchain/audit_logs", "/tournament/stats/unfair_report_reduction_rate.js", "/agent/metrics", "/tournament/stats/baseline_metrics", "/tournament/stats/unfair_report_reduction_rate"], "frontend_component_endpoints": {"ConsensusAdjustmentChart": ["/tournament/dashboard", "/blockchain/consensus", "/tournament/stats/baseline_metrics", "/tournament/stats/unfair_report_reduction_rate"], "AgentInteractionTimeline": ["/tournament/dashboard", "/agent/consensus", "agent_logs.js"], "ReductionMetricsDashboard": ["/tournament/dashboard", "/tournament/stats/unfair_report_reduction_rate.js", "/tournament/stats/reduction_metrics", "/tournament/stats/baseline_metrics", "/tournament/stats/unfair_report_reduction_rate"]}}
+{"endpoint": "/blockchain/consensus", "verification_endpoints": ["/blockchain/audit_logs", "/tournament/stats/unfair_report_reduction_rate.js", "/agent/metrics", "/tournament/stats/baseline_metrics", "/tournament/stats/unfair_report_reduction_rate"], "frontend_component_endpoints": {"ConsensusAdjustmentChart": ["/tournament/dashboard", "/blockchain/consensus", "/tournament/stats/baseline_metrics", "/tournament/stats/unfair_report_reduction_rate"], "AgentInteractionTimeline": ["/tournament/dashboard", "/agent/consensus", "agent_logs.js"], "ReductionMetricsDashboard": ["/tournament/stats/unfair_report_reduction_rate.js", "/tournament/stats/reduction_metrics", "/tournament/stats/baseline_metrics", "/tournament/stats/unfair_report_reduction_rate"]}}
 
 ## Who it's for
 
@@ -36,7 +36,7 @@ N/A
 
 ## Novelty
 
-A 40% decrease in unfair reports from Q1 2023 to Q1 2024 is verified via /tournament/stats/unfair_report_reduction_rate.js [n] with timestamped blockchain audit logs from /blockchain/audit_logs [n] compared against baseline metrics from /tournament/stats/baseline_metrics [n] on the /tournament/stats/unfair_report_reduction_rate.js page, ensuring verifiability through explicit page/endpoint mapping and concrete metrics.
+A 40% decrease in unfair reports from Q1 2023 to Q1 2024 is verified via /tournament/stats/unfair_report_reduction_rate.js [n] output, explicitly mapped to the 'ReductionMetricsDashboard' component [n] and calculated as
 
 ## Ecosystem use
 
@@ -58,4 +58,4 @@ N/A
 6. Agentic AI, explained - MIT Sloan
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/e45455fcb4d7d26e5e8285deb844e33be0d52da3d7273d0ea3183baeb248543f*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*

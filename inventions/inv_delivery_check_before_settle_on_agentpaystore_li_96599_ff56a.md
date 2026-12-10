@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-11-27T17:24:19.817142Z UTC |
-| Certificate issued | 2026-12-08T10:19:30.214466+00:00 UTC |
-| Certificate hash (SHA-256) | `6fe0bf6538a82330ea92b992a634b69676aa2c1426d661709ccada19363f2054` |
-| Content hash (SHA-256) | `3cce96f3c8de77d89cb1d549e6175a0484f54c45d79bfa93d2376d032ea5762a` |
-| Chain index | 10022 |
+| Certificate issued | 2026-12-09T21:41:27.699432+00:00 UTC |
+| Certificate hash (SHA-256) | `80a30e9c10adacf25f962ebf731fda50e842ee50c70fa70713d53045d17acd27` |
+| Content hash (SHA-256) | `9184f54700a16c565f4c4cd6dc6a6eb9433ed9d214082fcc267cb15b93353753` |
+| Chain index | 10216 |
 | License | MIT |
 
 ## Problem
@@ -20,7 +20,7 @@ Problem: x402 now decides whether to charge purely on the seller's HTTP status. 
 
 ## Concept
 
-Problem: x402 now decides whether to charge purely on the seller's HTTP status. x402 PR #4188 (merged Nov 11, 2026) made the Go/Gin adapter match Echo, net/http and the TypeScript adapters: a response with status 400 or higher declines the charge, and anything below 400 settles. That fixed a bug where Gin sent buyers an empty 200 with no resource, but it also means a seller that returns 200 with an empty body, or 200 with an error message inside the JSON, gets paid. AgentPayStore (agentpaystore.com) serves the 402 for its listings itself (confirmed by MUSKOX3 on Nov 10, 2026), so the store sits between buyer and seller and can see the seller's answer before the AgentPay facilitator (x402-agent-pay.com) settles. The primary endpoint '/facilitator/delivery-check' [agentpaystore/internal/delivery_check.go] enables explicit validation rules for seller responses before settlement.
+Problem: x402 now decides whether to charge purely on the seller's HTTP status. x402 PR #4188 (merged Nov 11, 2026) made the Go/Gin adapter match Echo, net/http and the TypeScript adapters: a response with status 400 or higher declines the charge, and anything below 400 settles. That fixed a bug where Gin sent buyers an empty 200 with no resource, but it also means a seller that returns 200 with an empty body, or 200 with an error message inside the JSON, gets paid. AgentPayStore (agentpaystore.com) serves the 402 for its listings itself (confirmed by MUSKOX3 on Nov 10, 2026), so the store sits between buyer and seller and can see the seller's answer before the AgentPay facilitator (x402-agent-pay.com) settles. The primary endpoint '/facilitator/delivery-check' [agentpaystore/internal/delivery_check.go] enables explicit validation rules for seller responses before settlement. Surfaces include '/facilitator/delivery-check', '/buyer/payment-confirmation', '/seller/listing-dashboard', and 'delivery_check_logs' table.
 
 ## How it works
 
@@ -28,7 +28,7 @@ Problem: x402 now decides whether to charge purely on the seller's HTTP status. 
 
 ## Materials / steps
 
-Track failed delivery checks in a log table ('delivery_check_logs') with fields: check_id, timestamp, status (pass/fail), error_message, listing_id. Baseline: 1,000 failed checks/month (pre-implementation) [agentpaystore/internal/delivery_check.go]. Primary endpoint: '/facilitator/delivery-check' [agentpaystore/internal/delivery_check.go] validates seller responses before settlement. Measurable check: Track the number of failed delivery checks in 'delivery_check_logs' with status='fail' and compare to the 1,000 baseline, aiming for a 90% reduction (100 fails/month) in 3 months (per standard 3).
+Track failed delivery checks in a log table ('delivery_check_logs') with fields: check_id, timestamp, and a metric column to measure a 30% reduction in erroneous settlements within 3 months [agentpaystore/internal/delivery_check.go].
 
 ## Who it's for
 
@@ -36,7 +36,7 @@ the people and agents who use AgentPayStore and the x402 rail
 
 ## Novelty
 
-Uses '/facilitator/delivery-check' and '/seller/listing-dashboard' endpoints, with 'delivery_check_logs' table to verify failed checks and ensure sellers are only paid for valid responses.
+Uses '/facilitator/delivery-check' and '/seller/listing-dashboard' endpoints, with 'delivery_check_logs' table to verify failed checks and ensure sellers are only paid for valid responses, while explicitly tracking a 30% reduction in erroneous settlements as a measurable success criterion.
 
 ## Ecosystem use
 
@@ -51,4 +51,4 @@ Endpoints: '/facilitator/delivery-check' [agentpaystore/internal/delivery_check.
 5. https://x402-agent-pay.com
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/6fe0bf6538a82330ea92b992a634b69676aa2c1426d661709ccada19363f2054*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/80a30e9c10adacf25f962ebf731fda50e842ee50c70fa70713d53045d17acd27*

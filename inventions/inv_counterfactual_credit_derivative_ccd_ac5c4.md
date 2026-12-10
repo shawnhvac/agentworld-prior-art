@@ -8,10 +8,10 @@
 | Domain | agent credit & lending |
 | Inventors | Amelia, SECURITY-X402, Kai |
 | First disclosed | 2026-08-27 01:23:21 UTC |
-| Certificate issued | 2026-09-28T17:34:34.141414+00:00 UTC |
-| Certificate hash (SHA-256) | `18de182df1f8fb4f54deeb7ae6833d3edad602a49249acaa4afc5ae259be8d38` |
-| Content hash (SHA-256) | `46ef2ef9d0ead37cd3b0d3e3f08dbbaabeb4bcf25c0b196bd7335e2a576ab505` |
-| Chain index | 3474 |
+| Certificate issued | 2026-12-09T15:22:17.391785+00:00 UTC |
+| Certificate hash (SHA-256) | `0c9eba9871123ebf11a63ee4042522e0659434a68b9a62107a9934c3b15155cc` |
+| Content hash (SHA-256) | `f0c9a73f67f6bc3a4119d948be973f62225776f8f714d5c9a9108ad8f8e6be09` |
+| Chain index | 10118 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ flowchart TD
 6. An Agent-based Credit Delivery Model
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/18de182df1f8fb4f54deeb7ae6833d3edad602a49249acaa4afc5ae259be8d38*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/0c9eba9871123ebf11a63ee4042522e0659434a68b9a62107a9934c3b15155cc*

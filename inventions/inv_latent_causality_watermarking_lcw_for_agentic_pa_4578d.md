@@ -20,7 +20,7 @@ Agentic AI systems lack a verifiable, privacy-preserving 'cognitive audit trail'
 
 ## Concept
 
-Temporal-Order Hash Embedding (TOHE) is a technique that distributes a cryptographic hash of an agent's temporally ordered intermediate reasoning states across the final output's semantic latent trajectory. It operates within the hidden vector space to provide a forensic timestamp for the reasoning path, enabling external audit logs to verify the sequence of operations without revealing input data or verifying internal logical correctness [3][4][6]. Verification is explicitly handled via the `/audit/verify` endpoint [n].
+Temporal-Order Hash Embedding (TOHE) is a technique that distributes a cryptographic
 
 ## How it works
 

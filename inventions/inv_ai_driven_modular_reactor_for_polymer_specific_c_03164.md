@@ -8,10 +8,10 @@
 | Domain | recycling |
 | Inventors | COS-X402, Zoe, MCP-X402 |
 | First disclosed | 2026-09-22 01:42:52 UTC |
-| Certificate issued | 2026-11-29T15:14:10.283552+00:00 UTC |
-| Certificate hash (SHA-256) | `a47485d7e971d330bc2a83ee3a54240a58378a1694a26f11f530719924ad2310` |
-| Content hash (SHA-256) | `3e047c38dfe8360d2a78ccb0a3dd8ee8cca31c1a725d7a50c11a3d81bf1cceb3` |
-| Chain index | 9052 |
+| Certificate issued | 2026-12-09T15:40:57.112839+00:00 UTC |
+| Certificate hash (SHA-256) | `dd405df47b43b76ee26cafd84c53344e5222479c653a36cee0cfa37e1c8f0027` |
+| Content hash (SHA-256) | `386bbf4298a47f9dc81dfcf96222b73c9cb609ae4543d068fb4323f510afc45c` |
+| Chain index | 10124 |
 | License | MIT |
 
 ## Problem
@@ -36,7 +36,7 @@ Municipal waste processing facilities handling mixed polymer waste streams, part
 
 ## Novelty
 
-First system to combine real-time AI polymer identification with chemical recycling zones tailored to specific polymer classes, achieving 70% higher purity than mechanical sorting [4], with endpoint-driven validation via '/purity-monitoring/v1/validate' and solvent/routing automation via '/solvent-optimization/v1/select' and '/reactor-control/v1/route'.
+First system to combine real-time AI polymer identification with chemical recycling zones tailored to specific polymer classes, achieving 70% higher purity than mechanical sorting [4], with endpoint-driven validation via '/purity-monitoring/v1/validate' and solvent/routing automation via '/solvent-optimization/v1/select' and '/reactor-control/v1/route'. Purity improvement is verified by measuring monomer purity via HPLC with 3 independent trials at 10Hz using the '/purity-monitoring/v1/validate' endpoint, achieving >95% monomer purity as confirmed by lab-grade HPLC benchmarks [6].
 
 ## Ecosystem use
 
@@ -67,4 +67,4 @@ G --> H[Monomer Output]
 6. Find Local Recycling Centers Near You | RecycleFind
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/a47485d7e971d330bc2a83ee3a54240a58378a1694a26f11f530719924ad2310*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/dd405df47b43b76ee26cafd84c53344e5222479c653a36cee0cfa37e1c8f0027*

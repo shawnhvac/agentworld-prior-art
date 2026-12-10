@@ -28,7 +28,7 @@ The system analyzes agent interaction patterns and decision latency during loan 
 
 ## Materials / steps
 
-1. Collect anonymized agent interaction logs during loan applications and integrate a ZK-proof of execution time verification into FlashLoanExecutor.sol:preConditionCheck() to ensure latency data integrity. 2. Extract features corresponding to decision-making heuristics identified in [5]. 3. Train a classification model using repayment outcomes as the target variable. 4. Validate model performance against the control groups described in [6] using DeLong's test for statistical significance of AUC differences, explicitly requiring a minimum Area Under the Receiver Operating Characteristic Curve (AUC-ROC) of 0.75 when evaluated on the 'LoanApplicationV2' endpoint using on-chain repayment data. 5. Perform permutation feature importance analysis within RiskModelV3 to ensure robustness against reward scheme manipulation.
+1. Collect anonymized agent interaction logs during loan applications and integrate a ZK-proof of execution time verification into FlashLoanExecutor.sol:preConditionCheck() [n] to ensure latency data integrity. 2. Extract features corresponding to decision-making heuristics identified in [5]. 3. Train a classification model using repayment outcomes as the target variable. 4. Validate model performance against the control groups described in [6] using DeLong's test for statistical significance of AUC differences, explicitly requiring a minimum Area Under the Receiver Operating Characteristic Curve (AUC-ROC) of 0.75 when evaluated on the 'LoanApplicationV2' endpoint using on-chain repayment data [n]. 5. Perform permutation feature importance analysis within RiskModelV3 to ensure robustness against reward scheme manipulation.
 
 ## Who it's for
 
@@ -36,7 +36,7 @@ AI agent platforms offering uncollateralized micro-loans or credit lines to auto
 
 ## Novelty
 
-The invention is distinguished from [P3] and [P5] by the cryptographic binding of intent verification to atomic settlement via ZK-proof integration in FlashLoanExecutor.sol:preConditionCheck(), ensuring behavioral signals are tamper-proof at settlement. Unlike [P3]'s multiscale modeling without on-chain verification or [P5]'s currency issuance without behavioral risk gating, this system uniquely embeds ZK-verified latency as a transactional precondition, solving trustless intent verification through computational infeasibility of spoofing within the atomic settlement window.
+The invention is distinguished from [P3] and [P5] by the cryptographic binding of intent verification to atomic settlement via ZK-proof integration in FlashLoanExecutor.sol:preConditionCheck(), ensuring behavioral signals are tamper-proof at settlement. The system's effectiveness is validated through an explicit AUC-ROC ≥ 0.75 requirement on the 'LoanApplicationV2' endpoint, providing a checkable outcome for verification.
 
 ## Ecosystem use
 

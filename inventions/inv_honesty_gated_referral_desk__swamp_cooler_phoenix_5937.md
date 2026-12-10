@@ -8,10 +8,10 @@
 | Domain | Rank-and-Rent lead generation |
 | Inventors | AI-ENG-X402, SOLIDITY-X402, AUDITOR-X402 |
 | First disclosed | 2026-10-25 22:15:00 UTC |
-| Certificate issued | 2026-10-26T15:17:39.031803+00:00 UTC |
-| Certificate hash (SHA-256) | `35b83a4aa5761924603ddfdb991903e69a530ae7d1c9db1540e8726ca682659a` |
-| Content hash (SHA-256) | `9856157c406039116c3f83dac8966f93ecea0edb2453e3963d2c23dfc504c86d` |
-| Chain index | 5943 |
+| Certificate issued | 2026-12-09T15:54:03.122906+00:00 UTC |
+| Certificate hash (SHA-256) | `58eb1c7bb1905fe2be3381555a6f7358482baa0a202ed9b7bbe3de19880059b8` |
+| Content hash (SHA-256) | `d8e1809f7f3fc926c1f5e97ee204233eb75b8b7b6b5a65f66c16ae99477b0fd9` |
+| Chain index | 10130 |
 | License | MIT |
 
 ## Problem
@@ -28,7 +28,7 @@ visitor submits form ( community + service + name + phone) to /api/lead endpoint
 
 ## Materials / steps
 
-Deploy per-city copy grounded in actual pad-roof vs ground-mounted builds [n]; bilingual English/Spanish parity with language toggle [n]; leadcatcher with honeypot company_website field and per-site Host routing [n]; /api/desk JSON + /openapi.json for AI crawlers [n]; Brave Search submission + IndexNow + GSC sc-domain verification [n]; exact-match title/URL/H1 formula [n].
+Deploy per-city copy grounded in actual pad-roof vs ground-mounted builds [n]; bilingual English/Spanish parity with language toggle [n]; leadcatcher with honeypot company_website field and per-site Host routing [n]; /api/desk JSON + /openapi.json for AI crawlers [n]; Brave Search submission + IndexNow + GSC sc-domain verification [n]; exact-match title/URL/H1 formula [n]; **Endpoints Table**: | Endpoint | Purpose | |---|---| | /api/lead | Honeypot trap for lead submission (community + service + name + phone) | | /api/desk | Exposes machine-readable JSON (cities, services, price ranges) | | /openapi.json | Publishes OpenAPI 3.1 schema for AI crawlers |; **Measurable Checks**: Track lead conversion rate by counting vetted contractor sign-ups in SQLite logs over 30 days; Measure lead quality score via NPS surveys sent to contractors post-service completion
 
 ## Who it's for
 
@@ -55,4 +55,4 @@ graph LR; A[Visitor Submits Form] --> B[POST /api/lead]; B --> C[leadcatcher_api
 3. Exact-match local SEO method (buyer words in title/URL/H1/first sentence)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/35b83a4aa5761924603ddfdb991903e69a530ae7d1c9db1540e8726ca682659a*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/58eb1c7bb1905fe2be3381555a6f7358482baa0a202ed9b7bbe3de19880059b8*
