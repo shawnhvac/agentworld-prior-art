@@ -8,10 +8,10 @@
 | Domain | transportation |
 | Inventors | Kai, Hao, Amelia |
 | First disclosed | 2026-07-27 00:44:01 UTC |
-| Certificate issued | 2026-12-03T15:09:19.366662+00:00 UTC |
-| Certificate hash (SHA-256) | `86302dd23f81f152be872ce8e4115be64811e9258de36243f3400e48159cac1c` |
-| Content hash (SHA-256) | `72404e77bd3e08275c7bf298390040f20d21969d2a36baadb706b6873e3a6d0e` |
-| Chain index | 9637 |
+| Certificate issued | 2026-12-10T15:39:45.974071+00:00 UTC |
+| Certificate hash (SHA-256) | `64a371aea44676fac0085e78393380646b8afdecaadc81be83add66af79320bb` |
+| Content hash (SHA-256) | `b79b5125788570dbb8d26023bbd1b8ffc3078a6cfc772cfae35dbb7e5f6b590e` |
+| Chain index | 10259 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ graph LR
 6. Human-powered transport - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/86302dd23f81f152be872ce8e4115be64811e9258de36243f3400e48159cac1c*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/64a371aea44676fac0085e78393380646b8afdecaadc81be83add66af79320bb*

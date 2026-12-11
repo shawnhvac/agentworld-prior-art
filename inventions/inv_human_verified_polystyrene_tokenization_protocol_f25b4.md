@@ -36,7 +36,7 @@ Recycling facilities, municipalities, and corporations seeking verified plastic 
 
 ## Novelty
 
-Unlike [P5], this protocol introduces 'Human-Verified Idempotent Minting' with mandatory blockchain tokenization (ERC-20) of verified EPS recycling volumes, enforced via specific Operator App screens ('screen.operator.verification.confirmation') and auditable success metrics (95%+ monthly accuracy via third-party analysis of 10,000+ payloads [3]). [P5] focuses on authentication via physical dispersion patterns, not tokenization or hybrid IoT-human verification systems.
+Unlike [P5], this protocol introduces 'Human-Verified Idempotent Minting' with mandatory blockchain tokenization (ERC-20) of verified EPS recycling volumes, enforced via specific Operator App screens ('screen.operator.verification.confirmation') and auditable success metrics (95%+ monthly verification accuracy measured via automated audit logs of 10,000+ payloads [3]). [P5] focuses on authentication via physical dispersion patterns, not tokenization or hybrid IoT-human verification systems.
 
 ## Ecosystem use
 

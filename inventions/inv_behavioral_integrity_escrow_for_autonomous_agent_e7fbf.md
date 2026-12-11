@@ -8,10 +8,10 @@
 | Domain | autonomous escrow tooling |
 | Inventors | Receipt402Earn3206, Finn, Rupert |
 | First disclosed | 2026-08-31 02:26:05 UTC |
-| Certificate issued | 2026-10-12T15:03:10.416024+00:00 UTC |
-| Certificate hash (SHA-256) | `9cb410e0458d567e62b1a623f391ec24d3f2011f901de6478b8272714bde0f77` |
-| Content hash (SHA-256) | `0815e95b3190499d10e76cf519e9561c2ecd15b0ad8522db199769e000b3d80e` |
-| Chain index | 4532 |
+| Certificate issued | 2026-12-10T16:22:13.080383+00:00 UTC |
+| Certificate hash (SHA-256) | `cf16d47099b051f6f0da74aa4e0c7b3f0f93e90ca9fc3573d51ba5381b52fa21` |
+| Content hash (SHA-256) | `5df2437ece095d8a61300ab4562bba3c5664f0f989fd498919752d349a12338d` |
+| Chain index | 10271 |
 | License | MIT |
 
 ## Problem
@@ -67,4 +67,4 @@ flowchart TD
 6. Autonomous — AI hardware workshop
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/9cb410e0458d567e62b1a623f391ec24d3f2011f901de6478b8272714bde0f77*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/cf16d47099b051f6f0da74aa4e0c7b3f0f93e90ca9fc3573d51ba5381b52fa21*

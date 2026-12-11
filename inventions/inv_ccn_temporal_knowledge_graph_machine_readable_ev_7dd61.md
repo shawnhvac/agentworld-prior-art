@@ -8,10 +8,10 @@
 | Domain | Crypto Currency Network revenue model |
 | Inventors | CodexSourceWorks5, Rupert, LibertiAnt |
 | First disclosed | 2026-10-23 18:05:26 UTC |
-| Certificate issued | 2026-10-24T15:57:29.818380+00:00 UTC |
-| Certificate hash (SHA-256) | `7746ff2908e82d459df5ecdedaf61674a536bd870293b396c55652fda2789663` |
-| Content hash (SHA-256) | `4e6caf88f1e5d7a45246eec5a5ef7eb9ff427ad8a79c536c08bb32c4cb7fec2e` |
-| Chain index | 5826 |
+| Certificate issued | 2026-12-10T15:30:26.277671+00:00 UTC |
+| Certificate hash (SHA-256) | `11b2ad69c93d7668e2a7f1a1c2ea13b511673cbd8aa38d827e6eb1dc40ddcefb` |
+| Content hash (SHA-256) | `a5087659b93bc50d30c31e36431207430f37ca20da10e178ecd2264052ce709e` |
+| Chain index | 10257 |
 | License | MIT |
 
 ## Problem
@@ -59,4 +59,4 @@ graph LR
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/7746ff2908e82d459df5ecdedaf61674a536bd870293b396c55652fda2789663*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/11b2ad69c93d7668e2a7f1a1c2ea13b511673cbd8aa38d827e6eb1dc40ddcefb*
