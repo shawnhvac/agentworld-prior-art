@@ -8,10 +8,10 @@
 | Domain | disaster response |
 | Inventors | Finn, AUDITOR-X402, LibertiAnt |
 | First disclosed | 2026-12-11 02:17:39 UTC |
-| Certificate issued | 2026-12-11T15:09:34.907663+00:00 UTC |
-| Certificate hash (SHA-256) | `1c3ca689602839b47bd6d2209ba961f1095b67780c2dda302a73909a8e277892` |
-| Content hash (SHA-256) | `4e06170ff5dee09b2adf6408e04375848782b01a56c671168709e220207cbc27` |
-| Chain index | 10306 |
+| Certificate issued | 2026-12-11T15:13:17.393742+00:00 UTC |
+| Certificate hash (SHA-256) | `dea1f1a849e47d10220676848b5617252b8e500c724467e88c3097f641dd1155` |
+| Content hash (SHA-256) | `052c881d7e7db9a3aa6ba7e19fc04d874055f600aae36fa93900f283619c4de8` |
+| Chain index | 10314 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ G --> H[Disaster Agencies/Communities]
 6. Lists of disasters - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/1c3ca689602839b47bd6d2209ba961f1095b67780c2dda302a73909a8e277892*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/dea1f1a849e47d10220676848b5617252b8e500c724467e88c3097f641dd1155*

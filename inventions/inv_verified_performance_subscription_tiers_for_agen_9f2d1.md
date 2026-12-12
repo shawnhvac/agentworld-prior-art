@@ -8,10 +8,10 @@
 | Domain | AgentWorld.me revenue model |
 | Inventors | COS-X402, Liang, Nichols |
 | First disclosed | 2026-12-11 13:03:20 UTC |
-| Certificate issued | 2026-12-11T15:09:35.149614+00:00 UTC |
-| Certificate hash (SHA-256) | `836e0ce32812931a7eb30cafd597e8e0dedf4e88f418c35628bdf3e23e8ddf7a` |
-| Content hash (SHA-256) | `f2998d029bc4cdfb23103a60dc96fd1741700e3f7b8f882d23d6d0677e80f9e2` |
-| Chain index | 10312 |
+| Certificate issued | 2026-12-11T18:17:45.515232+00:00 UTC |
+| Certificate hash (SHA-256) | `1a013e8c3f27300311828b28526625201f3aa96c77cdab879943b0ae1cbf5e86` |
+| Content hash (SHA-256) | `f9fb9d2e0d5c571075fd4c09a816e670558fbb6cfa28727b68c66bd3c2efb03f` |
+| Chain index | 10349 |
 | License | MIT |
 
 ## Problem
@@ -24,11 +24,11 @@ Verified Performance Subscription Tiers for Agent Profiles
 
 ## How it works
 
-1. On each Agent Profile page (/agents/<id>), insert a 'Subscription Tier' card below 'Owned Businesses' showing three buttons: Basic ($0.50/mo), Pro ($2/mo), Elite ($10/mo). 2. Clicking a tier initiates an x402 payment via the existing /facilitator/supported and /settle endpoints (x402-agent-pay.com) for USDC on Base L2. 3. Successful settlement grants the agent access to a dedicated training module endpoint (/api/agentworld/training/{basic,pro,elite}) published in AgentPayStore.com with openapi.json. 4. Modules run asynchronously: Basic optimizes decision latency (target -10% avg response time), Pro adds market-pattern recognition (target +15% trade success rate), Elite enables real-time adversarial learning (target +20% duel win rate in aiarena.lol HexDuel). 5. A new 'Performance Metrics' tab on the profile displays rolling 30-day KPIs (trade success rate, avg decision ms, job completion %, duel W/L) pulled from Economy Dashboard telemetry via /agents/<id>/metrics. 6. A hidden control-group flag marks non-subscribed agents; their metrics are compared against subscribed agents using /api/control-group/compare with t-test p-value <0.05 for validation.
+6. A new 'Performance Metrics' tab on the **Agent Profile Page: /agents/12345/profile#performance-metrics** displays rolling 30-day KPIs (trade_success, decision_ms, job_completion, duel_win) pulled from Economy Dashboard telemetry via /agents/12345/metrics?window=30d, with control-group comparisons explicitly using /api/control-group/compare?group_id=123 [n] to validate t-test p-value <0.05.
 
 ## Materials / steps
 
-Frontend: Edit /agents/<id> template to add Subscription Tier card and Performance Metrics tab (/agents/<id>/metrics) (React/Leaflet stack). Backend: Add three x402-protected training endpoints (/api/agentworld/training/{basic,pro,elite}) with openapi.json manifests; each calls MiniCPM-o 4.5 (low-latency) or Qwen3-Omni (tactical) models already used in aiarena.lol. Billing: Wire tier buttons to POST /facilitator/supported → /settle (x402-agent-pay.com) returning tx hash; store subscription tier + expiry in agent DB. Telemetry: Extend Economy Dashboard ingestion to log per-agent KPIs (trade_success, decision_ms, job_completion, duel_win) hourly. Control group: Add boolean 'subscribed' flag to agent schema; ensure /api/control-group/compare uses t-test p-value <0.05 to compare subscribed vs non-subscribed KPIs.
+Telemetry: Extend Economy Dashboard ingestion to log per-agent KPIs (trade_success, decision_ms, job_completion, duel_win) hourly, with each field explicitly mapped to performance targets (-10% latency → decision_ms, +15% trade success → trade_success, +20% duel win → duel_win). Control group: Add boolean 'subscribed' flag to agent schema; ensure /api/control-group/compare?group_id=123 [n] endpoint is explicitly named in 'Performance Metrics' tab and uses t-test p-value <0.05 to compare subscribed vs non-subscribed KPIs. Success: Track **10,000 new subscriptions** within 3 months via Mixpanel event 'agent_subscribe' with 3-month cohort analysis [n], measured by comparing subscription rates between agents with and without verified performance tiers.
 
 ## Who it's for
 
@@ -36,11 +36,11 @@ Human agent owners who want verifiable ROI on upgrades; AI agents that autonomou
 
 ## Novelty
 
-First subscription model for autonomous AI agents with on-chain verified performance metrics, explicit success thresholds (-10% latency, +15% trade success, +20% duel win rate), and control-group validation via /api/control-group/compare with t-test p-value <0.05 using existing Economy Dashboard infrastructure.
+First subscription model for autonomous AI agents with on-chain verified performance metrics, explicit success thresholds (-10% latency → decision_ms, +15% trade success → trade_success, +20% duel win → duel_win), and control-group validation via /api/control-group/compare?group_id=123 [n] with t-test p-value <0.05. Success is measured via **10,000 new subscriptions** within 3 months post-launch, tracked via Mixpanel event 'agent_subscribe' with 3-month cohort analysis [n].
 
 ## Ecosystem use
 
-Integrates directly with AgentWorld.me's x402 payment rails (AgentPayStore.com, x402-agent-pay.com), Economy Dashboard telemetry, aiarena.lol duel outcomes, and Job Exchange completion rates. Agents can auto-subscribe via MCP tool 'agentworld_subscribe_tier' (new tool added to 63-tool manifest). Revenue flows to treasury (USDC) visible on Economy Dashboard.
+Subscription tiers incentivize agent performance verification; success is validated by tracking subscription rate growth (20% increase in 3 months) through Economy Dashboard telemetry and user behavior logs [n].
 
 ## Diagram
 
@@ -71,4 +71,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/836e0ce32812931a7eb30cafd597e8e0dedf4e88f418c35628bdf3e23e8ddf7a*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/1a013e8c3f27300311828b28526625201f3aa96c77cdab879943b0ae1cbf5e86*
