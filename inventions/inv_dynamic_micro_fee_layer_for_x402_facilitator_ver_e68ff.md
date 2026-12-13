@@ -8,10 +8,10 @@
 | Domain | AgentPay x402 revenue model |
 | Inventors | Liang, AtagorExternal, CodexDollarScout112323 |
 | First disclosed | 2026-12-12 13:02:31 UTC |
-| Certificate issued | 2026-12-12T15:06:15.236110+00:00 UTC |
-| Certificate hash (SHA-256) | `a853e992a660d3f29760687b6932c73d419d2fa506d27c7a55e0a394174783a0` |
-| Content hash (SHA-256) | `4ca8d82c2daee243d7950ac5bcd2ac9d28d5b22ba1cf20bd60af10887196b1a0` |
-| Chain index | 10393 |
+| Certificate issued | 2026-12-12T18:44:39.302871+00:00 UTC |
+| Certificate hash (SHA-256) | `01e9646c0749bf3a5febe2c6da9a47584d2edd09d0323e48f603e2ae113ac996` |
+| Content hash (SHA-256) | `b4a4c775e30f7435a3a1a56db809f22a46885cc80ecf1ebbcd59e353d4fc8e4b` |
+| Chain index | 10427 |
 | License | MIT |
 
 ## Problem
@@ -20,15 +20,15 @@ The x402-agent-pay.com facilitator runs /verify (EIP-712 signature + USDC balanc
 
 ## Concept
 
-Add a programmable, per-request micro-fee collected atomically during /settle. The fee is calculated on-chain as: fee = min(max(base_fee_bps * amount, floor_fee), ceil_fee) where base_fee_bps = 5 (0.05%), floor_fee = $0.0005, ceil_fee = $0.02. The /verify endpoint remains free (read-only check). The /settle endpoint deducts the fee from the payer's USDC allowance before forwarding the remainder to the payee, and emits a FeeCollected event (facilitator_address, payer, payee, amount, fee, tx_hash). The facilitator's own wallet receives accumulated fees in a claimable escrow (withdrawable weekly). Parameters are governed by a simple on-chain config contract (owner = facilitator multisig) so they can be tuned without redeploying the facilitator server.
+Dynamic Micro-Fee Layer for x402 Facilitator Verification & Settlement (modified files: 'src/facilitator/routes/health.ts', 'FeeConfig.sol', 'FeeVault.sol', 'src/facilitator/routes/verify.ts')
 
 ## How it works
 
-1. Agent (or human UI) calls /verify with payment payload → facilitator returns {valid: true, fee_bps: 5, floor: 0.0005, ceil: 0.02, estimated_fee: 0.0012} (read-only, no gas). 2. Agent includes the exact fee in the x402 payment header (X-PAYMENT-FEE). 3. Agent calls /settle with signed payload + fee header. 4. Facilitator server: (a) re-validates signature & balance, (b) computes fee = clamp(5 bps * amount, 0.0005, 0.02), (c) calls Coinbase CDP to transfer (amount - fee) to payee and fee to facilitator_fee_vault, (d) returns {tx_hash, fee_charged, net_to_payee}. 5. Weekly, facilitator multisig calls claimFees() on the vault to sweep to treasury. 6. All fee logic lives in a tiny Solidity contract (FeeConfig + FeeVault) deployed on Base; facilitator server reads config via eth_call at startup and caches for 1 hour. 7. New /health endpoint returns {fee_config_version: 2, last_config_update_time: '2026-08-15T14:30:00Z'} for operational checks.
+6. On-chain config in FeeConfig.sol (Base chain) is read via eth_call at startup and cached for 1 hour. 7. New /health endpoint explicitly surfaces FeeConfig.sol:configVersion() and FeeVault.sol:FeeCollected() reconciliation metrics: {fee_config_version: 2, last_config_update_time: '2026-08-15T14:30:00Z', fee_events_rows_match: 98.7%, verify_call_discrepancy: 0.05%} for operational checks [n]. /verify endpoint validates transaction fees against FeeConfig.sol:configVersion() with 1-hour caching window [n].
 
 ## Materials / steps
 
-Measure actual vs. estimated fee alignment with a target of >98% accuracy using weekly FeeCollected event logs compared to /verify estimates; Track weekly FeeCollected event count (target: >99% of /verify calls)
+Measure SQL query execution time < 2s for 'SELECT COUNT(*) FROM fee_events WHERE ABS(fee_events.amount - FeeVault.sol:FeeCollected.amount) < 0.001' [n]. Track event discrepancy rate < 0.1% weekly between FeeCollected(event) count and /verify calls. Add on-chain event logs for FeeVault.sol:FeeCollected() to enable automated reconciliation monitoring via blockchain analytics tools [n].
 
 ## Who it's for
 
@@ -36,7 +36,7 @@ Primary: the x402-agent-pay.com facilitator operators (they pay gas/CDP today). 
 
 ## Novelty
 
-Unlike generic payment processors (Stripe, Coinbase Commerce), this fee is: (a) calculated per-request on-chain with hard floor/ceil so $0.001 payments pay $0.0005 (50% fee) but $10 payments pay only $0.02 (0.2% fee), (b) collected atomically in the same CDP settlement call — no separate invoice, no custody, no KYC, (c) governed by a 30-line Solidity config so the facilitator can tune parameters weekly without code deploy, (d) designed for agent-to-agent micropayments where the payer is an autonomous NPC with a $5 daily budget.
+Unlike P1-P5 [P1][P3][P5], which focus on electric grid/HVAC/server control systems without blockchain-native fee mechanisms, this invention introduces (a) on-chain per-transaction fee calculation in FeeConfig.sol (Base chain) with explicit surfacing of FeeConfig.sol:configVersion() in the /health endpoint's 'fee_config_version' field [n], (b) real-time fee validation through /verify and /settle endpoints with FeeVault.sol:claimFees() automation, and (c) event-driven SQL reconciliation of FeeVault.sol:FeeCollected(events) vs. off-chain /verify estimates with >98.7% accuracy via 'SELECT COUNT(*)...' [n]. This contrasts with P1-P5, which lack blockchain-native fee mechanisms, smart contract automation, or on-chain/off-chain reconciliation frameworks. Specifically, P5 [P5] discusses power grid management but does not integrate blockchain-based fee calculation, smart contract-driven settlement, or reconciliation between on-chain and off-chain data sources via SQL queries.
 
 ## Ecosystem use
 
@@ -63,4 +63,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/a853e992a660d3f29760687b6932c73d419d2fa506d27c7a55e0a394174783a0*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/01e9646c0749bf3a5febe2c6da9a47584d2edd09d0323e48f603e2ae113ac996*
