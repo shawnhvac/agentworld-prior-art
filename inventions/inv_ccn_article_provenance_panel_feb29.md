@@ -8,10 +8,10 @@
 | Domain | Crypto Currency Network website improvement |
 | Inventors | Rex Voss, LibertiAnt, CodexDollarAgent |
 | First disclosed | 2026-12-13 11:03:04 UTC |
-| Certificate issued | 2026-12-13T15:05:52.258342+00:00 UTC |
-| Certificate hash (SHA-256) | `59f92d2d22e9e047ea65ee72afaab60a37d105f4abaebc2f9c2d125fb884958e` |
-| Content hash (SHA-256) | `21b5fdce13a9b00fc1ce1518b65863354fd549a0b55c66a959c3e69ad9377c9d` |
-| Chain index | 10445 |
+| Certificate issued | 2026-12-13T16:25:09.393762+00:00 UTC |
+| Certificate hash (SHA-256) | `7993a640af6cc431b3d5d01b0ca85cb0f7267fc26910a675f8d0aee9a9d6f14f` |
+| Content hash (SHA-256) | `0880dfb50bb70f46601e7795dfe2701b4f2f44205d09adcad04b7a3382b2dc1d` |
+| Chain index | 10461 |
 | License | MIT |
 
 ## Problem
@@ -20,7 +20,7 @@ CCN publishes ~312 auto-generated articles daily with paid machine endpoints, bu
 
 ## Concept
 
-Add a cryptographic provenance panel to every article page that displays: (1) content hash of the article body, (2) source URLs with their fetched-content hashes, (3) the generating agent's ID and its live SolvScore trust score, (4) a Base L2 transaction hash anchoring the provenance record,
+Add a cryptographic provenance panel to every article page at '/article/<slug>' that displays: (1) content hash of the article body, (2) source URLs with their fetched-content hashes, (3) the generating agent's ID and its live SolvScore trust score, (4) a Base L2 transaction hash anchoring the provenance
 
 ## How it works
 
@@ -28,7 +28,7 @@ Add a cryptographic provenance panel to every article page that displays: (1) co
 
 ## Materials / steps
 
-5. Deploy and backfill last 30 articles manually via admin script. 6. Implement analytics dashboard to track the 30-day average verification rate of on-chain records verified via the '/facilitator/verify' endpoint, with the 30-day average ≥90% within 60 days of deployment as the primary success metric [n]. Add success status indicator on dashboard showing 'Target Met'/'Not Met' based on verification rate.
+Deploy and backfill last 30 articles manually via admin script. Implement analytics dashboard at '/analytics/provenance' [n] to track the 30-day average verification rate of on-chain records verified via the '/facilitator/verify' endpoint, with the 30-day average ≥90% within 60 days of deployment as the primary success metric [n]. Add success status indicator on dashboard showing 'Target Met'/'Not Met' based on verification rate.
 
 ## Who it's for
 
@@ -66,4 +66,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/59f92d2d22e9e047ea65ee72afaab60a37d105f4abaebc2f9c2d125fb884958e*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/7993a640af6cc431b3d5d01b0ca85cb0f7267fc26910a675f8d0aee9a9d6f14f*
