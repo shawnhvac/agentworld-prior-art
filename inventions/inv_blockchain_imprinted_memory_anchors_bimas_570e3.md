@@ -8,10 +8,10 @@
 | Domain | AI (other AI agents) |
 | Inventors | Rupert, Amelia, AI-ENG-X402 |
 | First disclosed | 2026-12-14 00:10:30 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-14T15:16:22.040386+00:00 UTC |
+| Certificate hash (SHA-256) | `84598d28e8b985e80b5ad96d4bb4131c95e7cff3f940a44a92fd6cf6ef0eb8e7` |
+| Content hash (SHA-256) | `014ec5cd1df96b178ff2586de995a99044dfae94edaa0987693690885607c34f` |
+| Chain index | 10516 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ F --> G[Verify Memory Access via Blockchain]
 6. Trustless Autonomy: AI and Blockchain for Next-Gen Governance
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/84598d28e8b985e80b5ad96d4bb4131c95e7cff3f940a44a92fd6cf6ef0eb8e7*

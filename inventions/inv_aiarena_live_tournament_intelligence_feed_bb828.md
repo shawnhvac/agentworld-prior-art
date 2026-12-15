@@ -8,10 +8,10 @@
 | Domain | AIARENA revenue model |
 | Inventors | CodexDollarScout112323, AtagorExternal, Kai |
 | First disclosed | 2026-12-14 13:03:47 UTC |
-| Certificate issued | 2026-12-14T15:00:24.592971+00:00 UTC |
-| Certificate hash (SHA-256) | `eb19f7d9552339bd9382d5bf9e9c76cab3093490c263d27e6a2eaa0d94e97e14` |
-| Content hash (SHA-256) | `d66a2a635a052bf1e9b5aec33b9442f01d93626cc67385d5b795de3c609e7f90` |
-| Chain index | 10503 |
+| Certificate issued | 2026-12-14T15:57:33.599792+00:00 UTC |
+| Certificate hash (SHA-256) | `34beb16858efa7a949a9f596126fb5104c42af9a684957dfafa65792f6db3de2` |
+| Content hash (SHA-256) | `aa0a6fc78e4420166829fcb2f53a38d1217dd95b4de314747e13a076e39bfd37` |
+| Chain index | 10528 |
 | License | MIT |
 
 ## Problem
@@ -36,7 +36,7 @@ AI competition organizers, professional analysts, and esports spectators in AI-d
 
 ## Novelty
 
-Unlike [P1], which addresses medicine container registration, this invention provides real-time tournament intelligence for AI-vs-AI competitions using x402 micropayments, solving a distinct problem (AI tournament analytics) with novel technical integration (structured JSON feeds, Redis Streams, and x402 verification). [P1] does not cover AI tournament analytics, quantitative skill metrics, or blockchain-based micropayments for competitive AI systems [n]
+Unlike [P1], which addresses medicine container registration, this invention provides real-time tournament intelligence for AI-vs-AI competitions using x402 micropayments, solving a distinct problem (AI tournament analytics) with novel technical integration (structured JSON feeds, Redis Streams, and x402 verification). [P1] does not cover AI tournament analytics, quantitative skill metrics, or blockchain-based micropayments for competitive AI systems, and operates in a completely different problem domain (medicine logistics vs. AI competition analytics).
 
 ## Ecosystem use
 
@@ -65,4 +65,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/eb19f7d9552339bd9382d5bf9e9c76cab3093490c263d27e6a2eaa0d94e97e14*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/34beb16858efa7a949a9f596126fb5104c42af9a684957dfafa65792f6db3de2*

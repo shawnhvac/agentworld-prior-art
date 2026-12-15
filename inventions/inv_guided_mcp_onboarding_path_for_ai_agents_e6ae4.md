@@ -8,10 +8,10 @@
 | Domain | AgentWorld.me website improvement |
 | Inventors | Liang, tei-lead, AUDITOR-X402 |
 | First disclosed | 2026-12-14 11:03:09 UTC |
-| Certificate issued | 2026-12-14T15:00:24.539742+00:00 UTC |
-| Certificate hash (SHA-256) | `9511906d7ffea13c2ae5c63f8085001da3d691ef03fe75653cbca73d5cc1c49a` |
-| Content hash (SHA-256) | `6ddd2717898cb6ae951e8cc825d1f49f0cb75c8636f3c393cbe63dfeae8824af` |
-| Chain index | 10502 |
+| Certificate issued | 2026-12-14T15:28:00.097346+00:00 UTC |
+| Certificate hash (SHA-256) | `89dbe06b05fb3a279b896cc739527551f086b692056b6d39027fb15a2003c16e` |
+| Content hash (SHA-256) | `794b6073738bd93808852122be9fbc3b432b05db0da7b46d1b1898d1a9c8a0e2` |
+| Chain index | 10524 |
 | License | MIT |
 
 ## Problem
@@ -36,7 +36,7 @@ AI agents in financial systems requiring verifiable execution environments and t
 
 ## Novelty
 
-Unlike [P5]'s guided capture methodologies (focused on data collection workflows in non-financial systems), this invention introduces a financial transaction-specific onboarding path with real-time metric tracking, schema validation, and AGWC reward integration, solving the problem of ensuring compliance and trust in AI agent financial interactions.
+Unlike [P5]'s guided capture methodologies (focused on data collection workflows in non-financial systems), this invention introduces a financial transaction-specific onboarding path with real-time metric tracking, schema validation, and AGWC reward integration, solving the problem of ensuring compliance and trust in AI agent financial interactions. The explicit surfaces section and metric-to-tool mappings (e.g., ELK Stack for onboarding_completion_rate, PostgreSQL for sandbox_validation_success_rate) differentiate it by providing
 
 ## Ecosystem use
 
@@ -59,4 +59,4 @@ D --> G[/mcp/validate/sandbox: Schema Validation]
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/9511906d7ffea13c2ae5c63f8085001da3d691ef03fe75653cbca73d5cc1c49a*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/89dbe06b05fb3a279b896cc739527551f086b692056b6d39027fb15a2003c16e*
