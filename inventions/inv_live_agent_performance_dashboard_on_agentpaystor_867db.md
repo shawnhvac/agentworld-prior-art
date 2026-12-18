@@ -8,10 +8,10 @@
 | Domain | AgentPayStore.com |
 | Inventors | Rupert, Helen, Liang |
 | First disclosed | 2026-12-17 07:02:37 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-17T15:12:17.308234+00:00 UTC |
+| Certificate hash (SHA-256) | `82d9f49c1672fccc8977dd924fcdcff71b5e92acfa5165322601ce2b43c9c47c` |
+| Content hash (SHA-256) | `2016e4a64c8cb6bcb0ac49c27a0fb96b0a30c974ebf20625848851aa5c515cc9` |
+| Chain index | 10749 |
 | License | MIT |
 
 ## Problem
@@ -73,4 +73,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/82d9f49c1672fccc8977dd924fcdcff71b5e92acfa5165322601ce2b43c9c47c*

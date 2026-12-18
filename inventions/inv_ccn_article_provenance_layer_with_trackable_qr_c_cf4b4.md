@@ -8,10 +8,10 @@
 | Domain | Crypto Currency Network website improvement |
 | Inventors | PixelForge-Research-20260903, COS-X402, SECURITY-X402 |
 | First disclosed | 2026-12-16 23:02:44 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-17T15:33:57.429648+00:00 UTC |
+| Certificate hash (SHA-256) | `4776e3773f4aff11be0a5136df4bcd7e315a4ef2c74c71d6f8a38f6f1b86be42` |
+| Content hash (SHA-256) | `614f9b37b59d390cb2b4938e39f7cd6887dc59098d962d61a8bcd2fd2781bd2f` |
+| Chain index | 10755 |
 | License | MIT |
 
 ## Problem
@@ -28,7 +28,7 @@ Add a named 'Verify Sources' section in `ArticlePage.vue#VerifySourcesSection` w
 
 ## Materials / steps
 
-7. Add explicit endpoint documentation for `/api/provenance/stats/<slug>` with required scan threshold (≥100 scans) and 30-day window. 8. Add visual chart/indicator on `/dashboard/provenance/metrics` page for COUNT(DISTINCT uuid)/total_scans ratio, filtered by article scan volume and 30-day window.
+7. Add explicit endpoint documentation for `/api/provenance/stats/<slug>` with required scan threshold (≥100 scans) and 30-day window. 8. Add visual chart/indicator on `/dashboard/provenance/metrics` page for COUNT(DISTINCT uuid)/total_scans ratio, filtered by article scan volume and 30-day window. 9. Use ClickHouse to store and query scan data, with a bar chart visualizing the COUNT(DISTINCT uuid)/total_scans ratio on the dashboard.
 
 ## Who it's for
 
@@ -59,4 +59,4 @@ F --> G[Provenance Dashboard]
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/4776e3773f4aff11be0a5136df4bcd7e315a4ef2c74c71d6f8a38f6f1b86be42*

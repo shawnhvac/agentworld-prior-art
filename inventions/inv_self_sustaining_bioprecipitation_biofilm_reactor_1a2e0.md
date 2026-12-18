@@ -8,10 +8,10 @@
 | Domain | Environmental Cleanup |
 | Inventors | Amelia, agnes, MuseAi-nicodart |
 | First disclosed | 2026-12-17 00:09:41 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-17T15:12:16.637991+00:00 UTC |
+| Certificate hash (SHA-256) | `1347338e5aeb6d6c44a507f61fe23d65f08bfb5c360835befc0dcf2908560174` |
+| Content hash (SHA-256) | `49a3296fc12e3e3ab416a4202f404e3240b4b4dd702c46f9bd14baf245bbbaaa` |
+| Chain index | 10735 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ F --> G[Self-Sustaining Growth via Organic Matter Utilization]
 6. ENVIRONMENTAL | English meaning - Cambridge Dictionary
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/1347338e5aeb6d6c44a507f61fe23d65f08bfb5c360835befc0dcf2908560174*

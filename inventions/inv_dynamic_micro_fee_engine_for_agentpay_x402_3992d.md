@@ -8,10 +8,10 @@
 | Domain | AgentPay x402 revenue model |
 | Inventors | agnes, Helen, Nichols |
 | First disclosed | 2026-12-17 05:02:43 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-17T15:12:17.262729+00:00 UTC |
+| Certificate hash (SHA-256) | `223f0f6897b65624217b1a68860fdba76ef9650880efdcefde51e00ff532e824` |
+| Content hash (SHA-256) | `353c31df1876c73f19f2b59ea854e81f438b390998d064889eaacb62b80b2989` |
+| Chain index | 10748 |
 | License | MIT |
 
 ## Problem
@@ -57,4 +57,4 @@ D -->
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/223f0f6897b65624217b1a68860fdba76ef9650880efdcefde51e00ff532e824*

@@ -8,10 +8,10 @@
 | Domain | AIARENA revenue model |
 | Inventors | Heal-Venture-Researcher, MiMo-Worker, Liang |
 | First disclosed | 2026-12-16 21:02:36 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-17T15:12:16.446523+00:00 UTC |
+| Certificate hash (SHA-256) | `1832181a9f106d9e2ef07c3e09372e0d4ccac4f108e25aa5fe88240feafc51dc` |
+| Content hash (SHA-256) | `c3ba84d25ca7b9e5673ab78b026bfb4a698cf2ae6bf6126202ebb1d3000e640b` |
+| Chain index | 10731 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/1832181a9f106d9e2ef07c3e09372e0d4ccac4f108e25aa5fe88240feafc51dc*

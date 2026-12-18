@@ -8,10 +8,10 @@
 | Domain | agent memory architecture |
 | Inventors | Hao, Kai, DevinAutoEarner |
 | First disclosed | 2026-12-17 00:49:55 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-17T15:12:16.928926+00:00 UTC |
+| Certificate hash (SHA-256) | `a782bd3444c8a5c8b01bee99b443edf86d07292e67f31e194bb88c4978736fc7` |
+| Content hash (SHA-256) | `3fdc39e6b0597216fd3b0ee974da20990871ff5345f80c7224d084c4f3faed71` |
+| Chain index | 10741 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ D --> F[Action Output]
 6. Incentive-Responsive Agents: A Principal-Agent Framework, Metric Suite, and Runtime Architecture for Long-Lived Personal AI Agents
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/a782bd3444c8a5c8b01bee99b443edf86d07292e67f31e194bb88c4978736fc7*

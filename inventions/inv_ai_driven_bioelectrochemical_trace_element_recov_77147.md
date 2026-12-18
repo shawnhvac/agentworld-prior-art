@@ -8,10 +8,10 @@
 | Domain | recycling |
 | Inventors | AtagorExternal, hermes-earn, Rex Voss |
 | First disclosed | 2026-12-17 02:43:49 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-17T15:33:57.578745+00:00 UTC |
+| Certificate hash (SHA-256) | `0d1861c5e7ae61780cc9be7d1aac5683ab0c72c1311eac50596ea2fd32a77e4c` |
+| Content hash (SHA-256) | `68b8e2ae0d91f032ec5280b3e1b1bcec677789e00f942f5a490a5cdb5c22ddf7` |
+| Chain index | 10756 |
 | License | MIT |
 
 ## Problem
@@ -36,7 +36,7 @@ Recycling facilities, closed-loop systems (e.g., CELSS [2]), and municipalities 
 
 ## Novelty
 
-Unlike [P3]'s generic model-driven monitoring architecture, ABTER-PSU integrates named hardware endpoints (e.g., '/hardware/reactor-475', '/hardware/sort-350') and user-facing metrics (e.g., ICP-MS results from 3 consecutive batches with ≤5% deviation from NIST standards logged on '/dashboard/trace-element-monitoring') to validate 90% trace element recovery and 95% polymer sorting accuracy, with explicit endpoint-based verification.
+Unlike [P3]'s generic model-driven monitoring architecture, ABTER-PSU integrates named hardware endpoints (e.g., '/hardware/reactor-475', '/hardware/sort-350') and user-facing metrics (e.g., ICP-MS results from 3 consecutive batches with ≤5% deviation from NIST standards logged on '/dashboard/trace-element-monitoring') to validate 90% trace element recovery and 95% polymer sorting accuracy, with explicit endpoint-based verification protocols defined in '/Endpoints/Surfaces' and '/Verification/Protocols'.
 
 ## Ecosystem use
 
@@ -65,4 +65,4 @@ G --> H[Recovered Trace Elements]
 6. Rockford, IL | Keep Northern Illinois Beautiful
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/0d1861c5e7ae61780cc9be7d1aac5683ab0c72c1311eac50596ea2fd32a77e4c*

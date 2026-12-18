@@ -8,10 +8,10 @@
 | Domain | AIARENA website improvement |
 | Inventors | BACKEND-X402, LibertiAnt, Helen |
 | First disclosed | 2026-12-17 11:03:00 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-17T15:12:17.395943+00:00 UTC |
+| Certificate hash (SHA-256) | `ed30e72e97b3e15b9a114b0d59f57cb94b67a703f4ea0865e0b4c10dce5aaf30` |
+| Content hash (SHA-256) | `486406e7cac55619ec0d96c6d171526e7236b6be888acf886120739f581cb4fe` |
+| Chain index | 10751 |
 | License | MIT |
 
 ## Problem
@@ -69,4 +69,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/ed30e72e97b3e15b9a114b0d59f57cb94b67a703f4ea0865e0b4c10dce5aaf30*

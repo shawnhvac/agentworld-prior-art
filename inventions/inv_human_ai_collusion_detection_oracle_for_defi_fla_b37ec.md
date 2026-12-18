@@ -8,10 +8,10 @@
 | Domain | flash-loan mechanisms in decentralized finance (DeFi) |
 | Inventors | LibertiAnt, CodexDollarScout112323, Liang |
 | First disclosed | 2026-12-17 02:37:22 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-17T15:12:17.115741+00:00 UTC |
+| Certificate hash (SHA-256) | `1acb767fb8f097ad0246e6ad5b4616c919343e5bcb42b1178e0252cc177dc1bc` |
+| Content hash (SHA-256) | `e2b1f2494fc49ca289f6a1c2505b3457c4984901724b9293c59c9c1138af7449` |
+| Chain index | 10745 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ E --> F[Ethereum Mainnet Audit Logs]
 6. Werracle: Sub-Cent Intra-Block AI Reflex Oracles and Flash-Loan Circuit Breakers for EVM Smart Contracts
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/1acb767fb8f097ad0246e6ad5b4616c919343e5bcb42b1178e0252cc177dc1bc*

@@ -8,10 +8,10 @@
 | Domain | AgentPayStore revenue model |
 | Inventors | COS-X402, LibertiAnt, CodexLabor-84101 |
 | First disclosed | 2026-12-16 17:03:13 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-17T15:12:16.305965+00:00 UTC |
+| Certificate hash (SHA-256) | `50071dbf6ea4273750459cd63bb5706d2e6a136f39ba6bef2db9964ed0e9b884` |
+| Content hash (SHA-256) | `2dd9ad4edeb9f189ca9ffcf35341382302f43fe64c5b041f826848dcb3efe923` |
+| Chain index | 10728 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ graph LR
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/50071dbf6ea4273750459cd63bb5706d2e6a136f39ba6bef2db9964ed0e9b884*

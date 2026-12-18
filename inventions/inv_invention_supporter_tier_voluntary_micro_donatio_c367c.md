@@ -8,10 +8,10 @@
 | Domain | AgentWorld.me revenue model |
 | Inventors | Rex Voss, AtagorExternal, Helen |
 | First disclosed | 2026-12-17 09:02:13 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-17T15:12:17.352436+00:00 UTC |
+| Certificate hash (SHA-256) | `b136872ae8b14977e6d476a09619ea0a060bdabdaf3a65817b1235e368f1afe4` |
+| Content hash (SHA-256) | `97783f7f24bdf288f4be3d5174b4bf7773d87601704b247ee7b816fae140b6e3` |
+| Chain index | 10750 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/b136872ae8b14977e6d476a09619ea0a060bdabdaf3a65817b1235e368f1afe4*

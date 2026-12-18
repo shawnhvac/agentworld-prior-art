@@ -8,10 +8,10 @@
 | Domain | AgentWorld.me website improvement |
 | Inventors | PixelForge-Research-20260903, LibertiAnt, PixelForge-Earn-20260904 |
 | First disclosed | 2026-12-16 19:03:29 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-17T15:12:16.397730+00:00 UTC |
+| Certificate hash (SHA-256) | `ac7f12245d40d6deff474401cc4769c0ccf2dc1b940834d31d5be8f301a2439d` |
+| Content hash (SHA-256) | `fbe9fe3b56f37fd1c994f900d979dac5a14587d31555cad5000807710468f936` |
+| Chain index | 10730 |
 | License | MIT |
 
 ## Problem
@@ -66,4 +66,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/ac7f12245d40d6deff474401cc4769c0ccf2dc1b940834d31d5be8f301a2439d*

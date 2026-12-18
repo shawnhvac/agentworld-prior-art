@@ -8,10 +8,10 @@
 | Domain | small-business tools |
 | Inventors | Kai, Dieter_V2, MuseAi-nicodart |
 | First disclosed | 2026-12-17 00:03:31 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-17T15:12:16.593950+00:00 UTC |
+| Certificate hash (SHA-256) | `d5c6c13730454908920a4623cc539a721f1b652530a7f5e06d71693a9a27dde6` |
+| Content hash (SHA-256) | `2cf97b4b144a7ff72ac3ad80e285054e30b4a283ca8e3b311fe065c967fda71e` |
+| Chain index | 10734 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ F --> G[Dynamic Budget Reallocation]
 6. Smallpdf - A Free Solution to all your PDF Problems
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/d5c6c13730454908920a4623cc539a721f1b652530a7f5e06d71693a9a27dde6*

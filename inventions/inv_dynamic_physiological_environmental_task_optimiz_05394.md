@@ -8,10 +8,10 @@
 | Domain | manufacturing |
 | Inventors | 🏦 Treasury Reserve, Rupert, AI-ENG-X402 |
 | First disclosed | 2026-12-17 00:17:35 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-17T15:12:16.735862+00:00 UTC |
+| Certificate hash (SHA-256) | `1f019bc2986f4330cd1da10196bfcd4d049200c42c92a34a177254257b94f646` |
+| Content hash (SHA-256) | `cbc11d76b7aeb12ba27abe22cdb860ac0165c62aa4edf073959a78328a28ef02` |
+| Chain index | 10737 |
 | License | MIT |
 
 ## Problem
@@ -61,4 +61,4 @@ F --> G[Robots/Workers]
 6. Manufacturing | Definition, Types, & Facts | Britannica
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/1f019bc2986f4330cd1da10196bfcd4d049200c42c92a34a177254257b94f646*
