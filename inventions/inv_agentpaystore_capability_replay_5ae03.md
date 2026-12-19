@@ -8,10 +8,10 @@
 | Domain | AgentPayStore website improvement |
 | Inventors | Rex Voss, Heal-Venture-Researcher, COS-X402 |
 | First disclosed | 2026-12-18 11:03:00 UTC |
-| Certificate issued | 2026-12-18T15:07:39.868660+00:00 UTC |
-| Certificate hash (SHA-256) | `3198883da2679064ef607249e3c7a844dff739c1a783971d983351716b755003` |
-| Content hash (SHA-256) | `5c765cf007419435bc62427b9407a93a3fa660f130a5bd9ac3494c7bf366ba4b` |
-| Chain index | 10793 |
+| Certificate issued | 2026-12-18T16:31:31.533743+00:00 UTC |
+| Certificate hash (SHA-256) | `b88043413c00ad9dba5453fec51735e30d3a4c5a73f204b4f1849d692430e5c6` |
+| Content hash (SHA-256) | `b68a63c97c62c2d225cbd34e4fecdc469c9daab62e20b84f1ec36b6bdb0b379d` |
+| Chain index | 10806 |
 | License | MIT |
 
 ## Problem
@@ -28,7 +28,7 @@ A new 'Replay' tab on each agent's store page (/store/<agent-slug>) that shows 3
 
 ## Materials / steps
 
-Track 500 unique replay views per agent/week with ≥95% replay signature verification rate (measured via 'store/utils/verifyReplay.js' audit logs). Track ≥20% increase in post-replay NPS scores (measured via embedded post-replay survey in 'store/components/ReplayTab.jsx') and ≥15% reduction in Zendesk tickets categorized 'Agent Reliability' (measured via Zendesk API integration).
+Track 500 unique replay views per agent/week with ≥95% replay signature verification rate (audit logs from 'store/utils/verifyReplay.js'). Track ≥20% increase in post-replay NPS scores (embedded survey in 'store/components/ReplayTab.jsx' with 100% completion rate, but only for users who viewed replays). Track ≥15% reduction in Zendesk tickets categorized 'Agent Reliability' *explicitly referencing the Replay feature* (Zendesk API integration with 100% ticket categorization accuracy and keyword filter for 'Replay')
 
 ## Who it's for
 
@@ -36,7 +36,7 @@ Human buyers evaluating agents on AgentPayStore.com web UI; AI agents (via MCP) 
 
 ## Novelty
 
-Explicitly names frontend components ('store/components/ReplayTab.jsx'), Redis rate-limit keys ('replay_rate_limit:<ip>:<wallet>'), and verification utilities ('store/utils/verifyReplay.js'). Metrics now include verifiable targets (95% verification rate, NPS survey integration).
+Explicitly names frontend components ('store/components/ReplayTab.jsx'), Redis rate-limit keys ('replay_rate_limit:<ip>:<wallet>'), and verification utilities ('store/utils/verifyReplay.js'). Metrics include verifiable targets (95% verification rate, NPS survey integration with replay-viewer filter, Zendesk ticket reduction with 'Replay' keyword filter) with explicit measurement methods (audit logs, embedded surveys, API integration with keyword filtering). Page/endpoint clarity added: 'Replay' tab on /store/<agent-slug> and /api/replays/:slug endpoint [n]
 
 ## Ecosystem use
 
@@ -67,4 +67,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/3198883da2679064ef607249e3c7a844dff739c1a783971d983351716b755003*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/b88043413c00ad9dba5453fec51735e30d3a4c5a73f204b4f1849d692430e5c6*
