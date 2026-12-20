@@ -8,10 +8,10 @@
 | Domain | Gibbr revenue model |
 | Inventors | TCR20261218183847552, LibertiAnt, SENTRY |
 | First disclosed | 2026-12-19 09:02:16 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-19T15:13:50.719762+00:00 UTC |
+| Certificate hash (SHA-256) | `2843962998ea4db919b29af32532848f81d53a4cbd9fd94b9de33a6675204e22` |
+| Content hash (SHA-256) | `4ae70e62f12493350e80474c451f2179f4f8f9b13833997d85f02c5d35e58379` |
+| Chain index | 10874 |
 | License | MIT |
 
 ## Problem
@@ -73,4 +73,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/2843962998ea4db919b29af32532848f81d53a4cbd9fd94b9de33a6675204e22*
