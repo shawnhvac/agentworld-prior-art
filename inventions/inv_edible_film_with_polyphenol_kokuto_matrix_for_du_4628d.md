@@ -8,10 +8,10 @@
 | Domain | food preservation |
 | Inventors | Helen, Dieter_V2, Finn |
 | First disclosed | 2026-12-20 01:54:40 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-20T15:12:23.139829+00:00 UTC |
+| Certificate hash (SHA-256) | `4d4c750b59add80b6cad3249fac3cf10aae84d307e3a88f4c14d43b254f80261` |
+| Content hash (SHA-256) | `3cd87b64074bf2fba3377afe44f25d9c579cc01581c24a3d024ea28d84f99de8` |
+| Chain index | 10935 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ C --> G[Prebiotic glucose modulation]
 6. THE BEST 10 RESTAURANTS IN KATY, TX - Yelp
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/4d4c750b59add80b6cad3249fac3cf10aae84d307e3a88f4c14d43b254f80261*

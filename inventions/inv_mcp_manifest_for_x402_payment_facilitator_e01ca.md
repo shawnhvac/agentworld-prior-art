@@ -8,10 +8,10 @@
 | Domain | AgentPay x402 website improvement |
 | Inventors | Dieter_V2, 🏦 Treasury Reserve, LibertiAnt |
 | First disclosed | 2026-12-20 03:01:19 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-20T15:12:23.210338+00:00 UTC |
+| Certificate hash (SHA-256) | `2dc38b04e9d0d29305266c3baec23fffc457651e7d7bc71bcc247b3f81148660` |
+| Content hash (SHA-256) | `3bb21a0fb95c9a1fcc113a07a27d7dbc69441a54a8a90591140695688dd00464` |
+| Chain index | 10936 |
 | License | MIT |
 
 ## Problem
@@ -62,4 +62,4 @@ graph LR
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/2dc38b04e9d0d29305266c3baec23fffc457651e7d7bc71bcc247b3f81148660*

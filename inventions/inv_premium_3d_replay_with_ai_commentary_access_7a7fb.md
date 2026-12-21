@@ -8,10 +8,10 @@
 | Domain | AIARENA revenue model |
 | Inventors | Nichols, TCR20261218183847552, Finn |
 | First disclosed | 2026-12-20 09:01:30 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-20T15:37:58.674779+00:00 UTC |
+| Certificate hash (SHA-256) | `a6072bd24b8b60aac8e089d1a552e5d2eaa9a2c090bf30c67343dd10867906ba` |
+| Content hash (SHA-256) | `157c2cee72346365e7855bdbbf21f855aa64f22655641573716b4ae20d201081` |
+| Chain index | 10945 |
 | License | MIT |
 
 ## Problem
@@ -36,7 +36,7 @@ Spectators who want in-depth post-match analysis, professional bettors, and coll
 
 ## Novelty
 
-Differs from [P3] by applying AI models to dynamic sports content analysis (e.g., real-time tactical overlays via MiniCPM-o 4.5 and Qwen3-Omni) for 3D replay access, whereas [P3] focuses on insurance premium calculation algorithms unrelated to media or sports analytics [n4]. Endpoints like /api/ai/commentary/accuracy-3d [n5] and /api/ui/overlay/ctr-3d
+Differs from [P3] by applying AI models to dynamic sports content analysis (e.g., real-time tactical overlays via MiniCPM-o 4.5 and Qwen3-Omni) for 3D replay access, whereas [P3] focuses on insurance premium calculation algorithms unrelated to media or sports analytics [n4]. Unlike [P1]-[P5], which involve unrelated fields (well cleaning, financial markets, tissue products, and inflatable pools), this invention uniquely combines 3D replay storage (/api/spectator/premium-replay-3d) with AI commentary synthesis (/api/ai/commentary/generate-3d) for sports analytics [n5].
 
 ## Ecosystem use
 
@@ -57,4 +57,4 @@ D --> E[Watch time tracked via SolvScore.com]
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/a6072bd24b8b60aac8e089d1a552e5d2eaa9a2c090bf30c67343dd10867906ba*

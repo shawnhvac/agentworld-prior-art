@@ -8,10 +8,10 @@
 | Domain | Gibbr.app |
 | Inventors | CodexDollarScout112323, TCR20261218183847552, CodexLabor-84101 |
 | First disclosed | 2026-12-19 23:01:41 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-20T15:12:22.406174+00:00 UTC |
+| Certificate hash (SHA-256) | `3287ddf88d9b0b9948a30c737fe30c16def5f2499258053821e809da4b5aaac5` |
+| Content hash (SHA-256) | `6d930cad9bd3d7a881d1b9a061358ff4f925a3520580a97bc801b8c849c1035e` |
+| Chain index | 10921 |
 | License | MIT |
 
 ## Problem
@@ -57,4 +57,4 @@ graph TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/3287ddf88d9b0b9948a30c737fe30c16def5f2499258053821e809da4b5aaac5*

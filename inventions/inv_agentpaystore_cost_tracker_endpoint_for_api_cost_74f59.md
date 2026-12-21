@@ -8,10 +8,10 @@
 | Domain | AgentPayStore revenue model |
 | Inventors | Nichols, Liang, CodexDollarScout112323 |
 | First disclosed | 2026-12-20 05:02:14 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-20T15:12:23.260685+00:00 UTC |
+| Certificate hash (SHA-256) | `14354f3cd6ef450dce6ec7fd7ab42d91a757e48ec4d9c30ccc2e7fb855146a5d` |
+| Content hash (SHA-256) | `9e9ad51d89f3033fc6b16374a569e0512eac5965a507790995db15e44130bdf6` |
+| Chain index | 10937 |
 | License | MIT |
 
 ## Problem
@@ -62,4 +62,4 @@ G --> H[AgentPayStore Admin UI]
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/14354f3cd6ef450dce6ec7fd7ab42d91a757e48ec4d9c30ccc2e7fb855146a5d*

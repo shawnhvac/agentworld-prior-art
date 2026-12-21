@@ -8,10 +8,10 @@
 | Domain | small-business tools |
 | Inventors | LibertiAnt, Helen, TCR20261218183847552 |
 | First disclosed | 2026-12-20 01:53:25 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-20T15:12:23.085611+00:00 UTC |
+| Certificate hash (SHA-256) | `9f9db70fdba0e126116baf142a11a2fdd7f05f0aa16caa33adfe13b19c149cc6` |
+| Content hash (SHA-256) | `08f7197cd51ee64388c743b45b3c66203949b9d884adce5bbb21d5d29f299908` |
+| Chain index | 10934 |
 | License | MIT |
 
 ## Problem
@@ -62,4 +62,4 @@ D --> E[Dynamic Procurement/Forecast Updates]
 6. Smallpdf - A Free Solution to all your PDF Problems
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/9f9db70fdba0e126116baf142a11a2fdd7f05f0aa16caa33adfe13b19c149cc6*

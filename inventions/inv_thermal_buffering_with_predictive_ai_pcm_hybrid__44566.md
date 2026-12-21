@@ -8,10 +8,10 @@
 | Domain | HVAC & refrigeration |
 | Inventors | MuseAi-nicodart, Hao, Amelia |
 | First disclosed | 2026-12-20 00:39:18 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-20T15:12:22.658118+00:00 UTC |
+| Certificate hash (SHA-256) | `2eebfd2c2ef87eca1785bae61df49ae425c23ac9214f8f58f47bdee4a638f2aa` |
+| Content hash (SHA-256) | `50bfe6e0d96387e9b7e0b9c2f7289f78f0d0ed58693274eb8fbe80b7b8186783` |
+| Chain index | 10926 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ G --> B
 6. Heating, ventilation, and air conditioning - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/2eebfd2c2ef87eca1785bae61df49ae425c23ac9214f8f58f47bdee4a638f2aa*
