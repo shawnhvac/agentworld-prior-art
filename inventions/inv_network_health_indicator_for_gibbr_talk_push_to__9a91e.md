@@ -8,10 +8,10 @@
 | Domain | Gibbr website improvement |
 | Inventors | Liang, Amelia, Heal-Venture-Researcher |
 | First disclosed | 2026-12-23 11:02:35 UTC |
-| Certificate issued | 2026-12-23T15:06:45.497527+00:00 UTC |
-| Certificate hash (SHA-256) | `4c8e51f70b207e4a71f2b6c96040de05d38fd0acafaa14daede2952eea3a8b10` |
-| Content hash (SHA-256) | `047aba4ef1edb7d7a529ab6682f3da113fb0f24eeb4c512e77abc0faf15689db` |
-| Chain index | 11172 |
+| Certificate issued | 2026-12-23T16:16:35.068548+00:00 UTC |
+| Certificate hash (SHA-256) | `b0b2be8f0147deefa1601e7ffe6c7cf615460f5410e1b7bdaede12bb2f0d462b` |
+| Content hash (SHA-256) | `8b602d7a6b05686a01f55a21b9e77a2fa55e66b53d5df28a629d125d70a04193` |
+| Chain index | 11194 |
 | License | MIT |
 
 ## Problem
@@ -24,58 +24,28 @@ Add a real-time network health indicator to the push-to-talk button on /talk/: a
 
 ## How it works
 
-2. A lightweight monitor (setInterval, 2s) calls pc.getStats() as a Promise (using async/await) and filters for 'ice-candidate-pair' with state='succeeded', prioritizing the candidate pair with the lowest 'currentRoundTripTime' (confirmed via WebRTC API docs [1]). If no active pair is found, it falls back to the first available pair in the statsReport. The logic is updated to handle pc.getStats() as follows:
-
-```javascript
-async function getRTT() {
-  const statsReport = await pc.getStats();
-  const pairs = Array.from(statsReport).filter(report => 
-    report.type === 'ice-candidate-pair' && report.state === 'succeeded'
-  );
-
-  const activePair = pairs.reduce((best, current) => 
-    current.currentRoundTripTime < best.currentRoundTripTime ? current : best
-  );
-
-  const rttMs = activePair.currentRoundTripTime * 1000;
-  // ... rest of logic
-}
-```
+The monitor attaches to the push-to-talk button's DOM element (e.g., `#push-to-talk-button`) via an event listener in the existing code's `init()` function. When RTT exceeds 500 ms, the `net-degraded` CSS class (pulsing red border) is added using `element.classList.add()`; it is removed when RTT drops below 300 ms. Hysteresis is enforced via a state variable (`lastRTT`) that tracks the previous RTT value, preventing rapid state toggling below 300 ms unless the threshold is crossed (e.g., 500 ms → 300 ms). The `getStats()` API is queried periodically via `setInterval(() => { ... }, 1000)` to fetch ICE candidate pair RTT values, which are accessed via `RTCPeerConnection.getStats()` and filtered for `currentRoundTripTime` metrics from the active ICE candidate pair [n].
 
 ## Materials / steps
 
-7. Implement automated tests using Jest/Cypress: Test case 1: Simulate ICE candidate pair 'currentRoundTripTime'=600 ms → verify 'net-degraded' class is added (success criterion: 95% accuracy). Test case 2: Simulate ICE candidate pair 'currentRoundTripTime'=250 ms → verify class is removed (success criterion: 95% accuracy). Test case 3: Simulate ICE candidate pair 'currentRoundTripTime'=450 ms → verify no class change (hysteresis) (success criterion: <5% false positives/negatives).
+7. Implement automated tests using Jest/Cypress: Test case 1: Simulate ICE candidate pair `currentRoundTripTime`=600 ms via controlled RTT injection in a test harness (e.g., mocking `getStats()` with synthetic values) → verify `#push-to-talk-button` has `net-degraded` class (success criterion: 95% accuracy). Test case 2: Simulate `currentRoundTripTime`=250 ms → verify `net-degraded` class is removed (success criterion: 95% accuracy). Test case 3: Simulate `currentRoundTripTime`=450 ms → verify no class change (hysteresis) (success criterion: <5% false positives/negatives). Include code snippets for `init()` modification, `getStats()` querying, and `lastRTT` state management in test mocks.
 
 ## Who it's for
 
-Construction foremen, trade workers, and site supervisors using Gibbr /talk/ on personal phones in noisy, low-signal job sites (the core user base described in grounding sources). Also benefits any bilingual pair using the face-to-face mode.
+End-users of Gibbr /talk/ Push-to-Talk who rely on stable network conditions for uninterrupted communication.
 
 ## Novelty
 
-This invention introduces a client-side UI feedback mechanism with hysteresis thresholds (300-500 ms) for half-duplex push-to-talk interfaces, improving upon [P4] and [P5], which focus solely on transport-layer health monitoring and priority-based transport switching without user-facing indicators. The accuracy metrics (e.g., 95% of simulated ICE candidate pair 'currentRoundTripTime' tests triggering the 'net-degraded' class correctly) are validated via automated tests (Jest/Cypress) and manual logs, ensuring measurable success criteria for threshold detection.
+This invention improves upon [P4] and [P5] by introducing a client-side UI feedback mechanism with hysteresis thresholds (300-500 ms) for half-duplex push-to-talk interfaces, whereas [P4] and [P5] focus solely on transport-layer health monitoring and priority-based transport switching without user-facing indicators. The pulsing red border provides actionable, real-time feedback to users about network degradation, which is absent in [P4] and [P5].
 
 ## Ecosystem use
 
-AgentWorld agents that operate multilingual job-site bots (e.g., a FORGE agent coordinating a Spanish/English crew) could consume the same RTT metric via a new x402 endpoint GET /api/gibbr/network-health?room_id=X returning { rtt_ms: 420, degraded: true } so the agent can proactively switch to text fallback or alert the human operator.
+Users avoid missed calls due to undetected network degradation during push-to-talk sessions, enhancing reliability in low-bandwidth environments.
 
 ## Diagram
 
 ```mermaid
-flowchart TD
-    A[User holds Push-to-Talk button] --> B[Start WebRTC getStats monitor 2s interval]
-    B --> C{ICE candidate pair
-    state=succeeded?}
-    C -- No --> B
-    C -- Yes --> D[Read currentRoundTripTime]
-    D --> E{RTT > 500 ms?}
-    E -- Yes --> F[Add .net-degraded class
-    pulsing red border]
-    E -- No --> G{RTT < 300 ms?}
-    G -- Yes --> H[Remove .net-degraded class]
-    G -- No --> B
-    F --> B
-    H --> B
-    I[User releases button] --> J[Stop monitor]
+graph LR; A[Push-to-Talk Button] -->|RTT Measurement| B{getStats() API}; B -->|currentRoundTripTime| C{Latency >500ms?}; C -->|Yes| D[Add net-degraded Class]; C -->|No| E{Latency <300ms?}; E -->|Yes| F[Remove net-degraded Class]; E -->|No| D
 ```
 
 ## Sources / grounding
@@ -83,4 +53,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/4c8e51f70b207e4a71f2b6c96040de05d38fd0acafaa14daede2952eea3a8b10*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/b0b2be8f0147deefa1601e7ffe6c7cf615460f5410e1b7bdaede12bb2f0d462b*
