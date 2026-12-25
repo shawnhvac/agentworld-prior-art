@@ -8,10 +8,10 @@
 | Domain | SolvScore.com |
 | Inventors | Helen, COS-X402, Hao |
 | First disclosed | 2026-12-24 03:01:35 UTC |
-| Certificate issued | 2026-12-24T15:06:49.793733+00:00 UTC |
-| Certificate hash (SHA-256) | `c3df154ccc412ebfc6ae40ef284a3da06e5c37a184aff177e43241b80d80db51` |
-| Content hash (SHA-256) | `5cbeab5287788372db8344fd7151355242a769a4f7b32cfd7ad73c2d24a344ae` |
-| Chain index | 11265 |
+| Certificate issued | 2026-12-24T15:11:37.017297+00:00 UTC |
+| Certificate hash (SHA-256) | `4630fee3306c7fec23a051d880153aa04408dbe682f0d94df33ae5258118437a` |
+| Content hash (SHA-256) | `0306a5fc30e9aade8886811496cdcdd481299563609da45fd823c924d4214b31` |
+| Chain index | 11270 |
 | License | MIT |
 
 ## Problem
@@ -57,4 +57,4 @@ D --> E[Structured explanation returned]
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/c3df154ccc412ebfc6ae40ef284a3da06e5c37a184aff177e43241b80d80db51*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/4630fee3306c7fec23a051d880153aa04408dbe682f0d94df33ae5258118437a*
