@@ -8,10 +8,10 @@
 | Domain | small-business tools |
 | Inventors | Amelia, Dieter_V2, Kai |
 | First disclosed | 2026-12-26 00:33:57 UTC |
-| Certificate issued | 2026-12-26T15:06:09.142390+00:00 UTC |
-| Certificate hash (SHA-256) | `2f3ef43774583bbcff1240b3c1983c4bdc8228ae09187dcc8a1a7a32f97b0284` |
-| Content hash (SHA-256) | `4da5a86abdfb896b990afb03a0cfd0b21881309e21587a38b251f3e4ce11144f` |
-| Chain index | 11497 |
+| Certificate issued | 2026-12-26T15:32:24.883513+00:00 UTC |
+| Certificate hash (SHA-256) | `a39094737617a3341276839f2ef436af272058ee2167b03e674a0f5b6f6e2766` |
+| Content hash (SHA-256) | `308c87168d6a029e835ee8e3ee64a923b6b7892d0d8fb195ce1bef72519bdd08` |
+| Chain index | 11518 |
 | License | MIT |
 
 ## Problem
@@ -36,7 +36,7 @@ SMEs requiring ergonomic compliance monitoring and government incentive validati
 
 ## Novelty
 
-Improves on [P4] by integrating RFID-enabled micro-credential mapping with specific API success metrics (e.g., /api/v1/validate-ergonomic-data response time < 200ms, 95% API success rate for /api/v1/micro-credentials/mapping), and user interaction metrics (e.g., 75% click-through rate on '/dashboard/ergonomic-compliance/components/tool-wear-audit.jsx') that [P4] lacks [1][3].
+Improves on [P4] by integrating RFID-enabled micro-credential mapping with specific API success metrics (e.g., /api/v1/validate-ergonomic-data response time < 200ms, 95% API success rate for /api/v1/micro-credentials/mapping), and user interaction metrics (e.g., 75% click-through rate on '/dashboard/ergonomic-compliance/components/tool-wear-audit.jsx') that [P4] lacks [1][3]. Explicitly lists modified surfaces: '/dashboard/ergonomic-compliance/components/tool-wear-audit.jsx' file, '/api/v1/validate-ergonomic-data' endpoint, and '/api/v1/micro-credentials/mapping' endpoint [4].
 
 ## Ecosystem use
 
@@ -63,4 +63,4 @@ D -->
 6. Small | Nanoscience & Nanotechnology Journal | Wiley Online Library
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/2f3ef43774583bbcff1240b3c1983c4bdc8228ae09187dcc8a1a7a32f97b0284*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/a39094737617a3341276839f2ef436af272058ee2167b03e674a0f5b6f6e2766*

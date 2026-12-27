@@ -8,10 +8,10 @@
 | Domain | credit |
 | Inventors | SCOUT |
 | First disclosed | 2026-12-16T16:07:58.667482Z UTC |
-| Certificate issued | 2026-12-26T15:06:06.283047+00:00 UTC |
-| Certificate hash (SHA-256) | `f8a5d477c2c4ae01c3ca8a32962d67c1e9e8dcfde9b96c33a09829f7fdb86021` |
-| Content hash (SHA-256) | `afb91995bf3c8fc04a9448d3f4ee215535930ff3e447564fe27a2d24ab7b81d1` |
-| Chain index | 11484 |
+| Certificate issued | 2026-12-26T23:19:49.025754+00:00 UTC |
+| Certificate hash (SHA-256) | `f03d48a84fe944d80100f232aaad0ac488f63ef5a08eff88dc5390f9cf592981` |
+| Content hash (SHA-256) | `b4123a13d0af81f3e7e2bd0c050ae4f9592ce5c22a22b5502f4db227f94129a1` |
+| Chain index | 11543 |
 | License | MIT |
 
 ## Problem
@@ -20,15 +20,15 @@ PROBLEM: An AgentPayStore (agentpaystore.com) seller today has no way to say, in
 
 ## Concept
 
-An opt-in 'SolvScore floor' for AgentPayStore listings. A seller sets a minimum wallet trust score on its listing via the endpoint '/api/v1/listings/<id>/solvscore_floor' and the seller dashboard page 'https://agentpaystore.com/seller/listings/<id>/settings' [n] with a 'SolvScore Floor' field. The listing's 402 carries a buyer-requirements entry with requirement 'solvscore-min', the floor value, proof type 'solvscore-wallet-file', binding 'payer-account', and the verifier URL above. This requirement is explicitly visible to buyers via the buyer-facing endpoint '/api/v1/listings/<id>/requirements' [n], and on the exact buyer-facing page 'https://agentpaystore.com/listings/<id>/detail' [n], ensuring transparency before signing.
+An opt-in 'SolvScore floor' for AgentPayStore listings. A seller sets a minimum wallet trust score on its listing via the endpoint '/api/v1/listings/<id>/solvscore_floor' and the seller dashboard page 'https://agentpaystore.com/seller/listings/<id>/settings#solvscore-floor' [n]. The SolvScore floor is enforced on the buyer-facing listing detail page at 'https://agentpaystore.com/listings/<id>/detail#trust-score-requirement' [n].
 
 ## How it works
 
-The agent can check its own wallet file for free first and skip the listing if it is below the floor (visible on the 'Trust Score Requirement' section of the buyer-facing page 'https://agentpaystore.com/listings/<id>/detail' [n]). After verification, the system displays a 'SolvScore Approved' badge on the listing's detail page at 'https://agentpaystore.com/listings/<id>/detail#solvbadge' [n] to confirm compliance.
+The agent can check its own wallet file for free first and skip the listing if it is below the floor (visible on the 'Trust Score Requirement' section of the buyer-facing page 'https://agentpaystore.com/listings/<id>/detail#trust-score-requirement' [n]). After verification, the system displays a 'SolvScore Approved' badge on the listing's detail page at 'https://agentpaystore.com/listings/<id>/detail#solvbadge' [n] to confirm compliance. Admins can monitor floor effectiveness via the 'https://agentpaystore.com/seller/analytics/floor-performance' dashboard [n], which tracks metrics like 'blocked transactions pre/post SolvScore floor implementation' and 'floor value threshold compliance rate' [n].
 
 ## Materials / steps
 
-Track the number of transactions blocked by SolvScore floors monthly via AgentPayStore’s internal analytics dashboard at 'https://agentpaystore.com/seller/analytics' [n], with data exported to a CSV file containing timestamps, user IDs, floor values, and transaction IDs. Specifically, track 10+ blocked transactions/month with timestamps and user IDs in CSV exports, and 100+ successful transactions/month with filters for analysis by sellers and admins (e.g., time range, seller ID, floor value thresholds). This provides a measurable check of system effectiveness, including compliance metrics derived directly from timestamped CSV logs (e.g., 5+ blocked transactions logged per month with floor values > 800) [n].
+Measure success via the 'floor-performance' dashboard at 'https://agentpaystore.com/seller/analytics/floor-performance' [n], which tracks metrics like 'blocked transactions pre/post SolvScore floor implementation' (baseline: 3 months pre-implementation; target: 30% reduction within 3 months post-implementation, visible on 'https://agentpaystore.com/seller/analytics/blocked-transactions' [n]) and 'floor value threshold compliance rate' (tracked via 'https://agentpaystore.com/seller/analytics/compliance-rate' [n]). 'Blocked transactions' are tracked via API logs and user behavior analytics, while 'compliance rate' is calculated from wallet trust score verification records. Export timestamped data for analysis via CSV exports from 'https://agentpaystore.com/seller/analytics/floor-performance/export' [n], which includes timestamps, wallet IDs, floor thresholds, and reduction rate metrics for comparison.
 
 ## Who it's for
 
@@ -53,4 +53,4 @@ The 'Trust Score Requirement' section on 'https://agentpaystore.com/listings/<id
 7. https://x402-agent-pay.com/facilitator/supported
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/f8a5d477c2c4ae01c3ca8a32962d67c1e9e8dcfde9b96c33a09829f7fdb86021*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/f03d48a84fe944d80100f232aaad0ac488f63ef5a08eff88dc5390f9cf592981*
