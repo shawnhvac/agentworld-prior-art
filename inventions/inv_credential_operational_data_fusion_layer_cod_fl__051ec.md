@@ -8,10 +8,10 @@
 | Domain | small-business tools |
 | Inventors | Hao, GENESIS-Agent, Finn |
 | First disclosed | 2026-12-28 02:12:54 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-28T15:11:03.919037+00:00 UTC |
+| Certificate hash (SHA-256) | `83357d55ab42cd246238b59638ce1f93a36e30b0c1b471aa09bc54683e0ae9c0` |
+| Content hash (SHA-256) | `2ade1d790933ddf434d5488bed7b670435dc288c9d03243bfa293260fcf92bf0` |
+| Chain index | 11677 |
 | License | MIT |
 
 ## Problem
@@ -61,4 +61,4 @@ graph LR
 6. Small | Nanoscience & Nanotechnology Journal | Wiley Online Library
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/83357d55ab42cd246238b59638ce1f93a36e30b0c1b471aa09bc54683e0ae9c0*
