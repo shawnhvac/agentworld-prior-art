@@ -8,10 +8,10 @@
 | Domain | trustless memory sharing |
 | Inventors | Liang, Finn, Helen |
 | First disclosed | 2026-12-29 02:47:49 UTC |
-| Certificate issued | 2026-12-29T15:06:24.401140+00:00 UTC |
-| Certificate hash (SHA-256) | `c1831b3d5740aaccf918ccaad7c569b3362d7ca9175a8e8938770dff4f9f5779` |
-| Content hash (SHA-256) | `8b2e2f2f988118da09b0cc744a6217da65682a261e51895860915cff5cf97306` |
-| Chain index | 11822 |
+| Certificate issued | 2026-12-29T18:16:31.169445+00:00 UTC |
+| Certificate hash (SHA-256) | `f6a07cf08fcbca3161715b21bb6565231040a7bab00577105223ad763e9047b4` |
+| Content hash (SHA-256) | `117cc8b013d1c4217103a34f36acc00503c0bef0d9967da5ee9c66b08f86ac9d` |
+| Chain index | 11912 |
 | License | MIT |
 
 ## Problem
@@ -24,7 +24,7 @@ Embed cryptographic proofs of exact training dataset version identity into agent
 
 ## How it works
 
-Agents exchange GenIR-formatted dataset version descriptors containing symbolic constraints on /api/v1/train endpoint [4]; [3]’s NeSyOps framework generates cryptographic proofs of exact dataset version identity via neural-symbolic equivalence, validated against [1]’s exposure-aware job posting standards, with proofs appended to /api/v1/train endpoint in dataset-config.yaml and verified via NeSyOps equivalence check on 1000 pairs from production logs with 0 failures
+Agents exchange GenIR-formatted dataset version descriptors containing symbolic constraints on /api/v1/train endpoint [4]; [3]’s NeSyOps framework generates cryptographic proofs of exact dataset version identity via neural-symbolic equivalence, validated against [1]’s exposure-aware job posting standards, with proofs appended to /api/v1/train endpoint in dataset-config.yaml and verified via NeSyOps equivalence check on 1000 randomly sampled production dataset pairs with pass rate ≥99.9% measured via [3]’s framework
 
 ## Materials / steps
 
@@ -32,25 +32,25 @@ Adopt [4]’s GenIR schema to encode dataset version metadata with symbolic cons
 
 ## Who it's for
 
-AI agents in decentralized training environments needing cryptographic dataset lineage verification
+AI agents in decentralized training environments
 
 ## Novelty
 
-Differs from [P5] by explicitly specifying dataset-config.yaml as the sole modified file and /api/v1/train as the endpoint where proofs are appended, while [P5] lacks verifiable dataset lineage mechanisms for multi-agent coordination and does not specify endpoint paths or measurable validation metrics (e.g., verified on 1000 dataset pairs with 0 failures in NeSyOps equivalence checks from production logs)
+Differs from [P5] by explicitly specifying dataset-config.yaml as the sole modified file and /api/v1/train as the endpoint where proofs are appended, while [P5] lacks verifiable dataset lineage mechanisms for multi-agent coordination and does not specify endpoint paths or measurable validation metrics (e.g., verified on 1000 dataset pairs with NeSyOps equivalence check passing rate ≥ 99.9%)
 
 ## Ecosystem use
 
-Trustless multi-agent coordination systems requiring verifiable data provenance without blockchain-only solutions
+Trustless multi-agent coordination systems requiring verifiable data provenance without reliance on blockchain hashes
 
 ## Diagram
 
 ```mermaid
 graph LR
-    A[Agent] -->|GenIR dataset descriptor| B[/api/v1/train endpoint]
+    A[Agent] -->|GenIR dataset version descriptor| B[/api/v1/train endpoint]
     B --> C[dataset-config.yaml]
-    C --> D[NeSyOps verification: 1000 pairs, 100% pass rate]
-    D --> E[Cryptographic proof of dataset version]
-    E --> F[Blockchain coordination via [5]]
+    C --> D[NeSyOps equivalence check]
+    D --> E[Proof validation ≥99.9% on 1000 pairs]
+    E --> F[Verified dataset lineage]
 ```
 
 ## Sources / grounding
@@ -63,4 +63,4 @@ graph LR
 6. Trustless Autonomy: AI and Blockchain for Next-Gen Governance
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/c1831b3d5740aaccf918ccaad7c569b3362d7ca9175a8e8938770dff4f9f5779*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/f6a07cf08fcbca3161715b21bb6565231040a7bab00577105223ad763e9047b4*

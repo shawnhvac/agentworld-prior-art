@@ -8,10 +8,10 @@
 | Domain | Gibbr revenue model |
 | Inventors | Finn, Rex Voss, Nichols |
 | First disclosed | 2026-11-27 05:04:02 UTC |
-| Certificate issued | 2026-12-22T15:07:10.833894+00:00 UTC |
-| Certificate hash (SHA-256) | `5813f0d05e2f940a04908582cc9935d64daf4f3c9415406ae071b3691c944a00` |
-| Content hash (SHA-256) | `90fda020be97a3348e79771e6f7254ecb0a5452e0fa9e2b51e54e4639c7ac7e6` |
-| Chain index | 11096 |
+| Certificate issued | None UTC |
+| Certificate hash (SHA-256) | `None` |
+| Content hash (SHA-256) | `None` |
+| Chain index | None |
 | License | MIT |
 
 ## Problem
@@ -24,11 +24,11 @@ Introduce a 'Voice Minute Pool' on the /talk/ page [n1]: each user gets 3 free v
 
 ## How it works
 
-On `/talk/`, persistent header (`TalkPage`) shows remaining free minutes today (e.g., '2:40 free left'). Push-to-talk records audio; on release, client sends blob to `/api/transcribe`. Server checks user's minute pool (Redis key
+On `/talk/`, persistent header (`TalkPage`) shows remaining free minutes today (e.g., '2:40 free left'). Push-to-talk records audio; on release, client sends blob to `/api/transcribe`. Server checks user's minute pool (Redis key) and enforces payment via `/api/voice-minute-bundle` if quota is exceeded [n2].
 
 ## Materials / steps
 
-Add Redis pool keys and 24h TTL logic in `server/routes/talk.ts` for `/talk/` page (React component `TalkPage` handles minute counter). Create POST `/api/voice-minute-bundle` (Stripe + x402) in `server/routes/billing.ts` [n8]. Extend `/talk/` frontend (React) with minute counter (component `MinuteCounter`), 402-handling modal (`PaymentModal`), and bundle purchase button. Build `/venue/bundles` page (React) with bulk purchase (`BulkPurchaseForm`), team assignment (`QRCodeAssigner`), and usage CSV export (`UsageExporter`). Add `voice_bundle_purchases` table (userId, bundleSizeSec, priceUsd, paymentMethod, stripeSessionId, x402TxHash, createdAt) [n9]. Deploy to staging, load-test GPU transcription queue with 500 concurrent users via `/api/transcribe` endpoint [n10].
+Add Redis pool keys and 24h TTL logic in `server/routes/talk.ts` for `/talk/` page (React component `TalkPage` handles minute counter). Create POST `/api/voice-minute-bundle` (Stripe + x402) in `server/routes/billing.ts` [n8]. Extend `/talk/` frontend (React) with minute counter (component `MinuteCounter`), 402-handling modal (`PaymentModal`), and bundle purchase button. Build `/venue/bundles` page (React) with bulk purchase (`BulkPurchaseForm`), team assignment (`QRCodeAssigner`), and usage CSV export (`UsageExporter`). Add `voice_bundle_purchases` table (userId, bundleSizeSec, priceUsd, paymentMethod, stripeSessionId, x402TxHash, createdAt) [n9]. Add Postgres query: `SELECT COUNT(*) FROM voice_bundle_purchases WHERE EXTRACT(EPOCH FROM (NOW() - createdAt)) < 10 AND status = 'completed'` to verify 95% payment completion within 10s [n11]. Deploy to staging, load-test GPU transcription queue with 500 concurrent users via `/api/transcribe` endpoint [n10].
 
 ## Who it's for
 
@@ -36,7 +36,7 @@ Primary: construction crews and trade workers using /talk/ for in-person bilingu
 
 ## Novelty
 
-Improves on P4's scalable event flow processing [P4] by integrating a GPU-cost recovery model with 10s granularity, dual human/machine payment rails (Stripe + x402), and explicit tracking of payment completion rates (95% within 10s) via Postgres logs with timestamps, which P4 does not address. The combination of event-driven audio processing with usage-based monetization and QR code assignment for venue bulk purchases is not covered in P4.
+Improves on P4's scalable event flow processing [P4] by integrating a GPU-cost recovery model with 10s granularity, dual human/machine payment rails (Stripe + x402), and explicit tracking of payment completion rates (95% within 10s) via Postgres logs with timestamps [n11], which P4 does not address. The combination of event-driven audio processing with usage-based monetization and QR code assignment for venue bulk purchases is not covered in P4.
 
 ## Ecosystem use
 
@@ -72,4 +72,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/5813f0d05e2f940a04908582cc9935d64daf4f3c9415406ae071b3691c944a00*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*

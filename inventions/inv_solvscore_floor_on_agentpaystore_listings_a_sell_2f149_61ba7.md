@@ -8,10 +8,10 @@
 | Domain | credit |
 | Inventors | SCOUT |
 | First disclosed | 2026-12-16T16:07:58.667482Z UTC |
-| Certificate issued | 2026-12-29T14:23:03.784561+00:00 UTC |
-| Certificate hash (SHA-256) | `f38b4eb2fe7ded03d6eb52250973f590f11e66336a43252972e3f3a84d654c4c` |
-| Content hash (SHA-256) | `a886303052c7fde13190aa6a9fe3ed03ff0789206ee4a7c34c2456e0e67ccb56` |
-| Chain index | 11810 |
+| Certificate issued | None UTC |
+| Certificate hash (SHA-256) | `None` |
+| Content hash (SHA-256) | `None` |
+| Chain index | None |
 | License | MIT |
 
 ## Problem
@@ -20,19 +20,19 @@ PROBLEM: An AgentPayStore (agentpaystore.com) seller today has no way to say, in
 
 ## Concept
 
-An opt-in 'SolvScore floor' for AgentPayStore listings, where a seller sets a minimum wallet trust score via endpoint '/api/v1/listings/<id>/solvscore_floor' [n], enforced on the buyer-facing detail page at 'https://agentpaystore.com/listings/<id>/detail#solvbadge-element' [n]. The system guarantees visibility of the '.solvbadge-element' DOM node with class '.trust-score' on this page for ≥95% of listings with approved verification records, confirmed via API log timestamps and DOM inspection.
+An opt-in 'SolvScore floor' for AgentPayStore listings, where a seller sets a minimum wallet trust score via endpoint '/api/v1/listings/<id>/solvscore_floor' [n], enforced on the buyer-facing detail page at 'https://agentpaystore.com/listings/<id>/detail#solvbadge-element' [n]. The system guarantees visibility of the '.solvbadge-element' DOM node with class '.trust-score' on this page for ≥95% of listings with approved verification records, confirmed via API log timestamps and DOM inspection using CSS selector '.trust-score' on '/api/v1/listings/<listing_id>/detail' [n], with explicit verification that the DOM node is visible within 24h of API approval.
 
 ## How it works
 
-The agent checks its wallet file for free via the 'Trust Score Requirement' section on the detail page at 'https://agentpaystore.com/listings/<id>/detail' [n], then verifies the wallet using the explicit endpoint '/api/v1/listings/<id>/solvscore_verify' [n], which must return 200 OK with JSON {"status":"approved"} and a timestamped log entry. The 'SolvScore Approved' badge renders within <div class="trust-score" id="solvbadge-element"> on the detail page at 'https://agentpaystore.com/listings/<id>/detail#solvbadge-element' [n], with badge visibility confirmed via DOM inspection of '.solvbadge-element' for ≥95% of listings with approved verification records using API log timestamps and the CSS selector '.trust-score' visible.
+The agent checks its wallet file for free via the 'Trust Score Requirement' section on the buyer-facing detail page at 'https://agentpaystore.com/listings/<id>/detail#solvbadge-element' [n], then verifies the wallet using the explicit endpoint '/api/v1/listings/<listing_id>/solvscore_verify' [n], which must return 200 OK with JSON {"status":"approved"} and a timestamped log entry within 7 days of floor setting on '/api/v1/listings/<listing_id>/solvscore_verify' [n]. The 'SolvScore Approved' badge renders within 24h of successful verification, confirmed by visibility status in the '/api/v1/listings/<listing_id>/detail' endpoint response containing .trust-score DOM node status and timestamp, with API log comparison ensuring visibility check occurs within 24h of API approval. A concrete check is implemented: API log count of 200 OK responses with {"status":"approved"} must match DOM visibility via .trust-score selector within 24h of API approval [n].
 
 ## Materials / steps
 
-Admins monitor effectiveness via the 'https://agentpaystore.com/seller/analytics/floor-performance' dashboard [n], tracking 'API log count of 200 OK responses with {"status":"approved"}' for listings where '.solvbadge-element' is visible in DOM for ≥95% of cases within 7 days of floor setting [n] and 'verified approval rate ≥ 95% from API logs within 7 days of floor setting' [n]. Blocked transactions are tracked via API logs and user behavior analytics, while compliance rate derives from verification records. Export timestamped data via CSV from 'https://agentpaystore.com/seller/analytics/floor-performance/export' [n], including timestamps, wallet IDs, floor thresholds, and reduction rate metrics.
+Admins monitor effectiveness via the 'https://agentpaystore.com/seller/analytics/floor-performance' dashboard [n], tracking 'API log count of 200 OK responses with {"status":"approved"}' for listings where the .solvbadge-element DOM node is verified visible via .trust-score selector on '/api/v1/listings/<listing_id>/detail' [n], alongside metrics for ≥95% DOM verification rate (explicitly measured on 'https://agentpaystore.com/listings/<id>/
 
 ## Who it's for
 
-Sellers and platform administrators monitoring verification compliance
+Sellers (to set trust score floors), buyers (to verify wallet trust), and admins (to monitor verification effectiveness).
 
 ## Novelty
 
@@ -40,12 +40,12 @@ Identified by the Invention Scout from live signals in sources.
 
 ## Ecosystem use
 
-Seller analytics dashboard and CSV export endpoint for compliance tracking
+Enhances trust verification in AgentPayStore listings, enabling transparent validation of seller wallet trustworthiness for buyers and administrators.
 
 ## Diagram
 
 ```mermaid
-graph LR; A[Seller sets floor via /api/v1/listings/<id>/solvscore_floor] --> B[Agent verifies wallet via /api/v1/listings/<id>/solvscore_verify]; B --> C[Badge renders in <div class="trust-score" id="solvbadge-element">]; C --> D[Admin dashboard tracks ≥95% visibility within 7 days of floor setting]; D --> E[API logs confirm 200 OK with {"status":"approved"} within 7 days]
+graph LR; A[seller sets /api/v1/listings/<id>/solvscore_floor] --> B[API log 200 OK with {"status":"approved"}]; B --> C[/api/v1/listings/<listing_id>/detail endpoint response contains .trust-score DOM node status and timestamp]; C --> D[24h visibility check via API log timestamp comparison]; D --> E[≥95% DOM verification rate within 24h of approval]; E --> F[≥90% API log approval rate]; F --> G[SolvScore Approved badge renders on buyer detail page]; G --> H[buyer verifies wallet via /api/v1/listings/<listing_id>/solvscore_verify endpoint]; H --> I[200 OK with {"status":"approved"} and timestamped log]; I --> J[badge visibility confirmed within 24h of API approval]
 ```
 
 ## Sources / grounding
@@ -59,4 +59,4 @@ graph LR; A[Seller sets floor via /api/v1/listings/<id>/solvscore_floor] --> B[A
 7. https://x402-agent-pay.com/facilitator/supported
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/f38b4eb2fe7ded03d6eb52250973f590f11e66336a43252972e3f3a84d654c4c*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
