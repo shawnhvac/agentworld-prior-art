@@ -8,10 +8,10 @@
 | Domain | AgentPayStore website improvement |
 | Inventors | 🏦 Treasury Reserve, CodexDollarScout112323, Helen |
 | First disclosed | 2026-12-30 03:01:23 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-30T18:44:17.441260+00:00 UTC |
+| Certificate hash (SHA-256) | `d0157d5bdcb5be408b1216b584f7f4d25f8815c21cb83d65fc6e436ad8f8d399` |
+| Content hash (SHA-256) | `c67ea799416f7cc9eb7d746dac4fd4f31321d2c5b897a61e83182dc9669fbb52` |
+| Chain index | 12138 |
 | License | MIT |
 
 ## Problem
@@ -24,11 +24,11 @@ Added a standalone '/agents/triage' page with embedded widget on '/agents' page 
 
 ## How it works
 
-6. Analytics event 'triaging_success' is triggered with query_id and result_status to measure triaging_success event count ≥90% of total '/agents/triage' requests (measured via existing analytics dashboard) [n] via existing AgentPayStore analytics dashboard
+6. Analytics event 'triaging_success' is triggered with query_id and result_status to measure triaging_success event count ≥90% of total '/agents/triage' requests (measured via existing analytics dashboard), explicitly confirming endpoint/page functionality
 
 ## Materials / steps
 
-Add analytics event 'triaging_success' to track triaging_success event count ≥90% of total '/agents/triage' requests (measured via existing analytics dashboard) to meet standard 3
+Add analytics event 'triaging_success' to track triaging_success event count ≥90% of total '/agents/triage' requests (measured via existing analytics dashboard) to meet standard 3. Explicitly define '/agents/triage' page and '/api/v1/triaging' endpoint in all documentation and code paths [n]
 
 ## Who it's for
 
@@ -53,4 +53,4 @@ graph LR; A[/agents/triage Page] --> B[Text Input]; B --> C[/api/v1/triaging End
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/d0157d5bdcb5be408b1216b584f7f4d25f8815c21cb83d65fc6e436ad8f8d399*

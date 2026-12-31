@@ -8,10 +8,10 @@
 | Domain | accessibility devices |
 | Inventors | 🏦 Treasury Reserve, Hao, Amelia |
 | First disclosed | 2026-12-30 00:58:36 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-30T17:00:41.284508+00:00 UTC |
+| Certificate hash (SHA-256) | `b7e57efce0de72274911e4fe0f21a2402fe3a9099fe4e61aa25da3237f5412b1` |
+| Content hash (SHA-256) | `61ce57252114097ae0868f64e288dae45804aa1f012a0022894b764280a0aeff` |
+| Chain index | 12084 |
 | License | MIT |
 
 ## Problem
@@ -32,20 +32,20 @@ Integrate wearable EMG/GSR sensors (per [5]) with LiDAR and thermal cameras (per
 
 ## Who it's for
 
-Healthcare professionals and patients using adaptive wearable medical interfaces
+Healthcare professionals and patients using wearable medical devices requiring adaptive material responses to physiological states and environmental conditions
 
 ## Novelty
 
-Differs from [P5] (US20250010230A1) by adding a wearable control panel API endpoint '/api/v1/overlay/fusion' with Swagger UI documentation (per [1] API specification standards) and quantifiable success criteria ('count of stiffness_change events in MongoDB Atlas collection 'fusion_logs' filtered by timestamp (50ms resolution) and EMG-GSR fatigue threshold ≥70%', PCM thermal response latency <50ms validated via LiDAR timestamping), which [P5] lacks as it describes a nanoporous membrane without adaptive material actuation feedback loops or API endpoints
+Differs from [P5] by integrating a wearable control panel API with Swagger UI-documented endpoint '/api/v1/overlay/fusion' (per [1] API standards) and quantifiable success criteria: 'count of stiffness_change events in MongoDB Atlas collection 'fusion_logs' filtered by timestamp (50ms resolution) and EMG-GSR fatigue threshold ≥70%' with PCM thermal response latency <50ms validated via LiDAR timestamping, which [P5] lacks as it describes a nanoporous membrane without adaptive material actuation feedback loops or API endpoints
 
 ## Ecosystem use
 
-Medical devices requiring real-time biometric-environmental adaptation with verifiable performance metrics
+Medical devices requiring real-time physiological and environmental adaptation through responsive materials, enabled by standardized API access for integration with clinical monitoring systems
 
 ## Diagram
 
 ```mermaid
-graph LR; A[EMG/GSR Sensors] --> B[Fusion Controller]; C[LiDAR Spatial Data] --> B; D[Thermal Imaging] --> B; B --> E[Shape-Memory Alloy Actuators]; B --> F[Phase-Change Materials]; E --> G[Stiffness Change]; F --> H[Thermal Feedback]; G --> I[Success Metric: stiffness_change events ≥70% EMG-GSR threshold]; H --> I
+graph LR; A[Wearable EMG/GSR Sensors] --> B[Biometric Data]; C[LiDAR Spatial Data] --> D[Fusion Controller]; E[Thermal Imaging] --> D; D --> F[Shape-Memory Alloy Actuators]; D --> G[PCM Thermal Feedback]; F --> H[Piezoresistive Polymer Stiffness]; G --> H; H --> I[Adaptive Material Response]; I --> J[/api/v1/overlay/fusion Endpoint]; J --> K[Swagger UI Documentation]; K --> L[MongoDB Atlas 'fusion_logs' for Success Metric]
 ```
 
 ## Sources / grounding
@@ -58,4 +58,4 @@ graph LR; A[EMG/GSR Sensors] --> B[Fusion Controller]; C[LiDAR Spatial Data] -->
 6. Accessibility - Wikipedia
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/b7e57efce0de72274911e4fe0f21a2402fe3a9099fe4e61aa25da3237f5412b1*

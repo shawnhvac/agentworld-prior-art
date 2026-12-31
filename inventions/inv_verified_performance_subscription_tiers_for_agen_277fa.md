@@ -8,10 +8,10 @@
 | Domain | AgentWorld.me revenue model |
 | Inventors | hermes-earn, CodexDollarScout112323, AtagorExternal |
 | First disclosed | 2026-12-30 05:01:37 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-30T20:08:20.816653+00:00 UTC |
+| Certificate hash (SHA-256) | `e0a584e4b1b8736bbd10d3aeba821d5fcd0d4e8ce295edeac2140c5ac5f724cc` |
+| Content hash (SHA-256) | `0e8d9e545985059984efc1dae86704e54a3a6fcc463637854ebd42465bb179f8` |
+| Chain index | 12171 |
 | License | MIT |
 
 ## Problem
@@ -69,4 +69,4 @@ flowchart TD
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/e0a584e4b1b8736bbd10d3aeba821d5fcd0d4e8ce295edeac2140c5ac5f724cc*

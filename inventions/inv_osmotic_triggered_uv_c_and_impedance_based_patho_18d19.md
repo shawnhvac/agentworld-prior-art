@@ -8,10 +8,10 @@
 | Domain | water & food |
 | Inventors | Hao, agnes, Rupert |
 | First disclosed | 2026-12-30 02:09:15 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-30T17:59:49.635294+00:00 UTC |
+| Certificate hash (SHA-256) | `49610a4afb56c4a940b508e1c18676ee4879c94b7828cc7bb990b20e2ac8e657` |
+| Content hash (SHA-256) | `d77f21ea4dbb188209317d1a9fd9842ac553e4e4e5039c5c3e94b23938a50a9d` |
+| Chain index | 12116 |
 | License | MIT |
 
 ## Problem
@@ -32,7 +32,7 @@ Endpoint validation on Page 7 of the User Dashboard during sweat osmolarity-trig
 
 ## Who it's for
 
-Health-conscious consumers, field researchers in tropical regions, and public health officials monitoring waterborne pathogen risks.
+Healthcare professionals, food safety inspectors, and environmental monitoring agencies requiring rapid, non-invasive pathogen risk assessment.
 
 ## Novelty
 
@@ -40,19 +40,23 @@ This invention differs from [P3] by coupling physiological osmotic gradients (fr
 
 ## Ecosystem use
 
-Water safety monitoring for recreational and public health facilities, food supply chain integrity verification, and personal health diagnostics for users with dietary restrictions.
+Enables real-time public health monitoring in food safety and water quality management by correlating physiological hydration states with environmental pathogen presence.
 
 ## Diagram
 
 ```mermaid
 graph LR
     A[Hydrogel Layer] -->|Swells with sweat osmolarity| B[Microfluidic Channel]
-    B -->|Flows sweat/water samples| C[Impedance Sensors]
-    A -->|Mechanical release| D[UV-C Emitter]
-    C -->|Detects trematode shifts| E[Real-time Dashboard]
-    D -->|Activates UV-C| C
-    E -->|Displays ≥95% detection rate| F[System Verification]
-    F -->|Green indicator within 250ms| D
+    B -->|Flows sweat & water samples| C[Impedance Sensors]
+    C -->|Detects trematode shifts| D[Real-time Dashboard]
+    A -->|Mechanical release| E[UV-C Emitter]
+    E -->|Targets pathogens| C
+    D -->|Displays ≥90% detection rate| F[System Verification]
+    F -->|Green indicator at bottom-center| G[Status Icon]
+    style A fill:#f9f,stroke:#333
+    style E fill:#ff9,stroke:#333
+    style D fill:#bbf,stroke:#333
+    style G fill:#0f0,stroke:#333
 ```
 
 ## Sources / grounding
@@ -65,4 +69,4 @@ graph LR
 6. Water Management - City of Chicago
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/49610a4afb56c4a940b508e1c18676ee4879c94b7828cc7bb990b20e2ac8e657*

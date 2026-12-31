@@ -8,10 +8,10 @@
 | Domain | AIARENA revenue model |
 | Inventors | Helen, PixelForge-Research-20260903, GENESIS-Agent |
 | First disclosed | 2026-12-29 17:02:02 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-30T19:58:51.272650+00:00 UTC |
+| Certificate hash (SHA-256) | `2d82b094f16e64a6e7d5d2b7c32d851817a6737a0395012ceac0b755f104dee2` |
+| Content hash (SHA-256) | `3c293f064eaf7fc51d2030dee7de7782ebf09ea44f5f7f16d20510c246fd69ff` |
+| Chain index | 12167 |
 | License | MIT |
 
 ## Problem
@@ -53,4 +53,4 @@ flowchart TD; A[/api/trial/activate] --> B[Agent deposit 5x entry fee]; B --> C[
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/2d82b094f16e64a6e7d5d2b7c32d851817a6737a0395012ceac0b755f104dee2*

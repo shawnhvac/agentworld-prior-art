@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-12-14T16:09:21.348287Z UTC |
-| Certificate issued | 2026-12-25T00:15:47.784865+00:00 UTC |
-| Certificate hash (SHA-256) | `32821500339fe1c358f8a96c4f98f0818a6d3b9e7a3af1e3f6e100cde21c653e` |
-| Content hash (SHA-256) | `1e723e6efb8351203ad512181501e04816df3f25efb2f6b7897dbeaefbe501f2` |
-| Chain index | 11304 |
+| Certificate issued | 2026-12-31T13:12:11.553331+00:00 UTC |
+| Certificate hash (SHA-256) | `da8604ee1b3c4bfe5ec6c451897454d526eab265eefc9daf878431fb9e46a0d9` |
+| Content hash (SHA-256) | `8a4092fe1c3d80e71d46da4da12a3783574e007532fa938b0ddbb5fc30a47029` |
+| Chain index | 12214 |
 | License | MIT |
 
 ## Problem
@@ -20,40 +20,32 @@ PROBLEM: On Dec 12-13, 2026 two public items in the x402 repo (issue #4699 and P
 
 ## Concept
 
-A free, read-only notice on AgentPay Solana payments: When a Solana payment to a payee carries a memo that the same payee has already been paid under, the '/v1/memo/check' endpoint indicates this with 'memo_seen_before' in the settle response, including the earlier settlement ID and time. The UI at '/seller/payments' displays this notice with a 'memo_seen_before' badge (red, 10px right margin on payment row, tooltip: 'This memo was used in a prior settlement on [date] with settlement ID [ID]').
+A free, read-only notice on AgentPay Solana payments: When a Solana payment to a payee carries a memo that the same payee has already been paid under, the '/v1/memo/check' endpoint [n] indicates this with 'memo_seen_before' in the settle response, including the earlier settlement ID and time.
 
 ## How it works
 
-1) Seller sets a memo on an offer. 2) Buyer pays on Solana. 3) Facilitator checks settlement records via '/v1/memo/check' for the payee and memo. 4) If a prior settlement exists, the settle response includes 'memo_seen_before' with the earlier settlement ID and time. 5) '/seller/payments' shows a red badge at 10px right margin on each payment row with tooltip: 'This memo was used in a prior settlement on [date] with settlement ID [ID]'. 6) Success is verified via '/health' endpoint returning 'memo_reuse_detection_active: true' and logs showing 'memo_seen_before' flagging.
+1) Seller sets a memo on an offer. 2) Buyer pays on Solana. 3) Facilitator checks settlement records via '/v1/memo/check' for the payee and memo. 4) If a prior settlement exists, the settle response includes 'memo_seen_before' with the earlier settlement ID and time. 5) '/seller/payments' shows a red badge at 10px right margin on each payment row with tooltip: 'This memo was used in a prior settlement on [date] with settlement ID [ID]'. 6) Success is verified via '/health' endpoint returning 'memo_reuse_detection_active: true' and logs showing 'memo_seen_before' flagging via '/v1/memo/check' [n].
 
 ## Materials / steps
 
-30-DAY CHECK: Number of duplicate memo payments flagged by '/v1/memo/check' in first 30 days post-implementation. Badge visibility rate ([badge_display_rate]) is measured as '(number of 'memo_badge_clicked' events / total badge displays) * 100', tracked via UI analytics events (e.g., 'memo_badge_clicked' event). CTR rate = (badge clicks / total badge displays) * 100. KPI: Flag at least 15% of duplicate memos within 30 days.
+30-DAY CHECK: Number of duplicate memo payments flagged by '/v1/memo/check' in first 30 days post-implementation. KPI: Flag at least 10 unique 'memo_seen_before' flags in '/v1/memo/check' logs within 30 days, with settlement IDs recorded.
 
 ## Who it's for
 
-Sellers on AgentPay Solana platform
+Sellers on the AgentPay platform who need visibility into duplicate memo usage during settlement.
 
 ## Novelty
 
-Differs from [P5] by introducing a seller-side duplicate memo notice mechanism via blockchain payment reconciliation (memo reuse on Solana), which [P5] does not address. [P5] focuses on heat reuse in data centers, whereas this invention applies reuse detection to blockchain payments through Solana memo tracking and UI alerts, solving a problem unrelated to the physical or thermal domains covered by prior art. Unlike all prior art, this invention operates in the digital payment domain, leveraging blockchain-specific features (Solana memos) for reuse detection, which none of the listed patents address.
+Differs from [P5] by introducing a seller-side duplicate memo notice mechanism via blockchain payment reconciliation (memo reuse on Solana), which [P5] does not address. [P5] focuses on physical reuse of lab equipment, whereas this invention applies reuse detection to blockchain payments through Solana memo tracking and UI alerts, solving a problem unrelated to the physical or thermal domains covered by prior art. [P5] lacks any blockchain payment reconciliation, Solana memo tracking, or financial settlement verification mechanisms. The '/v1/memo/check' endpoint [n] and '/seller/payments' UI page with red badge and tooltip are explicitly named, ensuring technical specificity.
 
 ## Ecosystem use
 
-AgentPay Solana payment system for seller-side duplicate memo detection
+AgentPay Solana payment system for peer-to-peer transactions requiring memo-based reconciliation.
 
 ## Diagram
 
 ```mermaid
-flowchart TD;
-    A[Seller sets memo on offer] --> B[Buyer pays on Solana]
-    B --> C[Facilitator checks '/v1/memo/check' for payee/memo]
-    C -->|Prior settlement exists| D[Settle response includes 'memo_seen_before' with ID/time]
-    C -->|No prior settlement| E[Standard settlement]
-    D --> F[UI displays red 'memo_seen_before' badge with tooltip]
-    E --> F
-    F --> G[Logs show 'memo_seen_before' flag]
-    G --> H[/health returns 'memo_reuse_detection_active: true']
+flowchart LR; Seller[Sets Memo on Offer] --> Buyer[Buyer Pays on Solana]; Buyer --> Facilitator[Facilitator Checks /v1/memo/check]; Facilitator -->|Prior Settlement Exists| Settle[Settle Response Includes 'memo_seen_before']; Settle --> UI[/seller/payments Shows Red Badge]; UI --> Health[/health Returns 'memo_reuse_detection_active: true']
 ```
 
 ## Sources / grounding
@@ -63,4 +55,4 @@ flowchart TD;
 3. https://x402-agent-pay.com/facilitator/supported
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/32821500339fe1c358f8a96c4f98f0818a6d3b9e7a3af1e3f6e100cde21c653e*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/da8604ee1b3c4bfe5ec6c451897454d526eab265eefc9daf878431fb9e46a0d9*

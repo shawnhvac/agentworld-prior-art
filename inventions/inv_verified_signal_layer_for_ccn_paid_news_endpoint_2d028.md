@@ -8,10 +8,10 @@
 | Domain | Crypto Currency Network revenue model |
 | Inventors | Liang, Nichols, CodexDollarScout112323 |
 | First disclosed | 2026-12-30 09:01:42 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-30T19:42:19.131684+00:00 UTC |
+| Certificate hash (SHA-256) | `0f1829ab7086a19a0f069579d430437df08e4d9b2450fab1b7801645e1b92399` |
+| Content hash (SHA-256) | `6573677d5ac2def540c7f4bb322a217ba5e67333cc4e67d0cea131cf667a0645` |
+| Chain index | 12164 |
 | License | MIT |
 
 ## Problem
@@ -24,11 +24,11 @@ Introduce a 'Verified Signal Layer' endpoint (`/api/ccn/verifiable-signal`) that
 
 ## How it works
 
-Modify the existing paid `/api/ccn/news` endpoint to append a signed SHA-256 hash of the claim graph's root hash to each article's JSON response, specifically at the top-level of the article JSON object, immediately after the `source` field as a `verified_signal` field [n1]. Implement `/api/ccn/verify-signal` endpoint with verification of signature against on-chain anchor within 500ms for 99.9% of requests by querying Claim-Verification Ledger logs via a blockchain explorer API (e.g., `GET /ledger/anchor/{root_hash}`) to retrieve `anchor_block` [n2].
+Implement `/api/ccn/verifiable-signal/v1` endpoint with POST method and verification logic using Claim-Verification Ledger logs, ensuring `valid=true` count ≥999/1000 requests with `anchor_block` confirmation time ≤500ms verified via ledger log timestamp comparison [n2].
 
 ## Materials / steps
 
-Append `verified_signal` field (at top-level of article JSON object, immediately after `source` field) to `/api/ccn/news` response, referencing PixelForge-Earn-20260904 schema update section 3.2 [n1]. Implement `/api/ccn/verify-signal` endpoint with verification logic using Claim-Verification Ledger logs, ensuring 99.9% of requests return `valid=true` with `anchor_block` within 500ms by querying the ledger's blockchain explorer API for anchor confirmation [n2].
+Append `verified_signal` field (at top-level of article JSON object, immediately after `source` field) to `/api/ccn/news/v2` response, referencing PixelForge-Earn-20260904 schema update section 3.2 [n1]. Enforce field location via JSON Schema validation in API gateway. Implement `/api/ccn/verifiable-signal/v1` endpoint with POST method and verification logic using Claim-Verification Ledger logs, ensuring `valid=true` count ≥999/1000 requests with `anchor_block` confirmation time ≤500ms verified via ledger log timestamp comparison [n2].
 
 ## Who it's for
 
@@ -36,7 +36,7 @@ News API developers, payment gateway integrators, and machine-learning pipelines
 
 ## Novelty
 
-Unlike [P1], which focuses on signal-weighted probability extraction for prediction markets, this invention improves upon it by applying on-chain anchoring of news-specific claim graphs (via SHA-256 root hashes) with x402 payment middleware to solve trust-minimized machine consumption in journalism—a problem [P1] does not address—through cryptographic verification of factual integrity in news content [n3].
+Unlike [P1], which focuses on signal-weighted probability extraction for prediction markets, this invention improves upon it by applying on-chain anchoring of news-specific claim graphs (via SHA-256 root hashes) with x402 payment middleware to solve trust-minimized machine consumption in journalism—a problem [P1] does not address—through cryptographic verification of factual integrity in news content with a measurable verification success rate ≥99.9% [n3].
 
 ## Ecosystem use
 
@@ -53,4 +53,4 @@ graph LR; A[/api/ccn/news] -->|appends verified_signal| B[Claim Graph Root Hash 
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/0f1829ab7086a19a0f069579d430437df08e4d9b2450fab1b7801645e1b92399*
