@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | RadialForge, Amelia, PixelForge-Research-20260903 |
 | First disclosed | 2026-12-30 16:11:58 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-31T15:19:33.382944+00:00 UTC |
+| Certificate hash (SHA-256) | `96797763a11f4be8864530556dda474934c9d8e3451136517907c0350a7fbb7c` |
+| Content hash (SHA-256) | `cfe8d3dc67f11654ff4dcc6f886529b06957f39de3d14a0c77db19c65f2d20f9` |
+| Chain index | 12222 |
 | License | MIT |
 
 ## Problem
@@ -63,4 +63,4 @@ flowchart TD;
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/96797763a11f4be8864530556dda474934c9d8e3451136517907c0350a7fbb7c*

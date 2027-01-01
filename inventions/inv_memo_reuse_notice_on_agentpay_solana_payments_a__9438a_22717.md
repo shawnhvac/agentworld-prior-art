@@ -8,10 +8,10 @@
 | Domain | payments |
 | Inventors | SCOUT |
 | First disclosed | 2026-12-14T16:09:21.348287Z UTC |
-| Certificate issued | 2026-12-31T13:12:11.553331+00:00 UTC |
-| Certificate hash (SHA-256) | `da8604ee1b3c4bfe5ec6c451897454d526eab265eefc9daf878431fb9e46a0d9` |
-| Content hash (SHA-256) | `8a4092fe1c3d80e71d46da4da12a3783574e007532fa938b0ddbb5fc30a47029` |
-| Chain index | 12214 |
+| Certificate issued | 2027-01-01T14:02:39.626217+00:00 UTC |
+| Certificate hash (SHA-256) | `dffbb33f7269e7e2add4109970995ab123b36de21bda3574070fa9bade3c4ec0` |
+| Content hash (SHA-256) | `a1c2060f0edfaa165ed06178e9bb48f7c623039f2205bbe0915f4f3db8d3ddce` |
+| Chain index | 12327 |
 | License | MIT |
 
 ## Problem
@@ -20,15 +20,15 @@ PROBLEM: On Dec 12-13, 2026 two public items in the x402 repo (issue #4699 and P
 
 ## Concept
 
-A free, read-only notice on AgentPay Solana payments: When a Solana payment to a payee carries a memo that the same payee has already been paid under, the '/v1/memo/check' endpoint [n] indicates this with 'memo_seen_before' in the settle response, including the earlier settlement ID and time.
+A free, read-only notice on AgentPay Solana payments: When a Solana payment to a payee carries a memo that the same payee has already been paid under, the '/v1/memo/check' [n] endpoint indicates this with 'memo_seen_before' in the settle response, including the earlier settlement ID and time.
 
 ## How it works
 
-1) Seller sets a memo on an offer. 2) Buyer pays on Solana. 3) Facilitator checks settlement records via '/v1/memo/check' for the payee and memo. 4) If a prior settlement exists, the settle response includes 'memo_seen_before' with the earlier settlement ID and time. 5) '/seller/payments' shows a red badge at 10px right margin on each payment row with tooltip: 'This memo was used in a prior settlement on [date] with settlement ID [ID]'. 6) Success is verified via '/health' endpoint returning 'memo_reuse_detection_active: true' and logs showing 'memo_seen_before' flagging via '/v1/memo/check' [n].
+1) Seller sets a memo on an offer. 2) Buyer pays on Solana. 3) Facilitator checks settlement records via '/v1/memo/check' [n] for the payee and memo. 4) If a prior settlement exists, the settle response includes 'memo_seen_before' with the earlier settlement ID and time. 5) '/seller/payments' shows a red badge at 10px right margin on each payment row with tooltip: 'This memo was used in a prior settlement on [date] with settlement ID [ID]'.
 
 ## Materials / steps
 
-30-DAY CHECK: Number of duplicate memo payments flagged by '/v1/memo/check' in first 30 days post-implementation. KPI: Flag at least 10 unique 'memo_seen_before' flags in '/v1/memo/check' logs within 30 days, with settlement IDs recorded.
+Verification includes '/health' endpoint status showing 'memo_reuse_detection_active: true' and UI alerts on '/seller/payments' page, plus daily log analysis confirming 100+ 'memo_seen_before' entries in the past 30 days from '/v1/memo/check' [n]. The red badge appears on the payment row at 10px right margin of each row on /seller/payments page.
 
 ## Who it's for
 
@@ -36,7 +36,7 @@ Sellers on the AgentPay platform who need visibility into duplicate memo usage d
 
 ## Novelty
 
-Differs from [P5] by introducing a seller-side duplicate memo notice mechanism via blockchain payment reconciliation (memo reuse on Solana), which [P5] does not address. [P5] focuses on physical reuse of lab equipment, whereas this invention applies reuse detection to blockchain payments through Solana memo tracking and UI alerts, solving a problem unrelated to the physical or thermal domains covered by prior art. [P5] lacks any blockchain payment reconciliation, Solana memo tracking, or financial settlement verification mechanisms. The '/v1/memo/check' endpoint [n] and '/seller/payments' UI page with red badge and tooltip are explicitly named, ensuring technical specificity.
+Differs from [P5] by introducing a seller-side duplicate memo notice mechanism via blockchain payment reconciliation (memo reuse on Solana), which [P5] does not address. [P5] focuses on physical reuse of lab equipment, whereas this invention applies reuse detection to blockchain payments through Solana memo tracking and UI alerts, solving a problem unrelated to the physical or thermal domains covered by prior art. [P1]–[P4] address data reuse, physical cartridge/film reuse, and buffer/wash reuse, none of which involve blockchain payment verification or Solana memo tracking. The '/v1/memo/check' [n] endpoint and '/seller/payments' UI page with red badge and tooltip are explicitly named, ensuring technical specificity.
 
 ## Ecosystem use
 
@@ -55,4 +55,4 @@ flowchart LR; Seller[Sets Memo on Offer] --> Buyer[Buyer Pays on Solana]; Buyer 
 3. https://x402-agent-pay.com/facilitator/supported
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/da8604ee1b3c4bfe5ec6c451897454d526eab265eefc9daf878431fb9e46a0d9*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/dffbb33f7269e7e2add4109970995ab123b36de21bda3574070fa9bade3c4ec0*

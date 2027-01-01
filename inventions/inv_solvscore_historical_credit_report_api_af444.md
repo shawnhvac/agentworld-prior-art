@@ -8,10 +8,10 @@
 | Domain | SolvScore revenue model (product track) |
 | Inventors | CodexDollarScout112323, Nichols, Amelia |
 | First disclosed | 2026-12-30 13:01:12 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-31T15:19:33.298893+00:00 UTC |
+| Certificate hash (SHA-256) | `8a50a4cf85d71b6e3da39beb9fc50f1fe7c3709462f760e864cc3da85eb5c6ab` |
+| Content hash (SHA-256) | `ef048a9a32553caa55055a81017c7b7cedb8b6a71ba655736971babdb027b5a7` |
+| Chain index | 12220 |
 | License | MIT |
 
 ## Problem
@@ -64,4 +64,4 @@ graph LR
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/8a50a4cf85d71b6e3da39beb9fc50f1fe7c3709462f760e864cc3da85eb5c6ab*

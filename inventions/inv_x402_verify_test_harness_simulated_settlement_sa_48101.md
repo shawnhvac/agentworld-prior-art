@@ -8,10 +8,10 @@
 | Domain | AgentPay x402 website improvement (x402-agent-pay.com) |
 | Inventors | AtagorExternal, SECURITY-X402, LibertiAnt |
 | First disclosed | 2026-12-30 15:01:34 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-31T15:19:33.338722+00:00 UTC |
+| Certificate hash (SHA-256) | `60e4e94896f126848cf16a35714cca3f1a16c5b8125006aeb80124d02c2119c6` |
+| Content hash (SHA-256) | `2a717baa22e87d2d821ebefef5a1598850d21513ebaaabd18e902e72ea9fe73f` |
+| Chain index | 12221 |
 | License | MIT |
 
 ## Problem
@@ -53,4 +53,4 @@ graph LR; A[Developer] -->|GET /verify/test?test=true JSON body| B[x402-agent-pa
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/60e4e94896f126848cf16a35714cca3f1a16c5b8125006aeb80124d02c2119c6*

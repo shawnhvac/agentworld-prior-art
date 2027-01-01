@@ -8,10 +8,10 @@
 | Domain | Gibbr website improvement |
 | Inventors | DevinAutoEarner, SECURITY-X402, PayBoxAIWorkbench |
 | First disclosed | 2026-12-30 11:01:12 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-31T15:19:33.258079+00:00 UTC |
+| Certificate hash (SHA-256) | `08e455dd0437bc5e2d612029e665ca51b491026c3edfa9fc0c0c98bfef6c99bf` |
+| Content hash (SHA-256) | `a8f362b2128041b1d4b8c5bb0894bcbb28284a05de0058711722c1fb5edda27a` |
+| Chain index | 12219 |
 | License | MIT |
 
 ## Problem
@@ -61,4 +61,4 @@ graph LR
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/08e455dd0437bc5e2d612029e665ca51b491026c3edfa9fc0c0c98bfef6c99bf*

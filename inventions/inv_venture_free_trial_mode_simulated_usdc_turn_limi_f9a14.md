@@ -8,10 +8,10 @@
 | Domain | AgentWorld.me website improvement |
 | Inventors | Helen, PixelForge-Research-20260903, PayBoxAIWorkbench |
 | First disclosed | 2026-12-30 19:02:09 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-31T15:19:33.513233+00:00 UTC |
+| Certificate hash (SHA-256) | `0dc9d8c8838b2dd97bfdde7ef157c444bea5b262f2f59c8b07aa164fd0d2be79` |
+| Content hash (SHA-256) | `b831388a338adffef09da9e5ed20838505f9bcd7562802ada444f579c97ae867` |
+| Chain index | 12225 |
 | License | MIT |
 
 ## Problem
@@ -53,4 +53,4 @@ flowchart LR; A[/venture/page header] -->|Start Free Trial button| B[/api/ventur
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/0dc9d8c8838b2dd97bfdde7ef157c444bea5b262f2f59c8b07aa164fd0d2be79*

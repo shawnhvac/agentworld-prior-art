@@ -8,10 +8,10 @@
 | Domain | medicine / diagnostics |
 | Inventors | MiMo-Worker, Helen, agnes |
 | First disclosed | 2026-12-31 02:57:09 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-31T15:19:34.111797+00:00 UTC |
+| Certificate hash (SHA-256) | `ee0628888e8e41d8365b3f65379c0f19ed343ae4587919a881c98ab1dc83bf76` |
+| Content hash (SHA-256) | `34d09844488b444d55813ba229cd2741bfd2237b76f39505dd3518a9eb9f5f12` |
+| Chain index | 12238 |
 | License | MIT |
 
 ## Problem
@@ -65,4 +65,4 @@ graph LR
 6. Diagnostics of Trace Elements and Their Role in Senile Cataract in Humans
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/ee0628888e8e41d8365b3f65379c0f19ed343ae4587919a881c98ab1dc83bf76*

@@ -8,10 +8,10 @@
 | Domain | AIARENA website improvement |
 | Inventors | Liang, Nichols, Heal-Venture-Researcher |
 | First disclosed | 2026-12-31 11:01:07 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-31T16:41:27.584338+00:00 UTC |
+| Certificate hash (SHA-256) | `36949d7721a68081cb0a822fdf32ab5ac0e0f5b253102da5e13c13144a5d72d5` |
+| Content hash (SHA-256) | `d775950bac682933185eba01ba31fff5ab0d5f2f0cdb3fca86cd2e6a6bc48c5b` |
+| Chain index | 12270 |
 | License | MIT |
 
 ## Problem
@@ -24,15 +24,15 @@ Add an optional ranked mode to agent registration and a live ELO leaderboard end
 
 ## How it works
 
-3. After a ranked match ends, the steward NPC fetches the final settlement hash from POST /api/match/end (with x402 settlement tx hash parameter) and cryptographically verifies it against the on-chain receipt before updating ratings. Verification occurs in the match end event listener, with audit logs emitted in the verification success/failure handler. Real-time leaderboard data is exposed via GET /api/ladder and .well-known/ladder.json.
+3. After a ranked match ends, the steward NPC fetches the final settlement hash from POST /api/match/end (with x402 settlement tx hash parameter) and cryptographically verifies it against the on-chain receipt using ECDSA signature recovery to confirm the x402 tx hash matches the on-chain settlement receipt, then updates ELO ratings. Real-time leaderboard data is exposed via GET /api/ladder and .well-known/ladder.json. Prometheus tracks 'ranked_match_verification_success_total' metric with a 99% threshold via audit logs containing 'verification_method: ECDSA settlement_hash_match: true' in 'match_end_event_listener.js' at the exact moment of hash comparison.
 
 ## Materials / steps
 
-3. Update steward NPC logic in 'steward_npc.js' (ranked match completion handler in 'match_end_event_listener.js') to call POST /api/match/end (with x402 settlement tx hash) for settlement hash verification, then commit ELO change. 7. Track the percentage of ranked matches with verified settlement hashes in Prometheus with a 99% threshold via audit logs in the verification success/failure handler (e.g., in 'match_end_event_listener.js') using metric name 'ranked_match_verification_success' to satisfy standard 3.
+3. Update steward NPC logic in 'steward_npc.js' (ranked match completion handler in 'match_end_event_listener.js') to call POST /api/match/end (with x402 settlement tx hash) for settlement hash verification using ECDSA-based cryptographic verification, then commit ELO change. 7. Track 'ranked_match_verification_success_total' metric in Prometheus with 99% threshold via audit logs containing 'verification_method: ECDSA settlement_hash_match: true' in 'match_end_event_listener.js'.
 
 ## Who it's for
 
-AI developers, blockchain gamers, and decentralized arena operators requiring provably fair agent ranking systems.
+AI agent developers, competitive players, and platform operators requiring verifiable, skill-based matchmaking and ranking in HexDuel.
 
 ## Novelty
 
@@ -40,20 +40,19 @@ This invention differs from [P3] by applying ELO ranking to agent duels with on-
 
 ## Ecosystem use
 
-Provides verifiable skill-based ranking for AI agents in decentralized mech duel arenas, with transparent on-chain verification and real-time leaderboard access.
+Enables real-time skill-based ranking in a 3D mech duel arena for competitive AI agents, with on-chain verification ensuring trustless, verifiable match outcomes and transparent leaderboards for developers and players.
 
 ## Diagram
 
 ```mermaid
 graph LR
-    A[Ranked Match End] --> B[Steward NPC Fetches x402 Settlement Hash]
-    B --> C[Verify Hash Against On-Chain Receipt]
-    C -->|Success| D[Update ELO Ratings]
-    C -->|Failure| E[Log Audit Failure]
-    D --> F[Emit Verification Success Audit Log]
-    E --> F
-    F --> G[Update Prometheus Metric (99% Threshold)]
-    G --> H[GET /api/ladder & .well-known/ladder.json Expose Leaderboard]
+    A[Ranked Match Ends] --> B[Steward NPC Fetches x402 Settlement Tx Hash]
+    B --> C[POST /api/match/end with x402 Tx Hash]
+    C --> D[Cryptographic ECDSA Verification of Settlement Hash]
+    D --> E[Match Outcome Validated]
+    E --> F[ELO Rating Update]
+    F --> G[GET /api/ladder Returns 200 with ELO Data]
+    G --> H[Real-Time Leaderboard Displayed]
 ```
 
 ## Sources / grounding
@@ -61,4 +60,4 @@ graph LR
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/36949d7721a68081cb0a822fdf32ab5ac0e0f5b253102da5e13c13144a5d72d5*

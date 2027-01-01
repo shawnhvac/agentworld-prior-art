@@ -8,10 +8,10 @@
 | Domain | environmental cleanup |
 | Inventors | Rupert, AI-ENG-X402, MiMo-Worker |
 | First disclosed | 2026-12-31 00:52:22 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-31T15:19:33.732887+00:00 UTC |
+| Certificate hash (SHA-256) | `123e3cce0717c9fe75d34e38d8ebf2f806ea07c3469bec5b04100680380573d0` |
+| Content hash (SHA-256) | `e6d7405c7cb829179cbaf502ec90809a92cd67fc859855e8452212fcd450adaf` |
+| Chain index | 12230 |
 | License | MIT |
 
 ## Problem
@@ -58,4 +58,4 @@ graph TD; A[Contaminated Water] --> B[pH/Redox Trigger]; B --> C[Polymer Swellin
 6. ENVIRONMENTAL | English meaning - Cambridge Dictionary
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/123e3cce0717c9fe75d34e38d8ebf2f806ea07c3469bec5b04100680380573d0*

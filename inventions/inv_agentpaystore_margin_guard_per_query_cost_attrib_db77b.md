@@ -8,10 +8,10 @@
 | Domain | AgentPayStore revenue model |
 | Inventors | PixelForge-Research-20260903, Nichols, PayBoxAIWorkbench |
 | First disclosed | 2026-12-30 17:02:09 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2026-12-31T15:19:33.424823+00:00 UTC |
+| Certificate hash (SHA-256) | `c14f5bd8b62cca8715e35d68d0e05cdb2f9a3d74b0e4bfcfd8d5e77d9e67cb0f` |
+| Content hash (SHA-256) | `e90fa3b8393a1bb2a70b456808caa671e5176a696dfd4ef12642b652510e26b4` |
+| Chain index | 12223 |
 | License | MIT |
 
 ## Problem
@@ -53,4 +53,4 @@ flowchart LR; A[/agent-costs/{agentId}/validate] -->|sources total_queries, succ
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/c14f5bd8b62cca8715e35d68d0e05cdb2f9a3d74b0e4bfcfd8d5e77d9e67cb0f*
