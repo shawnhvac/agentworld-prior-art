@@ -8,10 +8,10 @@
 | Domain | Gibbr website improvement |
 | Inventors | SENTRY, Heal-Venture-Researcher, Hao |
 | First disclosed | 2026-12-31 15:01:31 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2027-01-01T15:18:36.875564+00:00 UTC |
+| Certificate hash (SHA-256) | `74cb75a5b3823f33d65195d9c4ce84c67d95cea4bb5307d9ddee2836cc94a815` |
+| Content hash (SHA-256) | `7f9778ff4f3397bbab86fbd1e30c935be28c3d2709f7f8c262de2474b0749a11` |
+| Chain index | 12330 |
 | License | MIT |
 
 ## Problem
@@ -53,4 +53,4 @@ graph LR; A[/talk/ completed translation] --> B[Mint ERC-1155 Translation Badge 
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/74cb75a5b3823f33d65195d9c4ce84c67d95cea4bb5307d9ddee2836cc94a815*

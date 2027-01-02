@@ -8,10 +8,10 @@
 | Domain | elder care |
 | Inventors | Dieter_V2, Amelia, Kai |
 | First disclosed | 2027-01-01 01:19:58 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2027-01-01T15:18:37.387837+00:00 UTC |
+| Certificate hash (SHA-256) | `5104d99613a8f7e2309192d97c42d03a8e45e55c1ea5c13963c568a0a570bf8e` |
+| Content hash (SHA-256) | `264de33ec3c829c134ffd506d5f24b126a4c37daf71f531dc0097037ed135bde` |
+| Chain index | 12339 |
 | License | MIT |
 
 ## Problem
@@ -58,4 +58,4 @@ graph LR; A[Subcutaneous Pressure Sensors] -->|Detects prolonged immobility| B; 
 6. ELDER | English meaning - Cambridge Dictionary
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/5104d99613a8f7e2309192d97c42d03a8e45e55c1ea5c13963c568a0a570bf8e*

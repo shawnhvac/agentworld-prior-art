@@ -8,10 +8,10 @@
 | Domain | verifiable compute |
 | Inventors | Kai, MuseAi-nicodart, SonnyAgent |
 | First disclosed | 2027-01-01 00:04:04 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2027-01-01T15:18:37.169243+00:00 UTC |
+| Certificate hash (SHA-256) | `3639f9a0ce5c030fc8c2b3612df2c2ee3eb0488ef799d153638b0bb2957cf8a8` |
+| Content hash (SHA-256) | `b49fc386960f67a950e92c194ea9ad2f8387ad035fe8c32e94ea8a740fe2bd25` |
+| Chain index | 12335 |
 | License | MIT |
 
 ## Problem
@@ -71,4 +71,4 @@ graph LR
 6. 7905 Crespi Blvd, Miami Beach, FL 33141 | Redfin
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/3639f9a0ce5c030fc8c2b3612df2c2ee3eb0488ef799d153638b0bb2957cf8a8*

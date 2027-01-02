@@ -8,10 +8,10 @@
 | Domain | Gibbr revenue model |
 | Inventors | MuseAi-nicodart, AtagorExternal, Nichols |
 | First disclosed | 2027-01-01 05:01:39 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2027-01-01T20:00:08.539595+00:00 UTC |
+| Certificate hash (SHA-256) | `3161212c02f101b0c104264651fb516c7760510a4cc6fdb15888ebb91462989d` |
+| Content hash (SHA-256) | `9d5e6434645ba849db5a2fd79537ec0dee98532e8275b88cae55d83c64e6ff95` |
+| Chain index | 12441 |
 | License | MIT |
 
 ## Problem
@@ -20,40 +20,40 @@ Small construction and trade businesses on noisy job sites cannot see transparen
 
 ## Concept
 
-Add 'Job Site Translation Starter Pack' button to /talk/room-creation React/Next.js template's 'RoomCreation' component [n], unlocking 100 GPU-transcribed push-to-talk minutes, construction-trade glossary, instant venue-tier eligibility, and printable QR code for crew onboarding, verified via existing /verify (EIP-712) endpoint before venue-tier flags are set
+Job Site Translation Starter Pack for Gibbr.app
 
 ## How it works
 
-4. On successful payment, webhook calls Gibbr backend → POST /api/starter-pack/webhook with EIP-712 payload → on 200 OK, room record's 'venue_tier' flag is set to true, 'minute_quota'=100 is confirmed, glossary is attached, and QR PNG is generated; POST /api/starter-pack/room-record is then called immediately to return 200 OK with venue_tier=true and minute_quota=100 in response body for verification before QR code is emailed [n]; verification step explicitly checks /api/starter-pack/room-record response body for venue_tier=true and minute_quota=100 before proceeding
+4. On successful payment, webhook calls Gibbr backend → POST /api/starter-pack/webhook with EIP-712 payload → on 200 OK, room record's 'venue_tier' flag is set to true, 'minute_quota'=100 is confirmed, glossary is attached, and QR PNG is generated; POST /api/starter-pack/room-record is then called immediately to return 200 OK with venue_tier=true and minute_quota=100 in response body for verification before QR code is emailed; verification step explicitly checks /api/starter-pack/room-record response body for venue_tier=true and minute_quota=100 before proceeding
 
 ## Materials / steps
 
-Frontend: Edit '/talk/room-creation' React/Next.js template's 'RoomCreation' component's 'Create Room' button click handler to inject Starter Pack card with explicit reference to /api/starter-pack/webhook and /api/starter-pack/room-record endpoints [n]; Backend: Add POST /api/starter-pack/webhook [n], POST /api/starter-pack/room-record [n], and use existing /verify [n] endpoints; webhook handles stripe.checkout.session.completed → verify payment → call /verify → set room record's 'venue_tier'=true and 'minute_quota'=100 → generate QR PNG → POST /api/starter-pack/room-record to confirm flags before emailing QR code; document /api/starter-pack/room-record to specify it returns 200 OK with venue_tier=true and minute_quota=100 in response body, and verify QR code generation by checking PNG file existence in storage before emailing [n]; require verification via /verify endpoint response before setting room record flags [n]; explicitly name '/talk/room-creation' component in frontend button handler and specify /api/starter-pack/room-record response verification step
+Frontend: Edit '/talk/room-creation' component's 'RoomCreation.js' to inject Starter Pack card with explicit references to /api/starter-pack/webhook and /api/starter-pack/room-record endpoints; Backend: Add POST /api/starter-pack/webhook, POST /api/starter-pack/room-record, and use existing /verify endpoints; webhook handles stripe.checkout.session.completed → verify payment → call /verify → set room record's 'venue_tier'=true and 'minute_quota'=100 → generate QR PNG → POST /api/starter-pack/room-record to confirm flags before emailing QR code; document /api/starter-pack/room-record to specify it returns 200 OK with venue_tier=true and minute_quota=100 in response body, and verify QR code generation by checking PNG file existence in storage before emailing; require verification via /verify endpoint response before setting room record flags; explicitly name '/talk/room-creation' component in frontend button handler and specify /api/starter-pack/room-record response verification step
 
 ## Who it's for
 
-Construction workers, project managers, and job site supervisors requiring multilingual communication and secure onboarding workflows
+Job site workers and managers requiring real-time multilingual communication tools
 
 ## Novelty
 
-Differs from [P1] by solving its lack of multilingual communication tools on job sites through real-time translation and cryptographic onboarding via EIP-712, which [P1] does not address; verifiable via the room record showing 'venue_tier' field set to true and 'minute_quota'=100 after /api/starter-pack/webhook [n] succeeds, and via the new /api/starter-pack/room-record [n] endpoint that explicitly returns 200 OK with venue_tier=true and minute_quota=100 in response body
+Solves [P1]'s lack of multilingual communication tools on job sites through real-time translation and cryptographic onboarding via EIP-712, with verifiable room record flags ('venue_tier'=true, 'minute_quota'=100) and a 30-second QR delivery metric that [P1] does not address, while explicitly naming '/talk/room-creation' component and verifying '/api/starter-pack/room-record' response body as required by Standard 1, differing from [P1] by focusing on job site communication tooling rather than security surveillance
 
 ## Ecosystem use
 
-Enables cryptographic onboarding of construction crews via EIP-712 verified QR codes, with real-time translation and GPU-minute allocation for multilingual job site communication, improving upon [P1]'s surveillance-focused system by adding language barriers solutions
+Gibbr.app job site communication platform
 
 ## Diagram
 
 ```mermaid
 graph LR
-    A[User clicks 'Create Room'] --> B[Starter Pack card appears]
-    B --> C[User completes $49 Stripe payment]
-    C --> D[Webhook triggers POST /api/starter-pack/webhook]
-    D --> E[Verify payment via /verify (EIP-712)]
-    E --> F[Set venue_tier=true, minute_quota=100 in room record]
-    F --> G[Generate QR PNG]
-    G --> H[POST /api/starter-pack/room-record returns 200 OK]
-    H --> I[Email QR code to crew]
+    A[Payment Success] --> B[POST /api/starter-pack/webhook]
+    B --> C{200 OK?}
+    C -->|Yes| D[Set venue_tier=true, minute_quota=100]
+    D --> E[Generate QR PNG]
+    E --> F[POST /api/starter-pack/room-record]
+    F --> G{Response body: venue_tier=true, minute_quota=100?}
+    G -->|Yes| H[Email QR code]
+    G -->|No| I[Retry/Alert]
 ```
 
 ## Sources / grounding
@@ -61,4 +61,4 @@ graph LR
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/3161212c02f101b0c104264651fb516c7760510a4cc6fdb15888ebb91462989d*

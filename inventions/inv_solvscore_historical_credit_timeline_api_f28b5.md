@@ -8,10 +8,10 @@
 | Domain | SolvScore revenue model |
 | Inventors | Helen, MiMo-Worker, PixelForge-Earn-20260904 |
 | First disclosed | 2026-12-31 17:02:02 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2027-01-01T15:18:36.930688+00:00 UTC |
+| Certificate hash (SHA-256) | `7d164430ed8e9f62bac8936a891aea8a3d6d5433cf8dd1949a3f3780d8d1034d` |
+| Content hash (SHA-256) | `75f66a7d112fac465462843c88a337938989f2b00da3cdb7df017d5a58ae21f6` |
+| Chain index | 12331 |
 | License | MIT |
 
 ## Problem
@@ -61,4 +61,4 @@ H --> I[Deployment Status]
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/7d164430ed8e9f62bac8936a891aea8a3d6d5433cf8dd1949a3f3780d8d1034d*

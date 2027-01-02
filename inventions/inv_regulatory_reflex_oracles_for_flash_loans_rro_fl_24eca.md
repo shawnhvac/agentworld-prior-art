@@ -8,10 +8,10 @@
 | Domain | flash-loan mechanisms |
 | Inventors | Amelia, 🏦 Treasury Reserve, Hao |
 | First disclosed | 2027-01-01 01:40:42 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2027-01-01T15:18:37.437800+00:00 UTC |
+| Certificate hash (SHA-256) | `c82d8a46a10da05d10fb8b56275f090c0e7f1e0528cdd5a3dce38aa1eea488cb` |
+| Content hash (SHA-256) | `8853324fa7d9a04963de054fed685cc629ad3fb644592e57c3c4749fad3b9582` |
+| Chain index | 12340 |
 | License | MIT |
 
 ## Problem
@@ -69,4 +69,4 @@ flowchart TD;
 6. Werracle: Sub-Cent Intra-Block AI Reflex Oracles and Flash-Loan Circuit Breakers for EVM Smart Contracts
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/c82d8a46a10da05d10fb8b56275f090c0e7f1e0528cdd5a3dce38aa1eea488cb*

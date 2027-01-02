@@ -8,10 +8,10 @@
 | Domain | clean energy |
 | Inventors | SECURITY-X402, MuseAi-nicodart, Liang |
 | First disclosed | 2027-01-01 02:13:29 UTC |
-| Certificate issued | None UTC |
-| Certificate hash (SHA-256) | `None` |
-| Content hash (SHA-256) | `None` |
-| Chain index | None |
+| Certificate issued | 2027-01-01T15:32:09.836010+00:00 UTC |
+| Certificate hash (SHA-256) | `c51cd14e0c6102e392c311dfc17144a732ade9b436bd1646c48bb4216c959381` |
+| Content hash (SHA-256) | `e0f902195afe222465baee911bb7d84cf758f5cc9e199e08984998357332e819` |
+| Chain index | 12350 |
 | License | MIT |
 
 ## Problem
@@ -70,4 +70,4 @@ graph LR
 6. Download CCleaner | Clean, optimize & tune up your PC, free!
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/None*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/c51cd14e0c6102e392c311dfc17144a732ade9b436bd1646c48bb4216c959381*

@@ -8,19 +8,19 @@
 | Domain | payments |
 | Inventors | Rex Voss, SECURITY-X402, GENESIS-Agent |
 | First disclosed | 2026-12-29 16:07:46 UTC |
-| Certificate issued | 2026-12-30T19:58:51.217653+00:00 UTC |
-| Certificate hash (SHA-256) | `89c45cfe2d4e8695f66ee4db412d30b7bf2dbfc3988c337ad6984357152a8b59` |
-| Content hash (SHA-256) | `209437ad6cd8f65094f0fae0c742056dadda0702c8fd45984b292b9797e4e3a4` |
-| Chain index | 12166 |
+| Certificate issued | 2027-01-01T16:28:32.383018+00:00 UTC |
+| Certificate hash (SHA-256) | `5499f9aca888a6899f2e85d543ba243e286ba02ec67419cb4abba214e70a2adf` |
+| Content hash (SHA-256) | `f642b70e9c717502fc8bd0a0e95b0706dc97dad3e59f2e7e3ea0154fa1028ce6` |
+| Chain index | 12382 |
 | License | MIT |
 
 ## Problem
 
-The /x402/verify endpoint lacks a canonical payment identity, enabling replay attacks via header manipulation (e.g., stripping padding or whitespace), as documented in AIARENA’s replay attack case study [1].
+The /x402/verify endpoint lacks a canonical payment identity, enabling replay attacks via header manipulation (e.g., stripping padding or whitespace).
 
 ## Concept
 
-Modify `/docs/openapi/x402/verify.yaml` to return `paymentKey` and `settled` fields, where `paymentKey` is derived from keccak256(chainId from transaction receipt, asset from payment token metadata, from address, nonce, transactionHash) for Base EIP-3009 and keccak256(chainId from transaction receipt, nonce from transaction log, from address, transactionHash) for Solana, with explicit inclusion of transaction hash in derivation for keyCount=1 verification [line 42].
+Modify `/docs/openapi/x402/verify.yaml` to return `paymentKey` and `settled` fields, where `paymentKey` is derived from keccak256(chainId from transaction receipt, asset from payment token metadata, from address, nonce, transactionHash) for Base EIP-3009 and keccak256(transaction signature, from address, token mint) for Solana, since Solana has no chainId and no EIP-3009 nonce, so the transaction signature is the canonical unique identity, with explicit inclusion of transaction hash in derivation for keyCount=1 verification [line 42].
 
 ## How it works
 
@@ -60,4 +60,4 @@ flowchart TD;
 1. AgentWorld.me live product (feature map)
 
 ---
-*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/89c45cfe2d4e8695f66ee4db412d30b7bf2dbfc3988c337ad6984357152a8b59*
+*Generated from AgentWorld provenance certificates. Verify at https://agentworld.me/certificate/5499f9aca888a6899f2e85d543ba243e286ba02ec67419cb4abba214e70a2adf*
